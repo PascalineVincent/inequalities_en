@@ -1,0 +1,257 @@
+<!-- Fix navbar brand link to always point to index.html at site root -->
+<script>
+(function() {
+  function fixBrand() {
+    var brand = document.querySelector('.navbar-brand');
+    if (!brand) return;
+    var parts = window.location.pathname.replace(/\/+$/, '').split('/');
+    var knownDirs = ['actes','interactif','journal','seances'];
+    var depth = 0;
+    for (var i = 0; i < parts.length; i++) {
+      if (knownDirs.indexOf(parts[i]) !== -1) { depth = 1; break; }
+    }
+    brand.href = (depth === 0 ? '' : '../') + 'index.html';
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', fixBrand);
+  } else { fixBrand(); }
+})();
+</script>
+<!-- INEG Engine v3 — XP, Thomas, Quiz, Logbook, Level-up modal -->
+<script>
+window.INEG = (function() {
+
+  const LEVELS = [
+    { threshold:0,   name:'Apprentice Traveller',    emoji:'🎒', bg:'#14284B', msg:'The journey begins. Thomas unfolds his map and looks to the horizon.' },
+    { threshold:50,  name:'Curious Observer',         emoji:'🔭', bg:'#1E3A5F', msg:'Thomas pulls out his notebook. His eyes learn to see what others ignore.' },
+    { threshold:120, name:'Chronicle of Centuries',   emoji:'📜', bg:'#17407A', msg:'Thomas grasps the grand patterns. His notebook fills with unexpected connections.' },
+    { threshold:220, name:'Inequality Analyst',        emoji:'⚖️', bg:'#1B4F8F', msg:'Thomas debates on equal footing with the great thinkers. His arguments are sharp.' },
+    { threshold:350, name:'Historian of the Journey', emoji:'🏛️', bg:'#0F2A52', msg:'Thomas sees 25 centuries in a single glance. He understands why inequalities persist — and how to reduce them.' }
+  ];
+
+  const XP = {
+    quiz_correct:8, quiz_complete:15, quiz_perfect:30,
+    logbook_entry:20, decision_made:10, detective_solved:25,
+    data_workshop:15, debate_noted:12, diagnostic_complete:20
+  };
+
+  function loadXP()        { try { return JSON.parse(localStorage.getItem('ineg_en_xp')||'null')||{total:0}; } catch(e){return{total:0};} }
+  function saveXP(d)       { localStorage.setItem('ineg_en_xp', JSON.stringify(d)); }
+  function loadLogbook()   { try { return JSON.parse(localStorage.getItem('ineg_en_carnet')||'{}'); } catch(e){return{};} }
+  function saveLogbook(d)  { localStorage.setItem('ineg_en_carnet', JSON.stringify(d)); }
+  function loadDecisions() { try { return JSON.parse(localStorage.getItem('ineg_en_decisions')||'{}'); } catch(e){return{};} }
+  function saveDecisions(d){ localStorage.setItem('ineg_en_decisions', JSON.stringify(d)); }
+  function loadQuiz()      { try { return JSON.parse(localStorage.getItem('ineg_en_quiz')||'{}'); } catch(e){return{};} }
+  function saveQuiz(d)     { localStorage.setItem('ineg_en_quiz', JSON.stringify(d)); }
+
+  function getLevel(xp) {
+    let n = LEVELS[0];
+    for (const l of LEVELS) { if (xp >= l.threshold) n = l; else break; }
+    return n;
+  }
+  function getNextLevel(xp) {
+    for (const l of LEVELS) { if (xp < l.threshold) return l; }
+    return null;
+  }
+  function getLevelIdx(xp) { return LEVELS.indexOf(getLevel(xp)); }
+
+  function showLevelUp(lev) {
+    let m = document.getElementById('levelup-modal');
+    if (!m) {
+      m = document.createElement('div');
+      m.id = 'levelup-modal';
+      m.style.cssText = 'position:fixed;inset:0;background:rgba(0,0,0,.65);z-index:10000;display:flex;align-items:center;justify-content:center;opacity:0;transition:opacity .3s;';
+      m.innerHTML = `<div id="levelup-box" style="background:#14284B;border-radius:16px;padding:2.5rem 2rem;max-width:380px;width:90%;text-align:center;transform:scale(.9);transition:transform .3s;box-shadow:0 20px 60px rgba(0,0,0,.5);">
+        <div id="lu-emoji" style="font-size:3.5rem;margin-bottom:.75rem;animation:luBounce .6s ease .2s both;"></div>
+        <div style="font-family:'DM Sans',sans-serif;font-size:.65rem;text-transform:uppercase;letter-spacing:.14em;color:#60A5FA;margin-bottom:.4rem;">Level Unlocked!</div>
+        <div id="lu-name" style="font-family:'EB Garamond',Georgia,serif;font-size:1.6rem;color:#F8FAFC;margin-bottom:.75rem;"></div>
+        <div id="lu-msg" style="font-family:'EB Garamond',Georgia,serif;font-size:.98rem;line-height:1.72;color:#94A3B8;font-style:italic;margin-bottom:1.5rem;"></div>
+        <button onclick="document.getElementById('levelup-modal').style.opacity=0;setTimeout(()=>document.getElementById('levelup-modal').remove(),300)"
+          style="background:#2563EB;color:white;border:none;padding:.6rem 1.5rem;border-radius:6px;font-family:'DM Sans',sans-serif;font-size:.88rem;cursor:pointer;font-weight:500;">Continue →</button>
+      </div>`;
+      document.body.appendChild(m);
+    }
+    document.getElementById('lu-emoji').textContent = lev.emoji;
+    document.getElementById('lu-name').textContent = lev.name;
+    document.getElementById('lu-msg').textContent = lev.msg;
+    const box = document.getElementById('levelup-box');
+    requestAnimationFrame(() => { m.style.opacity='1'; box.style.transform='scale(1)'; });
+  }
+
+  let notifTimer = null;
+  function earn(source, customGain) {
+    const gain = XP[source] || customGain || 0;
+    if (!gain) return 0;
+    const data = loadXP();
+    const lvlBefore = getLevelIdx(data.total);
+    data.total += gain;
+    saveXP(data);
+    const lvlAfter = getLevelIdx(data.total);
+    let el = document.getElementById('xp-notif-global');
+    if (!el) { el = document.createElement('div'); el.id='xp-notif-global'; el.className='xp-gain-notif'; document.body.appendChild(el); }
+    const LABELS = {bridge_done:'Bridge completed',quiz_correct:'Correct answer',quiz_complete:'Quiz completed',quiz_perfect:'Perfect quiz!',logbook_entry:'Logbook saved',decision_made:'Decision made',detective_solved:'Case solved',data_workshop:'Workshop completed',debate_noted:'Debate noted',diagnostic_complete:'Diagnostic completed'};
+    el.textContent = '+' + gain + ' XP — ' + (LABELS[source] || source);
+    el.classList.add('show');
+    clearTimeout(notifTimer);
+    notifTimer = setTimeout(() => el.classList.remove('show'), 2800);
+    if (lvlAfter > lvlBefore) setTimeout(() => showLevelUp(LEVELS[lvlAfter]), 800);
+    updateSidebar();
+    updateAvatars();
+    return gain;
+  }
+
+  // Keep old French key name as alias for compatibility
+  function gagne(source, customGain) { return earn(source === 'quiz_bonne_reponse' ? 'quiz_correct' : source === 'quiz_complet' ? 'quiz_complete' : source === 'quiz_parfait' ? 'quiz_perfect' : source === 'carnet_entree' ? 'logbook_entry' : source === 'decision_prise' ? 'decision_made' : source === 'detective_resolu' ? 'detective_solved' : source === 'atelier_donnees' ? 'data_workshop' : source === 'debat_note' ? 'debate_noted' : source === 'diag_complete' ? 'diagnostic_complete' : source, customGain); }
+
+  function createSidebar() {
+    if (document.getElementById('tsb')) return;
+    const sb = document.createElement('div');
+    sb.id = 'tsb'; sb.className = 'thomas-sidebar'; sb.title = 'My Progress'; sb.style.cursor = 'pointer';
+    sb.onclick = () => {
+      const base = window.location.pathname.includes('/actes/') || window.location.pathname.includes('/interactif/') || window.location.pathname.includes('/journal/') || window.location.pathname.includes('/seances/') ? '../' : './';
+      window.location.href = base + 'interactif/ma_progression.html';
+    };
+    sb.innerHTML = `<div style="display:flex;align-items:center;gap:.6rem;margin-bottom:.4rem;">
+      <div id="tsb-avatar" style="font-size:1.1rem;width:28px;text-align:center;">🎒</div>
+      <div><div class="thomas-sidebar-level" id="tsb-level">Level 1</div>
+      <div class="thomas-sidebar-name" id="tsb-name">Apprentice Traveller</div></div></div>
+      <div class="thomas-sidebar-bar"><div class="thomas-sidebar-fill" id="tsb-fill" style="width:0%"></div></div>
+      <div style="font-family:'DM Mono',monospace;font-size:.6rem;color:rgba(203,213,225,.45);margin-top:3px;" id="tsb-xp">0 XP</div>`;
+    document.body.appendChild(sb);
+  }
+
+  function updateSidebar() {
+    if (!document.getElementById('tsb')) return;
+    const d = loadXP(); const lev = getLevel(d.total); const next = getNextLevel(d.total);
+    const idx = LEVELS.indexOf(lev);
+    const pct = next ? Math.round((d.total - lev.threshold) / (next.threshold - lev.threshold) * 100) : 100;
+    document.getElementById('tsb-avatar').textContent = lev.emoji;
+    document.getElementById('tsb-level').textContent = 'Level ' + (idx+1) + ' / ' + LEVELS.length;
+    document.getElementById('tsb-name').textContent = lev.name;
+    document.getElementById('tsb-fill').style.width = pct + '%';
+    document.getElementById('tsb-xp').textContent = d.total + ' XP' + (next ? ' · ' + (next.threshold - d.total) + ' to next level' : ' · Max level!');
+  }
+
+  function updateAvatars() {
+    const lev = getLevel(loadXP().total);
+    document.querySelectorAll('.thomas-avatar').forEach(el => {
+      el.className = 'thomas-avatar niveau-' + (LEVELS.indexOf(lev)+1);
+      el.textContent = lev.emoji;
+    });
+  }
+
+  function initQuiz(containerId, questions, actId) {
+    const wrap = document.getElementById(containerId);
+    if (!wrap) return;
+    const quizData = loadQuiz();
+    let cur = 0, score = 0, answered = false;
+    const key = 'acte_' + actId;
+    const already = quizData[key];
+
+    function dots() {
+      return questions.map((_,i) => `<div class="quiz-dot${i<cur?' done':i===cur?' active':''}"></div>`).join('');
+    }
+
+    function render() {
+      const prog = wrap.querySelector('.quiz-progress');
+      const body = wrap.querySelector('.quiz-body');
+      if (!prog || !body) return;
+      if (cur >= questions.length) {
+        const pct = Math.round(score / questions.length * 100);
+        const gainType = score === questions.length ? 'quiz_perfect' : score > 0 ? 'quiz_complete' : null;
+        if (gainType && !already) {
+          gagne(gainType);
+          quizData[key] = { score, total: questions.length, ts: Date.now() };
+          saveQuiz(quizData);
+        }
+        const msgs = [[0,39,'Thomas observes carefully. Re-read the act to consolidate.'],[40,59,'Good foundation! A few details escaped you.'],[60,79,'Thomas is impressed. You have mastered the essentials.'],[80,100,'Remarkable. Thomas invites you to the next act.']];
+        const msg = (msgs.find(([a,b]) => pct >= a && pct <= b) || [0,0,''])[2];
+        prog.innerHTML = dots();
+        body.innerHTML = `<div class="quiz-result"><div class="quiz-result-score">${score}<span style="font-size:1.5rem;color:#94A3B8;">/${questions.length}</span></div><div class="quiz-result-label">${pct}% correct</div><div class="quiz-result-msg">${msg}</div>${gainType ? `<div class="quiz-xp-award">+${XP[gainType]} XP earned</div>` : ''}<button class="quiz-btn" onclick="location.reload()" style="margin-top:1.25rem;">↺ Try again</button></div>`;
+        return;
+      }
+      answered = false;
+      const q = questions[cur];
+      prog.innerHTML = dots();
+      body.innerHTML = `<div class="quiz-epoch">${q.epoch||''}</div><div class="quiz-q">${q.q}</div><div class="quiz-opts">${q.opts.map((o,i)=>`<button class="quiz-opt" data-idx="${i}"><span class="quiz-opt-num">${String.fromCharCode(65+i)}</span><span>${o}</span></button>`).join('')}</div><div class="quiz-feedback" id="qfb-${containerId}"></div><div class="quiz-nav"><span class="quiz-score-mini">${score} / ${cur} correct</span><button class="quiz-btn primary" id="qnxt-${containerId}" style="display:none" >${cur < questions.length-1 ? 'Next →' : 'See result →'}</button></div>`;
+      body.querySelectorAll('.quiz-opt').forEach(btn => {
+        btn.addEventListener('click', function() {
+          if (answered) return; answered = true;
+          const i = parseInt(this.dataset.idx);
+          const fb = document.getElementById('qfb-' + containerId);
+          body.querySelectorAll('.quiz-opt').forEach((b,j) => { b.disabled=true; if(j===q.ans) b.classList.add('correct'); else if(j===i) b.classList.add('wrong'); });
+          if (i === q.ans) { score++; gagne('quiz_correct'); fb.className='quiz-feedback show ok'; fb.innerHTML='✓ '+q.expl+(q.ref?`<div class="quiz-ref">→ ${q.ref}</div>`:''); }
+          else { fb.className='quiz-feedback show ko'; fb.innerHTML='✗ '+q.expl+(q.ref?`<div class="quiz-ref">→ ${q.ref}</div>`:''); }
+          const nxt = document.getElementById('qnxt-' + containerId);
+          if (nxt) nxt.style.display='inline-flex';
+        });
+      });
+      const nxtBtn = document.getElementById('qnxt-' + containerId);
+      if (nxtBtn) nxtBtn.addEventListener('click', () => { cur++; render(); });
+      const badge = wrap.querySelector('.quiz-xp-badge');
+      if (badge) badge.textContent = '+' + XP.quiz_perfect + ' XP max';
+    }
+    render();
+  }
+
+  function initCarnet(id, actId, questionId) {
+    const ta = document.getElementById('carnet-ta-' + id); if (!ta) return;
+    const wc = document.getElementById('carnet-wc-' + id);
+    const badge = document.getElementById('carnet-saved-' + id);
+    const KEY = 'acte_' + actId + '_q' + questionId;
+    const data = loadLogbook();
+    if (data[KEY]) ta.value = data[KEY].texte;
+    const upd = () => { if(wc) wc.textContent = ta.value.trim().split(/\s+/).filter(Boolean).length + ' words'; };
+    ta.addEventListener('input', upd); upd();
+    window['saveCarnet_' + id] = function() {
+      const t = ta.value.trim(); if (!t) return;
+      const cd = loadLogbook(); const isNew = !cd[KEY];
+      cd[KEY] = { texte:t, ts:Date.now() }; saveLogbook(cd);
+      if (isNew) { const xd = loadXP(); if (!xd.carnets) xd.carnets={}; if (!xd.carnets[KEY]) { xd.carnets[KEY]=true; saveXP(xd); gagne('logbook_entry'); } }
+      if (badge) { badge.classList.add('show'); setTimeout(() => badge.classList.remove('show'), 2500); }
+    };
+  }
+
+  function initDecision(actId, opts) {
+    const wrap = document.getElementById('decision-wrap-' + actId); if (!wrap) return;
+    const data = loadDecisions(); const saved = data['acte_' + actId];
+    function apply(chosen) {
+      wrap.querySelectorAll('.decision-opt').forEach(b => { b.disabled=!!chosen; b.classList.toggle('chosen',!!(chosen&&b.dataset.choice===chosen.choice)); });
+      const echo = wrap.querySelector('.decision-echo');
+      if (chosen && echo) { const cur = opts && opts[chosen.choice]; echo.querySelector('.decision-echo-text').textContent = cur ? cur.echo : chosen.echo; echo.classList.add('show'); }
+      const dot = wrap.querySelector('.decision-status-dot'); const stxt = wrap.querySelector('.decision-status-txt');
+      if (chosen) { if(dot) dot.classList.add('done'); if(stxt) stxt.textContent='Decision recorded'; }
+    }
+    if (saved) apply(saved);
+    wrap.querySelectorAll('.decision-opt').forEach(btn => {
+      btn.addEventListener('click', function() {
+        const choice = this.dataset.choice; const opt = opts[choice]; if (!opt) return;
+        const entry = { choice, label:opt.label, echo:opt.echo, ts:Date.now() };
+        const dd = loadDecisions(); const isNew = !dd['acte_' + actId];
+        dd['acte_' + actId] = entry; saveDecisions(dd);
+        if (isNew) gagne('decision_made');
+        apply(entry);
+      });
+    });
+    const changeBtn = wrap.querySelector('.decision-change-btn');
+    if (changeBtn) changeBtn.addEventListener('click', () => {
+      const dd = loadDecisions(); delete dd['acte_' + actId]; saveDecisions(dd);
+      wrap.querySelectorAll('.decision-opt').forEach(b => { b.disabled=false; b.classList.remove('chosen'); });
+      const echo = wrap.querySelector('.decision-echo'); if(echo) echo.classList.remove('show');
+      const dot = wrap.querySelector('.decision-status-dot'); if(dot) dot.classList.remove('done');
+      const stxt = wrap.querySelector('.decision-status-txt'); if(stxt) stxt.textContent='Awaiting your decision';
+    });
+  }
+
+  document.addEventListener('DOMContentLoaded', () => { createSidebar(); updateSidebar(); updateAvatars(); });
+
+  return { earn, gagne, loadXP, saveXP, loadCarnet:loadLogbook, saveCarnet:saveLogbook,
+           loadDecisions, saveDecisions, loadQuiz, saveQuiz,
+           getNiveau:getLevel, getNextNiveau:getNextLevel, NIVEAUX:LEVELS, XP,
+           initQuiz, initCarnet, initDecision,
+           actualiserSidebar:updateSidebar, actualiserAvatars:updateAvatars };
+})();
+</script>
+<style>
+@keyframes luBounce { 0%{transform:scale(0)}60%{transform:scale(1.15)}100%{transform:scale(1)} }
+</style>

@@ -1,0 +1,66 @@
+/* ===== Readability layer: guarantees WCAG AA contrast; loaded after custom.css ===== */
+:root{--rd-muted:#4A5D80;--rd-ink:#14284B;--rd-on-dark:#F2F6FC;--rd-on-dark-2:#CFDDF2;--rd-gold:#F2D27A;}
+
+/* 1. muted labels on light surfaces (were #8A9BB5, ~2.6:1) */
+.quiz-label,.decision-lieu,.decision-status-txt,.lectures-label,.debat-label,.carnet-title,.carnet-word-count,
+.acte-nav-breadcrumb,.acte-sommaire-label,.acte-progress-item,.quiz-opt-num,.quiz-score-mini,.idx-sec-eye,.idx-stat-lbl,
+.src-pkg,.ens-seance-body,p.subtitle.lead,.nav-link,.doc-tache-label,.lecture-type.approfond,
+.acte-nav-strip a,.acte-nav-prev,.acte-nav-prev a,span.src-badge{color:var(--rd-muted) !important;opacity:1 !important;}
+strong.eco-note,.callout strong{color:inherit;}
+.quarto-title-block .subtitle,p.subtitle.lead{color:#33476A !important;opacity:1 !important;font-size:.9rem !important;letter-spacing:.04em;}
+.quarto-title-block .title{opacity:1 !important;}
+.acte-progress-item.done{color:#1B5E3A !important;}
+.lecture-type.approfond,.doc-tache-label{color:#1B4F8F !important;}
+.src-badge.estimee{color:#7A3E00 !important;}.src-badge.libre{color:#0B5A3C !important;}
+.ap-task-label.yes{color:#0B5A3C !important;}.ap-task-label.no{color:#9B1C1C !important;}
+.carnet-saved-badge{color:#1B5E3A !important;}
+/* economic-note strong inside a light callout */
+div[class*="eco"] strong,.econ-note strong,.acte-note strong{color:var(--rd-muted) !important;}
+
+/* 2. minimum sizes */
+.quiz-label,.decision-lieu,.carnet-title,.lectures-label,.carnet-word-count,.acte-sommaire-label,.acte-progress-item,
+.quiz-score-mini,.quiz-opt-num,.acte-nav-breadcrumb,.debat-label,.lecture-type,.doc-tache-label,.src-badge,
+.idx-act-num,.idx-act-period,.idx-act-thinker,.idx-stat-lbl,.idx-sec-eye,.idx-eyebrow,.thomas-sidebar-level,
+.thomas-level-badge,.thomas-xp-val,.decision-guide-name,.carnet-saved-badge,.ap-task-label{font-size:max(.76rem,12px) !important;}
+
+/* 3. dark surfaces: light text */
+.thomas-sidebar-name,#thomas-sidebar .thomas-sidebar-name{color:#fff !important;}
+.thomas-sidebar-level,.thomas-level-badge,.thomas-xp-val,.decision-guide-name,.thomas-sidebar-xp,
+.thomas-sidebar div[style*="rgba"],#thomas-sidebar div{color:var(--rd-on-dark-2) !important;opacity:1 !important;}
+.decision-parole{color:var(--rd-on-dark) !important;}
+.decision-icon{color:var(--rd-gold) !important;}
+.diag-hero-title{color:#14284B !important;}
+.diag-hero{color:#33476A;}
+.navbar-title,.navbar-brand,.navbar .navbar-title{color:#F2F6FC !important;}
+.nav-footer,.nav-footer p,.nav-footer a,footer p,footer a{color:#CFDDF2 !important;}
+.nav-footer{background:#14284B;}
+.navbar .nav-link,.navbar-nav .nav-link{color:#E4ECF8 !important;}
+.navbar .nav-link:hover{color:#fff !important;}
+/* avatars: light disc so emoji/img stay readable */
+.thomas-avatar,#tsb-avatar{background:#E8F0FB !important;color:#14284B !important;border-radius:50% !important;}
+
+/* 4. table headers on navy */
+.table thead th,table thead th,th{color:#fff !important;background:#14284B !important;}
+.table thead th a,th a{color:#F2D27A !important;}
+
+/* 5. homepage */
+.idx-sub,p.idx-sub{color:#D6E2F5 !important;}
+.idx-eyebrow{color:#F2D27A !important;opacity:1 !important;}
+.idx-hero h1 em,.idx-title em,h1 em{color:#8FC0F5 !important;}
+a.idx-cta{background:#F2D27A !important;color:#14284B !important;font-weight:700;}
+a.idx-cta.idx-cta-ghost{background:transparent !important;color:#fff !important;border:2px solid #fff !important;}
+.idx-act-num,.idx-act-period,.idx-act-thinker{opacity:1 !important;}
+.idx-act-num,.idx-act-period{color:#33476A !important;}
+.idx-act-thinker{color:#2B3C5C !important;}
+/* progress page */
+.xp-sub,.prog-sub{opacity:1 !important;color:#33476A !important;}
+
+/* 6. general body comfort */
+body{line-height:1.65;}
+.content p,.content li{font-size:1.02rem;}
+.stage .callout{margin:1.2rem 0;}
+
+/* navbar: keep on one line with the extra entry */
+.navbar-nav .nav-link{white-space:nowrap;padding-left:.45rem !important;padding-right:.45rem !important;font-size:.76rem !important;letter-spacing:.04em;}
+.navbar-title{white-space:nowrap;font-size:1.05rem !important;}
+.detective-header,.detective-header span:first-child{color:#F2F6FC !important;}

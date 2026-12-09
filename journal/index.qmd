@@ -1,0 +1,172 @@
+---
+title: "Logbook"
+subtitle: "Traveller's notebook · Guided writing · 6 entries"
+toc: false
+---
+
+```{=html}
+<div style="font-family:'EB Garamond',Georgia,serif;margin-bottom:2rem;">
+  <p style="font-size:1.05rem;line-height:1.75;color:#1F4E8C;">
+    The traveller does not understand everything he sees. That is why he writes.<br>
+    This logbook brings together <strong>two voices</strong>: Thomas's, and yours.
+    The prompts guide your writing after each act.
+    Your answers are saved locally in your browser and can be copied into a document for your portfolio.
+  </p>
+</div>
+```
+
+---
+
+## Logbook status
+
+```{=html}
+<div id="carnet-dashboard" style="font-family:'DM Sans',sans-serif;margin:1.5rem 0;">
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px;margin-bottom:1.5rem;" id="carnet-stats-grid"></div>
+  <div style="height:6px;background:#E8E0C8;border-radius:3px;overflow:hidden;margin-bottom:0.5rem;">
+    <div id="carnet-prog-bar" style="height:100%;background:#1F4E8C;border-radius:3px;width:0%;transition:width .5s;"></div>
+  </div>
+  <div style="font-size:.75rem;color:#5A6A7A;font-family:'DM Sans',sans-serif;" id="carnet-prog-txt">0 / 12 entries written</div>
+</div>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  var logbook = window.INEG ? window.INEG.loadCarnet() : {};
+  var keys = Object.keys(logbook);
+  var total = 12;
+  var done = keys.filter(function(k){ return logbook[k]&&logbook[k].texte&&logbook[k].texte.length>20; }).length;
+  var xp = window.INEG ? window.INEG.loadXP() : {total:0};
+
+  var grid = document.getElementById('carnet-stats-grid');
+  var stats = [
+    { label:'Entries written', val: done + ' / ' + total },
+    { label:'Words written (est.)', val: keys.reduce(function(acc,k){ return acc + (logbook[k]&&logbook[k].texte ? logbook[k].texte.split(/\s+/).filter(Boolean).length : 0); }, 0).toLocaleString('en') },
+    { label:'Logbook XP', val: (done * 20) + ' XP' },
+    { label:'Thomas\'s level', val: window.INEG ? window.INEG.getNiveau(xp.total).name.split(' ').slice(0,2).join(' ') : '—' }
+  ];
+  stats.forEach(function(s) {
+    var div = document.createElement('div');
+    div.style.cssText = 'background:#F4F7FB;border-radius:8px;padding:.75rem 1rem;';
+    div.innerHTML = '<div style="font-size:.62rem;text-transform:uppercase;letter-spacing:.1em;color:#5A6A7A;margin-bottom:.2rem;">' + s.label + '</div>' +
+      '<div style="font-size:1.3rem;font-weight:500;color:#1F4E8C;">' + s.val + '</div>';
+    grid.appendChild(div);
+  });
+
+  var bar = document.getElementById('carnet-prog-bar');
+  if (bar) bar.style.width = Math.round(done/total*100) + '%';
+  var txt = document.getElementById('carnet-prog-txt');
+  if (txt) txt.textContent = done + ' / ' + total + ' entries written';
+});
+</script>
+```
+
+---
+
+## Entries by act
+
+### Entry I — Antiquity (350 BCE)
+
+Thomas is in Athens. He meets Aristotle in the agora and observes the slaves.
+
+**Guided questions:**
+[Act I — Question 1: perception of inequality →](../actes/01_antiquite.html#carnet)
+[Act I — Question 2: the data and Gini →](../actes/01_antiquite.html#carnet)
+
+---
+
+### Entry II — Middle Ages (Paris, 1349)
+
+Thomas arrives in a Paris ravaged by the Black Death. He observes the reversal of the balance of power.
+
+**Guided questions:**
+[Act II — Question 1: the Plague as laboratory →](../actes/02_feodal.html#carnet)
+[Act II — Question 2: sacred vs natural inequality →](../actes/02_feodal.html#carnet)
+
+---
+
+### Entry III — Renaissance (Lyon, 1555)
+
+Thomas attends the Lyon fair. He meets a merchant who speaks of the invisible hand before Adam Smith.
+
+**Guided questions:**
+[Act III — Question 1: trade and inequalities →](../actes/03_renaissance.html#carnet)
+[Act III — Question 2: progress and inequality →](../actes/03_renaissance.html#carnet)
+
+---
+
+### Entry IV — 19th Century (Manchester, 1848)
+
+Thomas visits a spinning mill. He reads the Communist Manifesto, just published.
+
+**Guided questions:**
+[Act IV — Question 1: labour and capital →](../actes/04_industrie.html#carnet)
+[Act IV — Question 2: 19th century thinkers →](../actes/04_industrie.html#carnet)
+
+---
+
+### Entry V — 20th Century (New York, October 1929)
+
+Thomas is on Wall Street on the day of the Crash. He understands the Glorious Thirty are not far off.
+
+**Guided questions:**
+[Act V — Question 1: crisis and redistribution →](../actes/05_regulation.html#carnet)
+[Act V — Question 2: Piketty and r > g →](../actes/05_regulation.html#carnet)
+
+---
+
+### Entry VI — 21st Century (San Francisco, 2026)
+
+Thomas returns to the present. He looks at the homeless outside Big Tech headquarters.
+
+**Guided questions:**
+[Act VI — Question 1: contemporary inequalities →](../actes/06_contemporain.html#carnet)
+[Act VI — Question 2: what is to be done? →](../actes/06_contemporain.html#carnet)
+
+---
+
+## Export your logbook
+
+```{=html}
+<div style="font-family:'DM Sans',sans-serif;margin:1.5rem 0;">
+  <p style="font-size:.9rem;color:#5A6A7A;margin-bottom:.75rem;">
+    Click to generate a compiled text of all your entries, which you can copy into a Word or Google Docs document.
+  </p>
+  <button onclick="exportLogbook()" style="background:#1F4E8C;color:#EFF2F6;border:none;padding:.55rem 1.3rem;border-radius:8px;font-family:'DM Sans',sans-serif;font-size:.85rem;cursor:pointer;">
+    📋 Compile and copy my logbook
+  </button>
+  <div id="export-result" style="display:none;margin-top:1rem;background:#F4F7FB;border:0.5px solid #C8D4E0;border-radius:8px;padding:1rem;font-family:'EB Garamond',Georgia,serif;font-size:.9rem;line-height:1.7;max-height:400px;overflow-y:auto;white-space:pre-wrap;"></div>
+</div>
+
+<script>
+function exportLogbook() {
+  var logbook = window.INEG ? window.INEG.loadCarnet() : {};
+  var labels = {
+    'acte_1_q1': 'Act I — Perception of inequality',
+    'acte_1_q2': 'Act I — The data and the Gini',
+    'acte_2_q1': 'Act II — The Plague as laboratory',
+    'acte_2_q2': 'Act II — Sacred vs natural inequality',
+    'acte_3_q1': 'Act III — Trade and inequalities',
+    'acte_3_q2': 'Act III — Progress and inequality',
+    'acte_4_q1': 'Act IV — Labour and capital',
+    'acte_4_q2': 'Act IV — 19th century thinkers',
+    'acte_5_q1': 'Act V — Crisis and redistribution',
+    'acte_5_q2': 'Act V — Piketty and r > g',
+    'acte_6_q1': 'Act VI — Contemporary inequalities',
+    'acte_6_q2': 'Act VI — What is to be done?'
+  };
+  var lines = ['LOGBOOK — INEQUALITIES: ECONOMIC HISTORY', '═'.repeat(50), ''];
+  Object.keys(labels).forEach(function(k) {
+    var entry = logbook[k];
+    lines.push('── ' + labels[k]);
+    if (entry && entry.texte) { lines.push(entry.texte); lines.push(''); }
+    else { lines.push('[Not written]'); lines.push(''); }
+  });
+  var text = lines.join('\n');
+  var el = document.getElementById('export-result');
+  el.style.display = 'block';
+  el.textContent = text;
+  navigator.clipboard && navigator.clipboard.writeText(text).then(function() {
+    el.textContent = '✓ Copied to clipboard!\n\n' + text;
+  });
+}
+</script>
+```

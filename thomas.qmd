@@ -1,0 +1,46 @@
+---
+title: "Meet Thomas"
+subtitle: "Your travel companion for the six acts"
+---
+
+```{=html}
+<div class="tsay"><img class="tsay-img" src="assets/thomas/thomas-0-happy.svg" alt="Thomas"><div class="tsay-bub"><div class="tsay-name">Thomas</div><p>Hello! I am Thomas, an economic historian in training. My professor built a chronometer that jumps across time, and I volunteered to test it. The catch: it only works if I can answer one question at every stop. Why do inequalities persist?</p></div></div>
+<div class="tsay"><img class="tsay-img" src="assets/thomas/thomas-0-thinking.svg" alt="Thomas thinking"><div class="tsay-bub"><div class="tsay-name">Thomas</div><p>I cannot do it alone. At each stop I will describe what I see in my logbook, then I will face a dilemma and ask for your advice. You will also answer a quiz, write your own logbook entries, and help me pick the thread up for the next jump.</p></div></div>
+```
+
+## How the journey works
+
+Each of the six acts follows the same eight steps, so you always know where you are:
+
+1. **Arrival.** Thomas lands and tells you where and when he is.
+2. **Ideas.** What people of that time thought about inequality, and how they justified it.
+3. **Data.** What the numbers say, with tables and charts.
+4. **Go deeper.** Optional cards from the course, plus suggested readings.
+5. **Dilemma.** Thomas asks you for advice. There is no wrong answer, only reasons.
+6. **Quiz.** A short check of what stuck. Earn XP.
+7. **Logbook.** You write, in your own words. Earn XP.
+8. **Bridge.** A short matching game, then the jump to the next act.
+
+A bar at the top of each act lets you move between steps. If you prefer to read an act in one go, use **Show whole act**: nothing is hidden, only paged.
+
+## Thomas’s six stops
+
+```{=html}
+<div class="meet-grid">
+  <div class="meet-card"><img src="assets/thomas/thomas-1-neutral.svg" alt="Thomas in Athens"><b>Act I</b><span>Athens, 350 BCE</span></div>
+  <div class="meet-card"><img src="assets/thomas/thomas-2-neutral.svg" alt="Thomas in Paris"><b>Act II</b><span>Paris, 1349</span></div>
+  <div class="meet-card"><img src="assets/thomas/thomas-3-neutral.svg" alt="Thomas in Lyon"><b>Act III</b><span>Lyon 1555 · London 1776</span></div>
+  <div class="meet-card"><img src="assets/thomas/thomas-4-neutral.svg" alt="Thomas in Manchester"><b>Act IV</b><span>Manchester, 1848</span></div>
+  <div class="meet-card"><img src="assets/thomas/thomas-5-neutral.svg" alt="Thomas in New York"><b>Act V</b><span>New York 1929 · Paris 1968</span></div>
+  <div class="meet-card"><img src="assets/thomas/thomas-6-neutral.svg" alt="Thomas in San Francisco"><b>Act VI</b><span>San Francisco, 2026</span></div>
+</div>
+```
+
+## Thomas levels up with you
+
+Every correct answer, logbook entry, decision and bridge game earns XP. As you progress, Thomas moves from *Apprentice Traveller* to *Historian of the Journey*. Your progress is saved in your browser only.
+
+```{=html}
+<div class="tsay"><img class="tsay-img" src="assets/thomas/thomas-0-surprised.svg" alt="Thomas surprised"><div class="tsay-bub"><div class="tsay-name">Thomas</div><p>Ready? Take the five-minute diagnostic first so I know where you start, then we jump to Athens.</p></div></div>
+<p><a class="depart-card" href="interactif/quiz_diagnostic.html"><span class="depart-eyebrow">First step</span><span class="depart-title">Take the diagnostic</span><span class="depart-sub">5 questions, 5 minutes</span><span class="depart-go">Start →</span></a></p>
+```

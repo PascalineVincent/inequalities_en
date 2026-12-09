@@ -1,0 +1,66 @@
+<script>
+(function(){
+  function ready(f){document.readyState!=='loading'?f():document.addEventListener('DOMContentLoaded',f);}
+  // ---------- bridge activity ----------
+  function key(){return 'ineg_en_bridge';}
+  function load(){try{return JSON.parse(localStorage.getItem(key())||'{}');}catch(e){return {};}}
+  function save(d){try{localStorage.setItem(key(),JSON.stringify(d));}catch(e){}}
+  function shuffle(a,seed){var r=a.map(function(_,i){return i;}),s=seed*9301+49297;
+    for(var i=r.length-1;i>0;i--){s=(s*9301+49297)%233280;var j=Math.floor(s/233280*(i+1));var t=r[i];r[i]=r[j];r[j]=t;}return r;}
+  function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;');}
+  function initBridge(id,act,cfg){
+    var w=document.getElementById(id);if(!w||!window.INEG)return;
+    var P=cfg.pairs,order=shuffle(P,act+3),sel=null,ok=0,errs=0,already=!!load()['acte_'+act];
+    w.innerHTML='<div class="bridge-head">Transition activity · +15 XP</div><div class="bridge-title">'+esc(cfg.title)+'</div>'+
+      '<div class="bridge-help">Click an item on the left, then the answer that goes with it.</div><div class="bridge-cols"><div class="bl"></div><div class="br"></div></div>'+
+      '<div class="bridge-status" aria-live="polite"></div><div class="bridge-win"><b>Well matched.</b> '+esc(cfg.ok)+'</div>';
+    var L=w.querySelector('.bl'),R=w.querySelector('.br'),st=w.querySelector('.bridge-status'),win=w.querySelector('.bridge-win');
+    P.forEach(function(p,i){var b=document.createElement('button');b.type='button';b.className='bridge-item';b.dataset.i=i;b.textContent=p[0];L.appendChild(b);});
+    order.forEach(function(i){var b=document.createElement('button');b.type='button';b.className='bridge-item';b.dataset.i=i;b.textContent=P[i][1];R.appendChild(b);});
+    function finish(){win.classList.add('show');
+      if(!already){var d=load();d['acte_'+act]={errors:errs,ts:Date.now()};save(d);window.INEG.earn('bridge_done',15);already=true;}
+      st.textContent='All '+P.length+' pairs matched'+(errs?(' with '+errs+' slip'+(errs>1?'s':'')):' on the first try')+'.';}
+    w.addEventListener('click',function(e){var b=e.target.closest('.bridge-item');if(!b||b.classList.contains('done'))return;
+      var left=b.parentNode===L;
+      if(left){L.querySelectorAll('.sel').forEach(function(x){x.classList.remove('sel');});b.classList.add('sel');sel=b;return;}
+      if(!sel){st.textContent='Pick an item on the left first.';return;}
+      if(sel.dataset.i===b.dataset.i){sel.classList.remove('sel');sel.classList.add('done');b.classList.add('done');sel=null;ok++;st.textContent=ok+' / '+P.length+' matched';if(ok===P.length)finish();}
+      else{errs++;b.classList.add('shake');setTimeout(function(){b.classList.remove('shake');},400);st.textContent='Not quite. Think about who answers what.';}
+    });
+  }
+  function patch(){ if(window.INEG){window.INEG.initBridge=initBridge;window.INEG.XP.bridge_done=15;} }
+  patch();
+  // ---------- stage reader ----------
+  ready(function(){
+    patch();
+    var stages=[].slice.call(document.querySelectorAll('.stage'));
+    if(!stages.length)return;
+    document.body.classList.add('js-stages');
+    var act=(location.pathname.match(/0(\d)_/)||[0,0])[1],sk='ineg_en_stage_'+act,visited={};
+    try{visited=JSON.parse(sessionStorage.getItem(sk)||'{}');}catch(e){}
+    var nav=document.createElement('div');nav.className='stage-nav';nav.setAttribute('role','tablist');
+    stages.forEach(function(s,i){var b=document.createElement('button');b.type='button';
+      b.innerHTML='<span class="n">'+(i+1)+'</span>'+s.dataset.label;b.addEventListener('click',function(){go(i,true);});nav.appendChild(b);
+      var p=document.createElement('div');p.className='stage-pager';
+      p.innerHTML='<button type="button" class="prev"'+(i===0?' disabled':'')+'>← '+(i?stages[i-1].dataset.label:'')+'</button><button type="button" class="next"'+(i===stages.length-1?' disabled':'')+'>'+(i<stages.length-1?stages[i+1].dataset.label+' →':'')+'</button>';
+      p.querySelector('.prev').onclick=function(){go(i-1,true);};p.querySelector('.next').onclick=function(){go(i+1,true);};
+      s.appendChild(p);});
+    var all=document.createElement('button');all.type='button';all.className='stage-all';all.textContent='Show whole act';
+    all.onclick=function(){var on=document.body.classList.toggle('show-all');all.textContent=on?'Back to guided mode':'Show whole act';window.dispatchEvent(new Event('resize'));};
+    nav.appendChild(all);
+    stages[0].parentNode.insertBefore(nav,stages[0]);
+    var cur=-1;
+    function go(i,scroll){if(i<0||i>=stages.length)return;cur=i;
+      stages.forEach(function(s,k){s.classList.toggle('is-current',k===i);});
+      visited[i]=1;try{sessionStorage.setItem(sk,JSON.stringify(visited));}catch(e){}
+      [].forEach.call(nav.querySelectorAll('button:not(.stage-all)'),function(b,k){b.classList.toggle('current',k===i);b.classList.toggle('visited',!!visited[k]&&k!==i);if(k===i)b.setAttribute('aria-selected','true');else b.removeAttribute('aria-selected');});
+      setTimeout(function(){window.dispatchEvent(new Event('resize'));},60);
+      if(scroll)nav.scrollIntoView({behavior:'smooth',block:'start'});
+      try{history.replaceState(null,'','#'+stages[i].id);}catch(e){}}
+    function fromHash(){var h=decodeURIComponent(location.hash.slice(1));if(!h)return false;var t=document.getElementById(h);if(!t)return false;
+      var s=t.closest('.stage');if(!s)return false;go(stages.indexOf(s),false);if(t!==s)setTimeout(function(){t.scrollIntoView();},80);return true;}
+    window.addEventListener('hashchange',fromHash);
+    if(!fromHash())go(0,false);
+  });
+})();
+</script>

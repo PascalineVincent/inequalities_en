@@ -1,0 +1,34 @@
+---
+title: "Women's Thread"
+subtitle: "The forgotten economists · from Antiquity to today"
+toc: true
+---
+
+This thread runs through all six acts to restore the contributions of women to economic thought — contributions systematically erased from canonical textbooks.
+
+## Why a separate thread?
+
+Fewer than 20% of economics professors are women in most countries. Only three women have received the Nobel Prize in Economics since 1969. This is not accidental: women have been excluded from universities, academies, publication circles and professional networks for centuries.
+
+This thread does not aim to produce an "alternative pantheon". It poses a question: **what would economics have said if women had not been excluded?** What questions were never asked? What research was never funded? What blind spots persist?
+
+## Figures by act
+
+| Act | Figure | Contribution | What was suppressed |
+|-----|--------|-------------|---------------------|
+| I | Aspasia of Miletus (~470–400 BCE) | Rhetoric, political influence in Athens | Excluded from citizenship despite her central role |
+| II | Hildegard of Bingen (1098–1179) | Naturalist, theologian, composer | Autonomy conditioned by male ecclesiastical authority |
+| III | Louise Labé (1524–1566) | Poet, figure of merchant freedom | Liberty purchased through paternal wealth |
+| III | Mary Wollstonecraft (1759–1797) | *Vindication of the Rights of Woman* (1792) | Ignored for a century |
+| IV | Rosa Luxemburg (1871–1919) | *The Accumulation of Capital* (1913) | Assassinated, marginalised in Marxist orthodoxy |
+| IV | Beatrice Potter Webb (1858–1943) | Co-founder of the LSE, fieldwork on workers | Rarely cited in histories of thought |
+| V | Joan Robinson (1903–1983) | Imperfect competition, Cambridge Circus | Expected Nobel, never received |
+| VI | Elinor Ostrom (Nobel 2009) | The commons — neither market nor state | First Nobel to a woman, 40 years after the prize was created |
+| VI | Esther Duflo (Nobel 2019) | Experimental method and poverty | Often cited alongside her co-author Banerjee, rarely alone |
+| VI | Claudia Goldin (Nobel 2023) | Female participation and child penalty | Work on care economy still little integrated |
+
+## Closing question
+
+Would economics be different if women had not been excluded? What theories would not have been built? What data would have been collected that was not collected?
+
+Write your answer in your [logbook →](journal/index.html).

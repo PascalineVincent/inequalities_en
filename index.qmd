@@ -1,0 +1,129 @@
+---
+title: ""
+toc: false
+---
+
+```{=html}
+<style>
+.idx-hero-grid{display:grid;grid-template-columns:1.5fr 1fr;gap:1.5rem;align-items:center;}@media(max-width:760px){.idx-hero-grid{grid-template-columns:1fr}}
+.tsay-col{flex-direction:column;align-items:center;margin:0}.tsay-col .tsay-bub{border-radius:18px;margin-bottom:12px}.tsay-col .tsay-bub:before{left:50%;bottom:-14px;margin-left:-8px;border:8px solid transparent;border-top-color:#E9C46A;border-bottom:0}.tsay-big{width:150px;height:170px;flex:none;object-position:50% 20%;border-radius:50%}
+body, #quarto-content, main.content, .page-layout-article { background:#F7F9FC !important; }
+
+.idx-hero { background:#14284B; border-bottom:1px solid #0F2040; padding:3.5rem 1.5rem 3rem; }
+.idx-eyebrow { font-family:'DM Sans',sans-serif; font-size:.62rem; text-transform:uppercase; letter-spacing:.15em; color:#2C6CB0; font-weight:500; margin-bottom:.9rem; opacity:.85; }
+.idx-title { font-family:'EB Garamond',Georgia,serif; font-size:clamp(1.9rem,4vw,2.8rem); font-weight:400; line-height:1.18; color:#E3ECF8; margin-bottom:.9rem; max-width:600px; }
+.idx-title em { color:#2C6CB0; font-style:italic; }
+.idx-sub { font-family:'EB Garamond',Georgia,serif; font-size:1.02rem; color:#6868A0; line-height:1.75; max-width:480px; margin-bottom:2rem; font-style:italic; }
+.idx-ctas { display:flex; gap:.6rem; flex-wrap:wrap; }
+.idx-cta { display:inline-flex; align-items:center; gap:.4rem; background:#2C6CB0; color:#14284B; padding:.55rem 1.2rem; border-radius:4px; font-family:'DM Sans',sans-serif; font-size:.8rem; font-weight:500; text-decoration:none; transition:opacity .15s; }
+.idx-cta:hover { opacity:.85; color:#14284B; text-decoration:none; }
+.idx-cta-ghost { background:transparent; border:1px solid #3A3880; color:#7878B8; }
+.idx-cta-ghost:hover { border-color:#2C6CB0; color:#2C6CB0; }
+
+.idx-stats { display:flex; border-bottom:1px solid #D3DCE8; background:#EEF2F8; }
+.idx-stat { flex:1; padding:1rem; text-align:center; border-right:1px solid #D3DCE8; }
+.idx-stat:last-child { border-right:none; }
+.idx-stat-val { font-family:'EB Garamond',Georgia,serif; font-size:1.75rem; color:#1F4E8C; line-height:1; margin-bottom:.15rem; }
+.idx-stat-lbl { font-family:'DM Sans',sans-serif; font-size:.57rem; text-transform:uppercase; letter-spacing:.1em; color:#8A9BB5; }
+
+.idx-sec { margin:2.5rem 0 1.1rem; }
+.idx-sec-eye { font-family:'DM Sans',sans-serif; font-size:.58rem; text-transform:uppercase; letter-spacing:.13em; color:#8A9BB5; font-weight:500; margin-bottom:.3rem; }
+.idx-sec-title { font-family:'EB Garamond',Georgia,serif; font-size:1.45rem; font-weight:400; color:#14213A; margin-bottom:.2rem; border:none; }
+
+.idx-acts { display:grid; grid-template-columns:1fr 1fr; gap:.6rem; }
+.idx-act { border-radius:6px; padding:.9rem 1rem; text-decoration:none; color:inherit; transition:opacity .12s; display:flex; gap:.8rem; align-items:flex-start; border:1px solid; }
+.idx-act:hover { opacity:.8; text-decoration:none; color:inherit; }
+.idx-act-icon { font-size:1.3rem; flex-shrink:0; margin-top:.05rem; }
+.idx-act-num { font-family:'DM Mono',monospace; font-size:.57rem; margin-bottom:.12rem; opacity:.55; }
+.idx-act-period { font-family:'DM Sans',sans-serif; font-size:.58rem; text-transform:uppercase; letter-spacing:.06em; margin-bottom:.18rem; opacity:.65; }
+.idx-act-title { font-family:'EB Garamond',Georgia,serif; font-size:.97rem; line-height:1.3; }
+.idx-act-thinker { font-family:'DM Sans',sans-serif; font-size:.6rem; margin-top:.18rem; opacity:.45; }
+
+.a1 { background:rgba(15,42,82,.07);  border-color:rgba(15,42,82,.2);  } .a1 * { color:#882020; }
+.a2 { background:rgba(23,64,122,.07);  border-color:rgba(23,64,122,.2);  } .a2 * { color:#7A3808; }
+.a3 { background:rgba(31,85,160,.06);  border-color:rgba(31,85,160,.18); } .a3 * { color:#3A6010; }
+.a4 { background:rgba(42,109,184,.06);  border-color:rgba(42,109,184,.18); } .a4 * { color:#165A48; }
+.a5 { background:rgba(31,78,140,.07);  border-color:rgba(31,78,140,.2);  } .a5 * { color:#1A1860; }
+.a6 { background:rgba(79,109,154,.07);  border-color:rgba(79,109,154,.2);  } .a6 * { color:#4A2080; }
+
+.idx-activities { display:grid; grid-template-columns:1fr 1fr; gap:.6rem; margin-bottom:2.5rem; }
+.idx-activity { border:1px solid #D3DCE8; border-radius:6px; padding:.8rem .95rem; background:#F7F9FC; text-decoration:none; color:inherit; transition:border-color .12s; display:flex; gap:.7rem; align-items:flex-start; }
+.idx-activity:hover { border-color:#1F4E8C; text-decoration:none; }
+.idx-activity-icon { font-size:1.2rem; flex-shrink:0; }
+.idx-activity-name { font-family:'DM Sans',sans-serif; font-size:.8rem; font-weight:500; color:#14213A; margin-bottom:.12rem; }
+.idx-activity-desc { font-family:'EB Garamond',Georgia,serif; font-size:.83rem; color:#5A6B82; font-style:italic; line-height:1.4; }
+
+.idx-welcome { background:rgba(31,78,140,.07); border:1px solid rgba(31,78,140,.22); border-radius:4px; padding:.75rem 1rem; margin-bottom:2rem; display:none; font-family:'EB Garamond',Georgia,serif; font-size:.95rem; color:#5A4A20; }
+
+@media(max-width:640px) {
+  .idx-acts,.idx-activities { grid-template-columns:1fr; }
+  .idx-stats { flex-wrap:wrap; }
+  .idx-stat { min-width:50%; }
+}
+</style>
+
+<div class="idx-hero">
+  <div class="idx-hero-grid">
+    <div>
+      <div class="idx-eyebrow">Economic History · 25 Centuries · Interactive Course</div>
+      <h1 class="idx-title">From Aristotle to Piketty —<br><em>why inequalities persist</em></h1>
+      <p class="idx-sub">Travel through 25 centuries with Thomas, a time traveller who needs your help. Each act is a stop on his journey, with data, thinkers, a dilemma, a quiz and a logbook.</p>
+      <div class="idx-ctas">
+        <a href="interactif/quiz_diagnostic.html" class="idx-cta">🎯 Start with the diagnostic</a>
+        <a href="thomas.html" class="idx-cta idx-cta-ghost">Meet Thomas →</a>
+      </div>
+    </div>
+    <div class="idx-thomas">
+      <div class="tsay tsay-col"><div class="tsay-bub"><div class="tsay-name">Thomas</div><p>Hi, I am Thomas. My chronometer is stuck on one question: why do inequalities persist? Will you travel with me through six stops?</p></div><img class="tsay-img tsay-big" src="assets/thomas/thomas-0-happy.svg" alt="Thomas the time traveller"></div>
+    </div>
+  </div>
+</div>
+
+<div class="idx-stats">
+  <div class="idx-stat"><div class="idx-stat-val">6</div><div class="idx-stat-lbl">Acts</div></div>
+  <div class="idx-stat"><div class="idx-stat-val">18</div><div class="idx-stat-lbl">Quizzes</div></div>
+  <div class="idx-stat"><div class="idx-stat-val">12</div><div class="idx-stat-lbl">Logbook entries</div></div>
+  <div class="idx-stat"><div class="idx-stat-val">5</div><div class="idx-stat-lbl">Levels</div></div>
+</div>
+
+<div class="idx-welcome" id="idx-welcome"></div>
+
+<div class="idx-sec">
+  <div class="idx-sec-eye">The journey</div>
+  <div class="idx-sec-title">The 6 Acts</div>
+</div>
+<div class="idx-acts">
+  <a href="actes/01_antiquite.html" class="idx-act a1"><div class="idx-act-icon">🏛️</div><div><div class="idx-act-num">Act I</div><div class="idx-act-period">350 BCE → 500 CE</div><div class="idx-act-title">Inequality as Natural Order</div><div class="idx-act-thinker">Aristotle · Plato</div></div></a>
+  <a href="actes/02_feodal.html"    class="idx-act a2"><div class="idx-act-icon">⛪</div><div><div class="idx-act-num">Act II</div><div class="idx-act-period">500 → 1400</div><div class="idx-act-title">Sacred Inequality</div><div class="idx-act-thinker">Thomas Aquinas · Ibn Khaldun</div></div></a>
+  <a href="actes/03_renaissance.html" class="idx-act a3"><div class="idx-act-icon">🔭</div><div><div class="idx-act-num">Act III</div><div class="idx-act-period">1400 → 1800</div><div class="idx-act-title">Inequality as Progress</div><div class="idx-act-thinker">Smith · Rousseau · Locke</div></div></a>
+  <a href="actes/04_industrie.html"  class="idx-act a4"><div class="idx-act-icon">🏭</div><div><div class="idx-act-num">Act IV</div><div class="idx-act-period">1800 → 1910</div><div class="idx-act-title">Conflictual Inequality</div><div class="idx-act-thinker">Marx · Ricardo · Malthus</div></div></a>
+  <a href="actes/05_regulation.html" class="idx-act a5"><div class="idx-act-icon">📊</div><div><div class="idx-act-num">Act V</div><div class="idx-act-period">1910 → 1980</div><div class="idx-act-title">Regulated Inequality</div><div class="idx-act-thinker">Keynes · Piketty</div></div></a>
+  <a href="actes/06_contemporain.html" class="idx-act a6"><div class="idx-act-icon">🌐</div><div><div class="idx-act-num">Act VI</div><div class="idx-act-period">1980 → today</div><div class="idx-act-title">Measured &amp; Overflowing Inequality</div><div class="idx-act-thinker">Milanovic · Goldin</div></div></a>
+</div>
+
+<div class="idx-sec">
+  <div class="idx-sec-eye">Go further</div>
+  <div class="idx-sec-title">Activities</div>
+</div>
+<div class="idx-activities">
+  <a href="interactif/quiz.html" class="idx-activity"><div class="idx-activity-icon">🎯</div><div><div class="idx-activity-name">Global Quiz</div><div class="idx-activity-desc">15 questions across all 6 acts · +195 XP</div></div></a>
+  <a href="interactif/detective.html" class="idx-activity"><div class="idx-activity-icon">🔍</div><div><div class="idx-activity-name">Inequality Detective</div><div class="idx-activity-desc">Identify an epoch from clues · +25 XP</div></div></a>
+  <a href="interactif/debats.html" class="idx-activity"><div class="idx-activity-icon">⚖️</div><div><div class="idx-activity-name">Structured Debates</div><div class="idx-activity-desc">3 debates with argued positions · +12 XP each</div></div></a>
+  <a href="interactif/atelier_donnees.html" class="idx-activity"><div class="idx-activity-icon">📊</div><div><div class="idx-activity-name">Data Workshop</div><div class="idx-activity-desc">Gini, Kuznets, r &gt; g — read and critique · +15 XP</div></div></a>
+</div>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  if (!window.INEG) return;
+  var xp = window.INEG.loadXP();
+  if (xp.total > 0) {
+    var lev = window.INEG.getNiveau(xp.total);
+    var next = window.INEG.getNextNiveau(xp.total);
+    var el = document.getElementById('idx-welcome');
+    el.style.display = 'block';
+    el.innerHTML = 'Welcome back — Thomas is <strong style="color:#1F4E8C;">' + lev.emoji + ' ' + lev.name + '</strong> · ' + xp.total + ' XP'
+      + (next ? ' · ' + (next.threshold - xp.total) + ' XP to next level' : ' · Maximum level!');
+  }
+});
+</script>
+```

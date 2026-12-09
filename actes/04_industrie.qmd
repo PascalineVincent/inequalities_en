@@ -1,0 +1,472 @@
+---
+title: "Act IV — Conflictual Inequality"
+subtitle: "19th Century · 1800 → 1910"
+---
+
+```{=html}
+<style>
+.quarto-title-block { border-bottom: 2px solid rgba(42,109,184,.2) !important; }
+.quarto-title-block .title { color: #2A6DB8 !important; }
+.quarto-title-block .subtitle { color: #2A6DB8; opacity: .5; }
+</style>
+```
+
+
+```{r setup, include=FALSE}
+library(tibble); library(dplyr); library(plotly); library(knitr)
+```
+
+```{=html}
+<div class="acte-nav-strip">
+  <span class="acte-nav-prev">← <a href="03_renaissance.html">Renaissance</a></span>
+  <span class="acte-nav-breadcrumb">Act IV / 6 · 19th Century</span>
+  <a href="05_regulation.html">Act V →</a>
+</div>
+<div class="acte-sommaire">
+  <div class="acte-sommaire-item"><div class="acte-sommaire-icon">🏭</div><div class="acte-sommaire-label">Epoch</div><div class="acte-sommaire-sub">1800 → 1910</div></div>
+  <div class="acte-sommaire-item"><div class="acte-sommaire-icon">🧠</div><div class="acte-sommaire-label">Thinkers</div><div class="acte-sommaire-sub">Marx · Ricardo · Malthus</div></div>
+  <div class="acte-sommaire-item"><div class="acte-sommaire-icon">📊</div><div class="acte-sommaire-label">Gini</div><div class="acte-sommaire-sub">0.50 → 0.58</div></div>
+  <div class="acte-sommaire-item"><div class="acte-sommaire-icon">⚡</div><div class="acte-sommaire-label">Quiz</div><div class="acte-sommaire-sub">+75 XP max</div></div>
+  <div class="acte-sommaire-item"><div class="acte-sommaire-icon">✍️</div><div class="acte-sommaire-label">Logbook</div><div class="acte-sommaire-sub">2 questions</div></div>
+</div>
+<div class="acte-progress-strip">
+  <div class="acte-progress-item" id="prog4-journal"><span class="pip"></span>Journal read</div>
+  <div class="acte-progress-item" id="prog4-quiz"><span class="pip"></span>Quiz</div>
+  <div class="acte-progress-item" id="prog4-decision"><span class="pip"></span>Decision</div>
+  <div class="acte-progress-item" id="prog4-carnet1"><span class="pip"></span>Logbook Q1</div>
+  <div class="acte-progress-item" id="prog4-carnet2"><span class="pip"></span>Logbook Q2</div>
+</div>
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  if (!window.INEG) return;
+  var q=window.INEG.loadQuiz(),d=window.INEG.loadDecisions(),c=window.INEG.loadCarnet();
+  if(q['acte_4']) document.getElementById('prog4-quiz').classList.add('done');
+  if(d['acte_4']) document.getElementById('prog4-decision').classList.add('done');
+  if(c['acte_4_q1']&&c['acte_4_q1'].texte) document.getElementById('prog4-carnet1').classList.add('done');
+  if(c['acte_4_q2']&&c['acte_4_q2'].texte) document.getElementById('prog4-carnet2').classList.add('done');
+  document.getElementById('prog4-journal').classList.add('done');
+});
+</script>
+```
+
+::::::::: {.stage #stg-arrive data-stage="arrive" data-label="Arrival"}
+
+```{=html}
+<div class="tsay"><img class="tsay-img" src="../assets/thomas/thomas-4-surprised.svg" alt="Thomas the time traveller"><div class="tsay-bub"><div class="tsay-name">Thomas · Manchester, 1848</div><p>Manchester, 1848. Smoke, noise, and children at work from the age of six. I did not expect this to hit me so hard.</p></div></div>
+```
+
+::: {.callout-note}
+**What Act III left open**  
+Adam Smith claimed that the invisible hand transforms individual self-interest into collective good. But he himself acknowledged that the division of labour degrades the worker. Act IV shows how Ricardo, Marx and their contemporaries transform this tension into a theory of conflict.
+:::
+
+---
+
+```{=html}
+<div class="thomas-wrap">
+  <div class="thomas-card">
+    <div class="thomas-header">
+      <div class="thomas-avatar" id="thomas-avatar-4">🎒</div>
+      <div>
+        <div class="thomas-level-badge">Travel journal</div>
+        <div style="font-size:.95rem;font-weight:500;color:#C5D2E3;">Thomas — Manchester, March 1848</div>
+        <div class="thomas-xp-bar-wrap"><div class="thomas-xp-bar" id="xp-bar-4" style="width:0%"></div></div>
+        <div class="thomas-xp-val" id="xp-val-4">Loading…</div>
+      </div>
+    </div>
+        <div class="thomas-body">
+      <div class="thomas-lieu">Logbook · Manchester, 15 March 1848</div>
+      <div class="thomas-texte">
+        Smoke, noise, children working from the age of six. A man handed me the freshly printed Communist Manifesto and explained that the capitalist legally robs the worker.
+      </div>
+      <div class="thomas-note-eco">
+        <strong>Economic note</strong> Textile worker weekly wage: 7 shillings. Rent: 2s. Food: 4s. Left over: 1 shilling. A mill director earns £15/week — 60 times more.
+      </div>
+      <div class="thomas-emporte">
+        Industrial inequality is the first to be frontally challenged as a system, not an accident.
+      </div>
+    </div>
+  </div>
+</div>
+<script>
+document.addEventListener('DOMContentLoaded', function(){
+  var data = window.INEG ? window.INEG.loadXP() : null;
+  if (!data) return;
+  var lev = window.INEG.getNiveau(data.total);
+  var next = window.INEG.getNextNiveau(data.total);
+  var pct = next ? Math.round((data.total-lev.threshold)/(next.threshold-lev.threshold)*100) : 100;
+  var av = document.getElementById('thomas-avatar-4');
+  if (av) av.className = 'thomas-avatar niveau-' + (window.INEG.NIVEAUX.indexOf(lev)+1);
+  var bar = document.getElementById('xp-bar-4');
+  if (bar) bar.style.width = pct + '%';
+  var val = document.getElementById('xp-val-4');
+  if (val) val.textContent = data.total + ' XP · ' + lev.name;
+});
+</script>
+```
+
+:::::::::
+
+::::::::: {.stage #stg-ideas data-stage="ideas" data-label="Ideas"}
+
+```{=html}
+<div class="tsay"><img class="tsay-img" src="../assets/thomas/thomas-4-thinking.svg" alt="Thomas the time traveller"><div class="tsay-bub"><div class="tsay-name">Thomas · Manchester, 1848</div><p>Now inequality is argued over as a system. Some say it is natural law, others call it exploitation. Keep both lists in mind.</p></div></div>
+```
+
+## How inequality is perceived
+
+In the 19th century, inequality ceases to be invisible. It piles up in cities, pours out of chimneys, is documented by parliamentary inquiries, novels and nascent statistics. And for the first time, it is **frontally challenged as a system**.
+
+Marx does not say poverty is sad — he says it is *structurally produced* by capitalism. This changes entirely what political response is possible.
+
+## How it is justified and contested
+
+```{r penseurs-xix}
+tibble::tribble(
+  ~Thinker, ~Position, ~Key_argument,
+  "Ricardo", "Justifies",  "Iron law of wages — tend toward subsistence minimum",
+  "Malthus", "Justifies",  "Poverty inevitable — population grows faster than resources",
+  "Marx",    "Contests",   "Surplus value = legalised exploitation; capital is stolen labour",
+  "Engels",  "Contests",   "Fieldwork inquiry (Condition of the Working Class, 1845)",
+  "Mill",    "Reforms",    "Tempered liberalism — redistribution possible without destroying liberty",
+  "Proudhon","Contests",   "'Property is theft' — economic anarchism"
+) |> knitr::kable()
+```
+
+::: {.fil-femmes}
+::: {.fil-femmes-label}
+Women's Thread — Act IV
+:::
+**Rosa Luxemburg** (1871–1919): the first woman to produce a major theoretical work in Marxist economics. *The Accumulation of Capital* (1913) anticipates Keynes on effective demand and grounds imperialism in economic necessity.
+**Beatrice Potter Webb** (1858–1943): co-founder of the London School of Economics, pioneer of fieldwork on working conditions. Her research on cooperatives and trade unions shapes British labourism.
+:::
+
+:::::::::
+
+::::::::: {.stage #stg-data data-stage="data" data-label="Data"}
+
+```{=html}
+<div class="tsay"><img class="tsay-img" src="../assets/thomas/thomas-4-neutral.svg" alt="Thomas the time traveller"><div class="tsay-bub"><div class="tsay-name">Thomas · Manchester, 1848</div><p>Industrialisation, and then the numbers: wages barely move while the Gini rises. Compare three countries.</p></div></div>
+```
+
+## The data — Inequalities and industrialisation
+
+```{r gini-industrie}
+df <- tibble::tribble(
+  ~year, ~gini_uk, ~gini_france, ~gini_usa,
+  1800,  0.50, 0.49, 0.47,
+  1830,  0.55, 0.51, 0.49,
+  1860,  0.58, 0.54, 0.52,
+  1880,  0.56, 0.53, 0.55,
+  1910,  0.52, 0.50, 0.58
+)
+p <- plotly::plot_ly(df, x=~year) |>
+  plotly::add_lines(y=~gini_uk, name="United Kingdom",
+    line=list(color="#1F4E8C",width=2), text=~paste0("UK ",year,": Gini=",gini_uk)) |>
+  plotly::add_lines(y=~gini_france, name="France",
+    line=list(color="#2A5A8B",width=2), text=~paste0("France ",year,": Gini=",gini_france)) |>
+  plotly::add_lines(y=~gini_usa, name="United States",
+    line=list(color="#2A6A9A",width=2), text=~paste0("USA ",year,": Gini=",gini_usa)) |>
+  plotly::layout(xaxis=list(title=""), yaxis=list(title="Estimated Gini", range=c(0.35,0.65)),
+    hovermode="x unified", font=list(family="serif"),
+    paper_bgcolor="rgba(0,0,0,0)", plot_bgcolor="rgba(0,0,0,0)",
+    height = 340) |>
+  plotly::config(responsive = TRUE, displayModeBar = FALSE)
+p
+```
+
+:::::::::
+
+::::::::: {.stage #stg-deeper data-stage="deeper" data-label="Go deeper"}
+
+```{=html}
+<div class="tsay"><img class="tsay-img" src="../assets/thomas/thomas-4-thinking.svg" alt="Thomas the time traveller"><div class="tsay-bub"><div class="tsay-name">Thomas · Manchester, 1848</div><p>Ricardo, Malthus, Marx, marginalism, the neoclassicals: this is the densest part of the course. The cards below keep it organised.</p></div></div>
+```
+
+## Deepen with the course {#course-deepen}
+
+::: {.lead}
+This section follows the course syllabus (Sessions 4–8). Open a chapter card for the key ideas, models and authors; download the full printable handout when you want the complete text. Terms in the card are defined in the [Glossary](../seances/glossaire.html) and the formulas are gathered in [Models &amp; Formulas](../seances/formules.html).
+:::
+
+```{=html}
+<div class="cd-wrap">
+<details class="cd-card">
+<summary><span class="cd-num">Ch. 4</span><span class="cd-title">The Classics (I): Smith, Ricardo and the Labour Theory of Value (Ricardo)</span><span class="cd-sess">Session 4</span></summary>
+<div class="cd-body">
+<p class="cd-intro">Ricardo (1817) corrects Smith’s measure of value and builds the first theory of distribution among wages, profit and rent.</p>
+<h4>Key ideas from the course</h4><ul><li><b>Ricardo’s critique:</b> value depends on labour <i>embodied</i> in production, not on the labour a good can command.</li><li><b>Distribution is the central question:</b> what rises for one class falls for another.</li><li><b>Profit, accumulation and the stationary state:</b> diminishing returns on land raise rent and squeeze profit until accumulation stops.</li><li><b>Real wage data (course):</b> the real wage index rises only slowly over the industrial century (1750 = 42, 1890 = 102, 1900 = 100), while the Act IV Gini rises from .50 (1800) to .58 in the UK by 1860.</li></ul>
+<h4>Models and formulas</h4><p><span class="cd-model">Value = labour embodied</span><span class="cd-model">Rent from diminishing returns on land</span><span class="cd-model">Stationary state</span></p>
+<h4>Authors to know</h4><p><span class="cd-chip">David Ricardo</span></p>
+<div class="cd-try"><b>Think about it</b> · In Ricardo’s model who gains when land becomes scarce? Compare with the UK Gini series in the Data Workshop. <a href="../journal/index.html">Write it in your logbook →</a></div>
+<p class="cd-links"><a class="cd-pdf" href="../assets/pdf/Chapter04.pdf" download>⬇ Printable handout, Chapter 4 (PDF)</a> <a href="../seances/handouts.html#ch4">Course map</a></p>
+</div></details><details class="cd-card">
+<summary><span class="cd-num">Ch. 5</span><span class="cd-title">The Classics (II): Malthus, Mill, Say and the German Historical School</span><span class="cd-sess">Session 5</span></summary>
+<div class="cd-body">
+<p class="cd-intro">A century of debates: population, poor relief, outlets, and whether a universal economic theory exists.</p>
+<h4>Key ideas from the course</h4><ul><li><b>Malthus’s mechanism:</b> population grows faster than food unless checked, so poor relief only raises numbers (the Poor Laws debate).</li><li><b>Say’s law and the controversy over outlets:</b> supply creates its own demand; Malthus and Sismondi contest it, anticipating Keynes.</li><li><b>Mill (1848):</b> separates economic science (what is) from political decision (what ought to be); his programme includes progressive land taxation, high inheritance duties, workers’ cooperatives and votes for women.</li><li><b>Von Thünen</b> is the first to use the differential tool in economics; <b>Bastiat</b> is a radical liberal polemicist; <b>List</b> defends protection of national industry.</li><li><b>German Historical School:</b> a method of history over deduction, ending in the <i>Methodenstreit</i> (1883–84) against Menger.</li></ul>
+<h4>Models and formulas</h4><p><span class="cd-model">Say’s law: supply creates its own demand</span><span class="cd-model">Malthus: population ↑ geometrically, food ↑ arithmetically</span><span class="cd-model">Von Thünen: interest rate = (P − A)/A; natural wage = √((P − a)·a)</span></p>
+<h4>Authors to know</h4><p><span class="cd-chip">Malthus</span><span class="cd-chip">Torrens</span><span class="cd-chip">J. S. Mill</span><span class="cd-chip">von Thünen</span><span class="cd-chip">Say</span><span class="cd-chip">Bastiat</span><span class="cd-chip">List</span></p>
+<div class="cd-try"><b>Think about it</b> · Malthus opposed poor relief; Mill allowed redistribution. Which would Thomas meet in Manchester? <a href="../journal/index.html">Write it in your logbook →</a></div>
+<p class="cd-links"><a class="cd-pdf" href="../assets/pdf/Chapter05.pdf" download>⬇ Printable handout, Chapter 5 (PDF)</a> <a href="../seances/handouts.html#ch5">Course map</a></p>
+</div></details><details class="cd-card">
+<summary><span class="cd-num">Ch. 6</span><span class="cd-title">Marx and Socialism</span><span class="cd-sess">Session 6</span></summary>
+<div class="cd-body">
+<p class="cd-intro">The “social question” turns inequality into a conflict between classes, and socialist thought becomes a rival tradition.</p>
+<h4>Key ideas from the course</h4><ul><li><b>Precursors:</b> Rousseau, Babeuf (the first communist), Sismondi (theorist of crises), the Ricardian and utopian socialists.</li><li><b>Marx’s approach:</b> historical materialism, class struggle, dialectics.</li><li><b>Empirical datum:</b> Engels measured in Manchester (1845) a working-class life expectancy of 28 years against 38 for the middle classes.</li><li><b>Surplus value and alienation:</b> profit comes from surplus value (Pl); if the exploitation rate is constant and mechanisation raises q, the profit rate tends to fall.</li><li><b>Capital (1867)</b> and the role of money.</li><li><b>1848 in action:</b> Louis Blanc and Proudhon.</li><li><b>Contemporary tests:</b> Piketty on concentration, Saito on Marx as ecologist, Dardot–Laval and Ostrom on the common.</li></ul>
+<h4>Models and formulas</h4><p><span class="cd-model">Rate of exploitation e = Pl / Cv</span><span class="cd-model">Organic composition q = Cf / Cv</span><span class="cd-model">Profit rate π = Pl / (Cf + Cv) = e / (1 + q)</span></p>
+<h4>Authors to know</h4><p><span class="cd-chip">Marx</span><span class="cd-chip">Engels</span><span class="cd-chip">Sismondi</span><span class="cd-chip">Babeuf</span><span class="cd-chip">Louis Blanc</span><span class="cd-chip">Proudhon</span></p>
+<div class="cd-try"><b>Think about it</b> · Which Marxist predictions does the Act IV Gini series support, and which did the 20th century refute? <a href="../journal/index.html">Write it in your logbook →</a></div>
+<p class="cd-links"><a class="cd-pdf" href="../assets/pdf/Chapter06.pdf" download>⬇ Printable handout, Chapter 6 (PDF)</a> <a href="../seances/handouts.html#ch6">Course map</a></p>
+</div></details><details class="cd-card">
+<summary><span class="cd-num">Ch. 7</span><span class="cd-title">Marginalism and the Neoclassicals</span><span class="cd-sess">Session 7</span></summary>
+<div class="cd-body">
+<p class="cd-intro">The 1870s revolution changes the unit of analysis: from classes to individual choices at the margin.</p>
+<h4>Key ideas from the course</h4><ul><li><b>Subjective value:</b> price reflects marginal utility, not labour (Condillac, Jevons, Menger, Walras).</li><li><b>Precursors:</b> Cournot (price elasticity of demand), Dupuit (consumer surplus), Bentham (utilitarianism).</li><li><b>Reasoning “as in physics”:</b> mathematics and equilibrium become the language of the discipline.</li><li><b>Classicals vs neoclassicals:</b> distribution gives way to allocation; the social question fades from the core of theory.</li><li><b>Two limits of utilitarianism:</b> utility cannot be compared across persons, and the sum of utilities ignores who bears the cost.</li></ul>
+<h4>Models and formulas</h4><p><span class="cd-model">Marginal utility, U′(x)</span><span class="cd-model">Price elasticity ε = (∂Q/Q) / (∂p/p)</span><span class="cd-model">General equilibrium (Walras)</span></p>
+<h4>Authors to know</h4><p><span class="cd-chip">Jevons</span><span class="cd-chip">Walras</span><span class="cd-chip">Menger</span><span class="cd-chip">Cournot</span><span class="cd-chip">Dupuit</span><span class="cd-chip">Bentham</span></p>
+<div class="cd-try"><b>Think about it</b> · Marginalism removes the labour theory of value. What does that do to the argument that profit is exploitation? <a href="../journal/index.html">Write it in your logbook →</a></div>
+<p class="cd-links"><a class="cd-pdf" href="../assets/pdf/Chapter07.pdf" download>⬇ Printable handout, Chapter 7 (PDF)</a> <a href="../seances/handouts.html#ch7">Course map</a></p>
+</div></details><details class="cd-card">
+<summary><span class="cd-num">Ch. 8</span><span class="cd-title">The Affirmation of the Neoclassicals: Marshall, Edgeworth, Pigou, Pareto</span><span class="cd-sess">Session 8</span></summary>
+<div class="cd-body">
+<p class="cd-intro">Cambridge and Lausanne give the neoclassical programme its tools: supply and demand, indifference curves, externalities, the Pareto optimum.</p>
+<h4>Key ideas from the course</h4><ul><li><b>Marshall (Principles, 1890):</b> supply and demand as a cross, partial equilibrium, consumer surplus, economies of scale.</li><li><b>Edgeworth:</b> indifference curves and the Edgeworth box.</li><li><b>Pigou:</b> welfare economics and the Pigouvian tax on externalities.</li><li><b>Pareto:</b> the 20/80 law, ordinal utility and the Pareto optimum; silent on distribution.</li><li><b>Link to Act V:</b> Pigou’s wage flexibility is what Keynes attacks in 1936.</li></ul>
+<h4>Models and formulas</h4><p><span class="cd-model">Pareto optimum: nobody can gain without someone losing</span><span class="cd-model">Pigouvian tax = marginal external cost</span><span class="cd-model">Edgeworth box</span></p>
+<h4>Authors to know</h4><p><span class="cd-chip">Marshall</span><span class="cd-chip">Edgeworth</span><span class="cd-chip">Pigou</span><span class="cd-chip">Pareto</span></p>
+<div class="cd-try"><b>Think about it</b> · A Pareto-optimal outcome can be extremely unequal. Is it acceptable? Use this in the Act V debate. <a href="../journal/index.html">Write it in your logbook →</a></div>
+<p class="cd-links"><a class="cd-pdf" href="../assets/pdf/Chapter08.pdf" download>⬇ Printable handout, Chapter 8 (PDF)</a> <a href="../seances/handouts.html#ch8">Course map</a></p>
+</div></details>
+</div>
+```
+
+::: {.callout-tip}
+**Course quiz.** Test the chapters of this act in the [Course Quiz](../interactif/quiz_cours.html#cq4) (+XP for Thomas).
+:::
+
+
+
+:::::::::
+
+::::::::: {.stage #stg-dilemma data-stage="dilemma" data-label="Dilemma"}
+
+```{=html}
+<div class="tsay"><img class="tsay-img" src="../assets/thomas/thomas-4-surprised.svg" alt="Thomas the time traveller"><div class="tsay-bub"><div class="tsay-name">Thomas · Manchester, 1848</div><p>A nine-year-old works in the mill across the street, and I am asked what should be done. This one is a real dilemma.</p></div></div>
+```
+
+## Thomas's Decision
+
+```{=html}
+<div class="decision-wrap" id="decision-wrap-4">
+  <div class="decision-card">
+    <div class="decision-header">
+      <div class="decision-icon">✦</div>
+      <div>
+        <div class="decision-guide-name">Thomas — Manchester, 1848</div>
+        <div class="decision-parole">"A 9-year-old child works in the mill opposite."</div>
+      </div>
+    </div>
+    <div class="decision-body">
+      <div class="decision-lieu">Dilemma · Act IV</div>
+      <div class="decision-dilemme">
+        You are attending the parliamentary inquiry on child labour. Children aged 6 to 12
+        testify to their conditions. The mill owner argues that without this work, working-class
+        families would starve — and that restrictive laws would drive investors away.
+        <em>What do you think of this argument?</em>
+      </div>
+      <div class="decision-opts">
+        <button class="decision-opt" data-choice="a">
+          <span class="decision-opt-label">Position A — Liberal</span>
+          "The owner is right. Banning child labour would impoverish families."
+        </button>
+        <button class="decision-opt" data-choice="b">
+          <span class="decision-opt-label">Position B — Reformist</span>
+          "The law must set a minimum age. The market alone does not protect children."
+        </button>
+        <button class="decision-opt" data-choice="c">
+          <span class="decision-opt-label">Position C — Radical</span>
+          "The system that makes child labour necessary is itself illegitimate."
+        </button>
+      </div>
+      <div class="decision-echo" id="decision-echo-4">
+        <div class="decision-echo-label">Historical echo</div>
+        <span class="decision-echo-text"></span>
+      </div>
+    </div>
+    <div class="decision-footer">
+      <div>
+        <span class="decision-status-dot" id="decision-dot-4"></span>
+        <span class="decision-status-txt" id="decision-stxt-4">Awaiting your decision</span>
+      </div>
+      <button class="decision-change-btn" style="font-size:.75rem;background:none;border:none;color:#5A6B82;cursor:pointer;">Change</button>
+    </div>
+  </div>
+</div>
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  window.INEG && window.INEG.initDecision(4, {
+    a: { label: 'Position A', echo: "The argument of the mill owners of the time — explicitly defended by Nassau Senior against the Factory Acts. In practice, the British Factory Acts (1833, 1844, 1847) progressively prohibited child labour without causing the predicted catastrophe." },
+    b: { label: 'Position B', echo: "The position that ultimately prevailed. The Factory Act of 1833 prohibited the employment of children under 9 in cotton mills. Mill, Cobden and the liberal reformers supported these laws as compatible with the free market." },
+    c: { label: 'Position C', echo: "Marx and Engels's position. They argue that the very existence of child labour reveals a system where working-class families have no alternative — which invalidates the notion of a 'free contract' between employer and employee." }
+  });
+});
+</script>
+```
+
+:::::::::
+
+::::::::: {.stage #stg-qcm data-stage="qcm" data-label="Quiz"}
+
+```{=html}
+<div class="tsay"><img class="tsay-img" src="../assets/thomas/thomas-4-neutral.svg" alt="Thomas the time traveller"><div class="tsay-bub"><div class="tsay-name">Thomas · Manchester, 1848</div><p>Let us see what you retained about wages, rent and surplus value.</p></div></div>
+```
+
+## Check what stuck {#quiz-check}
+
+```{=html}
+<div class="quiz-wrap" id="quiz-acte4">
+  <div class="quiz-header">
+    <span class="quiz-label">⚡ Quiz · Act IV — 19th Century</span>
+    <span class="quiz-xp-badge">+ XP</span>
+  </div>
+  <div class="quiz-progress"></div>
+  <div class="quiz-body">Loading…</div>
+</div>
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  window.INEG && window.INEG.initQuiz('quiz-acte4', [
+    {
+      epoch: 'Marx (1867)',
+      q: "What is 'surplus value' according to Marx in Capital?",
+      opts: [
+        "The additional value created by automatic machines",
+        "The difference between the value produced by the worker and the wage paid",
+        "The profit derived from international trade",
+        "The tax levied by the state on profits"
+      ],
+      ans: 1,
+      expl: "Surplus value is the heart of Capital (1867). If a worker produces in 8 hours a value greater than his wage, the difference is appropriated by the capitalist. Marx calls this legalised exploitation — not an accidental theft, but a structural feature of the system.",
+      ref: "Marx, Capital, Book I, ch. 6–8 (1867)"
+    },
+    {
+      epoch: 'Malthus (1798)',
+      q: "Why does Malthus think poverty is inevitable?",
+      opts: [
+        "Workers are naturally lazy and lack foresight",
+        "Population grows geometrically, resources arithmetically",
+        "The state levies too much tax, discouraging investment",
+        "Machines destroy jobs faster than they create them"
+      ],
+      ans: 1,
+      expl: "In the Essay on the Principle of Population (1798), Malthus argues that any improvement in living standards encourages fertility, which recreates overpopulation and poverty. Charity is therefore counter-productive because it increases the population without increasing resources.",
+      ref: "Malthus, Essay on the Principle of Population (1798)"
+    },
+    {
+      epoch: 'Labour history',
+      q: "What is Ricardo's 'iron law of wages'?",
+      opts: [
+        "Wages cannot exceed the threshold fixed by law",
+        "Competition among workers tends to reduce wages to the subsistence minimum",
+        "Gold determines real wages under a fixed exchange system",
+        "Productivity gains are always captured by shareholders"
+      ],
+      ans: 1,
+      expl: "Ricardo argues that competition among workers inexorably drives wages toward the biological minimum of subsistence. If wages rise, the population grows, labour supply increases, and wages fall again. A theory that Marx would take up and radicalise.",
+      ref: "Ricardo, Principles of Political Economy (1817)"
+    }
+  ], 4);
+});
+</script>
+```
+
+:::::::::
+
+::::::::: {.stage #stg-logbook data-stage="logbook" data-label="Logbook"}
+
+```{=html}
+<div class="tsay"><img class="tsay-img" src="../assets/thomas/thomas-4-thinking.svg" alt="Thomas the time traveller"><div class="tsay-bub"><div class="tsay-name">Thomas · Manchester, 1848</div><p>I cannot forget the shilling left at the end of the week. Let me write it down.</p></div></div>
+```
+
+## Logbook — Act IV
+
+```{=html}
+<div class="carnet-section">
+  <div class="carnet-title">Question 1 · Labour and capital</div>
+  <div class="carnet-prompts">
+    <div class="carnet-prompt-label">To help you write</div>
+    <ul class="carnet-prompt-list">
+      <li>In what way is Marx's concept of 'surplus value' different from simple profit?</li>
+      <li>Is Ricardo's iron law of wages confirmed by 19th century data?</li>
+      <li>Can one say that wages rose in the 19th century and that Marx was wrong?</li>
+    </ul>
+  </div>
+  <textarea class="carnet-textarea" id="carnet-ta-4a1" placeholder="Your reflections on labour and capital…"></textarea>
+  <div class="carnet-actions">
+    <span class="carnet-word-count" id="carnet-wc-4a1">0 words</span>
+    <div style="display:flex;align-items:center;gap:.75rem;">
+      <span class="carnet-saved-badge" id="carnet-saved-4a1">✓ Saved (+20 XP)</span>
+      <button class="carnet-save-btn" onclick="saveCarnet_4a1()">Save</button>
+    </div>
+  </div>
+  <div class="carnet-title" style="margin-top:1.5rem;">Question 2 · Thinkers of the 19th century</div>
+  <div class="carnet-prompts">
+    <div class="carnet-prompt-label">To help you write</div>
+    <ul class="carnet-prompt-list">
+      <li>Who sees inequality as inevitable (Malthus, Ricardo) and who as constructed (Marx)?</li>
+      <li>What is the methodological difference between Engels (fieldwork) and Ricardo (deduction)?</li>
+      <li>What remains of Marx that seems still valid or invalid to you today?</li>
+    </ul>
+  </div>
+  <textarea class="carnet-textarea" id="carnet-ta-4a2" placeholder="19th century thinkers: who was right?"></textarea>
+  <div class="carnet-actions">
+    <span class="carnet-word-count" id="carnet-wc-4a2">0 words</span>
+    <div style="display:flex;align-items:center;gap:.75rem;">
+      <span class="carnet-saved-badge" id="carnet-saved-4a2">✓ Saved (+20 XP)</span>
+      <button class="carnet-save-btn" onclick="saveCarnet_4a2()">Save</button>
+    </div>
+  </div>
+</div>
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  window.INEG && window.INEG.initCarnet('4a1', 4, 1);
+  window.INEG && window.INEG.initCarnet('4a2', 4, 2);
+});
+</script>
+```
+
+:::::::::
+
+::::::::: {.stage #stg-bridge data-stage="bridge" data-label="Bridge"}
+
+```{=html}
+<div class="tsay"><img class="tsay-img" src="../assets/thomas/thomas-4-neutral.svg" alt="Thomas the time traveller"><div class="tsay-bub"><div class="tsay-name">Thomas · Manchester, 1848</div><p>Markets, classes, crises: the nineteenth century hands the next one a lot of unfinished business. Can you match the questions with the answers to come?</p></div></div>
+```
+
+## Bridge to the next act {#bridge}
+
+```{=html}
+<div class="bridge-wrap" id="bridge-4" data-act="4"></div>
+<script>
+document.addEventListener('DOMContentLoaded',function(){
+  window.INEG && window.INEG.initBridge && window.INEG.initBridge('bridge-4', 4, {"title": "Match the puzzles of the nineteenth century with the answers of the twentieth", "pairs": [["What if markets do not clear and unemployment persists?", "Keynes: effective demand"], ["How much extra income does one euro of spending create?", "The multiplier: k = 1/(1 − c)"], ["How should society protect people from hardship?", "Beveridge: social insurance"], ["Is an efficient outcome also a fair one?", "Pareto optimum: silent on distribution"]], "ok": "The twentieth century turns criticism into policy: demand management and the welfare state."});
+});
+</script>
+```
+
+::: {.callout-note}
+**Connection to Act V**  
+Marx predicted the collapse of capitalism through its internal contradictions. In the 20th century, it does not collapse — it is regulated. Keynes, the welfare state and trade unions produce the compression of inequalities of the Glorious Thirty. Act V shows how and why.
+:::
+
+```{=html}
+<div class="tsay"><img class="tsay-img" src="../assets/thomas/thomas-4-happy.svg" alt="Thomas the time traveller"><div class="tsay-bub"><div class="tsay-name">Thomas · Manchester, 1848</div><p>Next stop: 1910 to 1980. Two wars, a crash, and the state takes a central role.</p></div></div>
+```
+
+
+```{=html}
+<a class="depart-card" href="05_regulation.html"><span class="depart-eyebrow">Next stop</span><span class="depart-title">Act V — Regulated Inequality</span><span class="depart-sub">20th Century · 1910 → 1980</span><span class="depart-go">Jump with Thomas →</span></a>
+```
+
+
+:::::::::
+

@@ -1,0 +1,181 @@
+---
+title: "Diagnostic Quiz"
+subtitle: "5 minutes · Assess your starting point · Tailor your journey"
+toc: false
+---
+
+```{=html}
+<style>
+.diag-wrap { max-width:640px; margin:0 auto; }
+.diag-step { display:none; }
+.diag-step.active { display:block; }
+.diag-hero { background:#EAF0F8; border-radius:12px; padding:2rem; margin-bottom:2rem; color:#5A6B82; }
+.diag-hero-title { font-family:'EB Garamond',Georgia,serif; font-size:1.6rem; color:#14284B; margin-bottom:.5rem; }
+.diag-hero-sub { font-family:'EB Garamond',Georgia,serif; font-size:1rem; color:#3A4A60; font-style:italic; line-height:1.7; }
+.diag-progress-bar { height:4px; background:#E2E8F0; border-radius:2px; margin-bottom:2rem; overflow:hidden; }
+.diag-progress-fill { height:100%; background:#2563EB; border-radius:2px; transition:width .4s ease; }
+.diag-q-label { font-family:'DM Sans',sans-serif; font-size:.65rem; text-transform:uppercase; letter-spacing:.1em; color:#1F4E8C; font-weight:500; margin-bottom:.5rem; }
+.diag-q-text { font-family:'EB Garamond',Georgia,serif; font-size:1.25rem; color:#14284B; line-height:1.5; margin-bottom:1.25rem; font-weight:500; }
+.diag-opts { display:flex; flex-direction:column; gap:.5rem; margin-bottom:1.5rem; }
+.diag-opt { display:flex; align-items:center; gap:.75rem; border:1px solid #D3DCE8; border-radius:8px; padding:.85rem 1.1rem; cursor:pointer; background:#F4F7FB; transition:all .15s; font-family:'EB Garamond',Georgia,serif; font-size:1rem; color:#14284B; width:100%; text-align:left; }
+.diag-opt:hover { border-color:#1F4E8C; background:rgba(74,127,165,.08); }
+.diag-opt.selected { border-color:#1F4E8C; background:rgba(74,127,165,.08); color:#E0AD40; }
+.diag-opt-icon { width:32px; height:32px; border-radius:50%; background:#F1F5F9; display:flex; align-items:center; justify-content:center; font-size:1rem; flex-shrink:0; }
+.diag-opt.selected .diag-opt-icon { background:#DBEAFE; }
+.diag-btn { padding:.55rem 1.25rem; border-radius:6px; font-family:'DM Sans',sans-serif; font-size:.88rem; font-weight:500; cursor:pointer; transition:all .15s; border:none; }
+.diag-btn-primary { background:#2563EB; color:white; }
+.diag-btn-primary:hover { background:#1D4ED8; }
+.diag-result { text-align:center; padding:1rem 0 2rem; }
+.diag-result-profile { display:inline-flex; flex-direction:column; align-items:center; background:#EAF0F8; border-radius:12px; padding:2rem; margin:1.25rem 0; min-width:280px; }
+.diag-result-emoji { font-size:3rem; margin-bottom:.5rem; }
+.diag-result-level { font-family:'DM Sans',sans-serif; font-size:.65rem; text-transform:uppercase; letter-spacing:.12em; color:#1F4E8C; margin-bottom:.3rem; }
+.diag-result-name { font-family:'EB Garamond',Georgia,serif; font-size:1.4rem; color:#14284B; margin-bottom:.4rem; }
+.diag-result-desc { font-family:'EB Garamond',Georgia,serif; font-size:.9rem; color:#3A4A60; font-style:italic; line-height:1.6; }
+.diag-reco-grid { display:grid; grid-template-columns:1fr 1fr; gap:.75rem; margin:1.5rem 0; text-align:left; }
+.diag-reco-card { border:1px solid #D3DCE8; border-radius:8px; padding:1rem; background:#F4F7FB; text-decoration:none; color:inherit; transition:all .15s; display:block; }
+.diag-reco-card:hover { border-color:#1F4E8C; transform:translateY(-2px); box-shadow:0 4px 12px rgba(37,99,235,.1); text-decoration:none; }
+.diag-reco-label { font-family:'DM Sans',sans-serif; font-size:.6rem; text-transform:uppercase; letter-spacing:.1em; font-weight:500; margin-bottom:.3rem; }
+.diag-reco-title { font-family:'EB Garamond',Georgia,serif; font-size:1rem; color:#14284B; line-height:1.4; }
+.diag-reco-desc { font-family:'EB Garamond',Georgia,serif; font-size:.82rem; color:#5A6B82; font-style:italic; margin-top:.2rem; }
+.diag-tags { display:flex; gap:.4rem; flex-wrap:wrap; margin:1rem 0; justify-content:center; }
+.diag-tag { background:rgba(74,127,165,.08); color:#1F4E8C; border-radius:100px; padding:.25rem .75rem; font-family:'DM Sans',sans-serif; font-size:.72rem; font-weight:500; }
+</style>
+
+<div class="diag-wrap">
+
+<div class="diag-step active" id="step-intro">
+  <div class="diag-hero">
+    <div class="diag-hero-title">Welcome, traveller</div>
+    <p class="diag-hero-sub">Before setting off with Thomas, 5 quick questions to place your level and personalise your journey. No wrong answers — this is a portrait, not an exam.</p>
+  </div>
+  <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:.75rem;margin-bottom:2rem;">
+    <div style="background:#F4F7FB;border:1px solid #D3DCE8;border-radius:8px;padding:1rem;text-align:center;"><div style="font-size:1.5rem;margin-bottom:.3rem;">⏱️</div><div style="font-family:'DM Sans',sans-serif;font-size:.78rem;color:#5A6B82;">5 minutes</div></div>
+    <div style="background:#F4F7FB;border:1px solid #D3DCE8;border-radius:8px;padding:1rem;text-align:center;"><div style="font-size:1.5rem;margin-bottom:.3rem;">🎯</div><div style="font-family:'DM Sans',sans-serif;font-size:.78rem;color:#5A6B82;">5 questions</div></div>
+    <div style="background:#F4F7FB;border:1px solid #D3DCE8;border-radius:8px;padding:1rem;text-align:center;"><div style="font-size:1.5rem;margin-bottom:.3rem;">🗺️</div><div style="font-family:'DM Sans',sans-serif;font-size:.78rem;color:#5A6B82;">Tailored path</div></div>
+  </div>
+  <div style="text-align:center;"><button class="diag-btn diag-btn-primary" onclick="showStep('step-1')">Start →</button></div>
+</div>
+
+<div class="diag-step" id="step-1">
+  <div class="diag-progress-bar"><div class="diag-progress-fill" style="width:20%"></div></div>
+  <div class="diag-q-label">Question 1 / 5 · Your level</div>
+  <div class="diag-q-text">What is your relationship with economics and economic history?</div>
+  <div class="diag-opts" id="opts-1">
+    <button class="diag-opt" data-val="beginner" onclick="selectOpt(this,'opts-1','step-2')"><span class="diag-opt-icon">🌱</span><span>Beginner — I have never really studied economics</span></button>
+    <button class="diag-opt" data-val="intermediate" onclick="selectOpt(this,'opts-1','step-2')"><span class="diag-opt-icon">📚</span><span>Intermediate — I have basic knowledge in social sciences or history</span></button>
+    <button class="diag-opt" data-val="advanced" onclick="selectOpt(this,'opts-1','step-2')"><span class="diag-opt-icon">🎓</span><span>Advanced — I have taken undergraduate or graduate economics courses</span></button>
+  </div>
+</div>
+
+<div class="diag-step" id="step-2">
+  <div class="diag-progress-bar"><div class="diag-progress-fill" style="width:40%"></div></div>
+  <div class="diag-q-label">Question 2 / 5 · A key concept</div>
+  <div class="diag-q-text">What does Piketty's formula « r > g » mean?</div>
+  <div class="diag-opts" id="opts-2">
+    <button class="diag-opt" data-val="c" onclick="selectOpt(this,'opts-2','step-3')"><span class="diag-opt-icon">🤷</span><span>No idea</span></button>
+    <button class="diag-opt" data-val="b" onclick="selectOpt(this,'opts-2','step-3')"><span class="diag-opt-icon">💡</span><span>Vague idea — something about inequalities and capital, I think</span></button>
+    <button class="diag-opt" data-val="a" onclick="selectOpt(this,'opts-2','step-3')"><span class="diag-opt-icon">✓</span><span>I know: the return on capital exceeds economic growth → wealth concentration</span></button>
+  </div>
+</div>
+
+<div class="diag-step" id="step-3">
+  <div class="diag-progress-bar"><div class="diag-progress-fill" style="width:60%"></div></div>
+  <div class="diag-q-label">Question 3 / 5 · Your interests</div>
+  <div class="diag-q-text">What draws you most to this course? (choose the first that fits)</div>
+  <div class="diag-opts" id="opts-3">
+    <button class="diag-opt" data-val="history" onclick="selectOpt(this,'opts-3','step-4')"><span class="diag-opt-icon">🏛️</span><span>Long history — understanding how societies evolved over centuries</span></button>
+    <button class="diag-opt" data-val="data" onclick="selectOpt(this,'opts-3','step-4')"><span class="diag-opt-icon">📊</span><span>Data — measuring, comparing, critiquing indicators</span></button>
+    <button class="diag-opt" data-val="philosophy" onclick="selectOpt(this,'opts-3','step-4')"><span class="diag-opt-icon">⚖️</span><span>Debates — justice, merit, redistribution, economic philosophy</span></button>
+    <button class="diag-opt" data-val="politics" onclick="selectOpt(this,'opts-3','step-4')"><span class="diag-opt-icon">🗳️</span><span>The present — understanding contemporary inequalities and possible policies</span></button>
+  </div>
+</div>
+
+<div class="diag-step" id="step-4">
+  <div class="diag-progress-bar"><div class="diag-progress-fill" style="width:80%"></div></div>
+  <div class="diag-q-label">Question 4 / 5 · Your expectations</div>
+  <div class="diag-q-text">What do you hope to gain from this course?</div>
+  <div class="diag-opts" id="opts-4">
+    <button class="diag-opt" data-val="culture" onclick="selectOpt(this,'opts-4','step-5')"><span class="diag-opt-icon">🌍</span><span>General culture — being able to understand and join debates</span></button>
+    <button class="diag-opt" data-val="method" onclick="selectOpt(this,'opts-4','step-5')"><span class="diag-opt-icon">🔬</span><span>Method — learning to read and critique economic data</span></button>
+    <button class="diag-opt" data-val="argument" onclick="selectOpt(this,'opts-4','step-5')"><span class="diag-opt-icon">💬</span><span>Arguments — being able to defend a position on inequality issues</span></button>
+    <button class="diag-opt" data-val="degree" onclick="selectOpt(this,'opts-4','step-5')"><span class="diag-opt-icon">📝</span><span>Validation — preparing an exam or academic assignment</span></button>
+  </div>
+</div>
+
+<div class="diag-step" id="step-5">
+  <div class="diag-progress-bar"><div class="diag-progress-fill" style="width:95%"></div></div>
+  <div class="diag-q-label">Question 5 / 5 · Your pace</div>
+  <div class="diag-q-text">How much time can you dedicate per week?</div>
+  <div class="diag-opts" id="opts-5">
+    <button class="diag-opt" data-val="little" onclick="selectOpt(this,'opts-5','step-result')"><span class="diag-opt-icon">⚡</span><span>Less than 1h — I want the essentials quickly</span></button>
+    <button class="diag-opt" data-val="medium" onclick="selectOpt(this,'opts-5','step-result')"><span class="diag-opt-icon">📅</span><span>1 to 2h — one act per week, with quiz and logbook</span></button>
+    <button class="diag-opt" data-val="lots" onclick="selectOpt(this,'opts-5','step-result')"><span class="diag-opt-icon">🚀</span><span>More than 2h — I want everything: acts, activities, debates, data workshop</span></button>
+  </div>
+</div>
+
+<div class="diag-step" id="step-result">
+  <div class="diag-progress-bar"><div class="diag-progress-fill" style="width:100%"></div></div>
+  <div class="diag-result">
+    <div style="font-family:'DM Sans',sans-serif;font-size:.65rem;text-transform:uppercase;letter-spacing:.12em;color:#1F4E8C;font-weight:500;margin-bottom:.5rem;">Your starting profile</div>
+    <div class="diag-result-profile" id="result-profile">
+      <div class="diag-result-emoji" id="result-emoji">🎒</div>
+      <div class="diag-result-level" id="result-level">Discovery level</div>
+      <div class="diag-result-name" id="result-name">The Explorer</div>
+      <div class="diag-result-desc" id="result-desc">...</div>
+    </div>
+    <div class="diag-tags" id="result-tags"></div>
+    <div style="font-family:'EB Garamond',Georgia,serif;font-size:1rem;color:#14284B;font-weight:500;margin:1.5rem 0 .5rem;text-align:left;">Your starting recommendations</div>
+    <div class="diag-reco-grid" id="result-recos"></div>
+    <div style="margin-top:1.5rem;">
+      <a href="../actes/01_antiquite.html" style="display:inline-flex;align-items:center;gap:.5rem;background:#2563EB;color:white;padding:.65rem 1.4rem;border-radius:6px;font-family:'DM Sans',sans-serif;font-size:.9rem;font-weight:500;text-decoration:none;">Start Act I →</a>
+    </div>
+  </div>
+</div>
+</div>
+
+<script>
+var diagAnswers = {};
+function showStep(id) {
+  document.querySelectorAll('.diag-step').forEach(s => s.classList.remove('active'));
+  var el = document.getElementById(id);
+  if (el) { el.classList.add('active'); el.scrollIntoView({behavior:'smooth',block:'start'}); }
+  if (id === 'step-result') buildResult();
+}
+function selectOpt(btn, optsId, nextStep) {
+  document.getElementById(optsId).querySelectorAll('.diag-opt').forEach(b => b.classList.remove('selected'));
+  btn.classList.add('selected');
+  diagAnswers['q' + optsId.replace('opts-','')] = btn.dataset.val;
+  setTimeout(() => showStep(nextStep), 350);
+}
+function buildResult() {
+  var niveau = diagAnswers.q1 || 'intermediate';
+  var interet = diagAnswers.q3 || 'history';
+  var attente = diagAnswers.q4 || 'culture';
+  var temps = diagAnswers.q5 || 'medium';
+  var profiles = {
+    beginner:     { emoji:'🌱', level:'Discovery level', name:'The Explorer', desc:'You arrive without preconceptions. Often the best position to learn — you will be surprised by unexpected connections between Antiquity and today.' },
+    intermediate: { emoji:'📚', level:'Consolidation level', name:'The Consolidator', desc:'You have foundations. This course will structure, connect and challenge them with data and debates you may not yet have encountered.' },
+    advanced:     { emoji:'🎓', level:'Critical level', name:'The Analyst', desc:'You have solid foundations. This course will invite you to question them — especially on blind spots (gender, colonialism, data) that standard textbooks ignore.' }
+  };
+  var p = profiles[niveau] || profiles.intermediate;
+  document.getElementById('result-emoji').textContent = p.emoji;
+  document.getElementById('result-level').textContent = p.level;
+  document.getElementById('result-name').textContent = p.name;
+  document.getElementById('result-desc').textContent = p.desc;
+  var tagMap = {history:'Long history',data:'Data & measurement',philosophy:'Economic philosophy',politics:'Contemporary issues',culture:'General culture',method:'Critical method',argument:'Argumentation',degree:'Exam preparation'};
+  document.getElementById('result-tags').innerHTML = [tagMap[interet], tagMap[attente]].filter(Boolean).map(t => `<span class="diag-tag">${t}</span>`).join('');
+  var recos = [];
+  if (temps === 'little') {
+    recos = [{label:'🎯 Priority',color:'#2563EB',href:'../actes/01_antiquite.html',title:'The 6 acts (reading + quiz)',desc:'The essentials in 30 min per act.'},{label:'⚡ Quick',color:'#059669',href:'quiz.html',title:'Global quiz — 15 questions',desc:'Test your knowledge in 20 min.'}];
+  } else if (interet === 'data' || attente === 'method') {
+    recos = [{label:'📊 Recommended',color:'#059669',href:'atelier_donnees.html',title:'Data Workshop',desc:'Global Gini, Kuznets curve, r > g.'},{label:'🔍 Activity',color:'#7C3AED',href:'detective.html',title:'Inequality Detective',desc:'Identify an epoch from its data.'}];
+  } else if (interet === 'philosophy' || attente === 'argument') {
+    recos = [{label:'⚖️ Recommended',color:'#DC2626',href:'debats.html',title:'Structured Debates',desc:'3 debates with argued positions.'},{label:'🗺️ Journey',color:'#2563EB',href:'../actes/01_antiquite.html',title:'Start with Thomas\'s decisions',desc:'Each act has a philosophical dilemma.'}];
+  } else {
+    recos = [{label:'🚀 This way',color:'#2563EB',href:'../actes/01_antiquite.html',title:'Act I — Antiquity',desc:'The logical start of the journey.'},{label:'🏆 Goal',color:'#D97706',href:'ma_progression.html',title:'My Progress',desc:'Track Thomas and unlock levels.'}];
+  }
+  document.getElementById('result-recos').innerHTML = recos.map(r => `<a href="${r.href}" class="diag-reco-card"><div class="diag-reco-label" style="color:${r.color};">${r.label}</div><div class="diag-reco-title">${r.title}</div><div class="diag-reco-desc">${r.desc}</div></a>`).join('');
+  if (window.INEG) { var qd = window.INEG.loadQuiz(); if (!qd['diagnostic']) { qd['diagnostic']={ts:Date.now()}; window.INEG.saveQuiz(qd); window.INEG.gagne('diagnostic_complete'); } }
+}
+</script>
+```

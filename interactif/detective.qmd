@@ -1,0 +1,186 @@
+---
+title: "🔍 Inequality Detective"
+subtitle: "Activity · Identify an epoch from economic clues · +25 XP per mystery"
+toc: false
+---
+
+In this activity, you play the role of a historian who must **identify an epoch and society from raw economic clues**. No date, no name — only figures, texts and context. Draw on what you have learned in the acts.
+
+---
+
+```{=html}
+<div style="font-family:'DM Sans',sans-serif;margin-bottom:1rem;">
+  <div style="display:flex;gap:8px;margin-bottom:1.5rem;" id="detective-nav"></div>
+</div>
+<div id="detective-main" style="font-family:'DM Sans',sans-serif;"></div>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+
+  var MYSTERIES = [
+    {
+      id: 1,
+      title: 'Mystery #1 — The Bronze City',
+      xp: 25,
+      clues: [
+        { n:'Economic clue', text:'The estimated Gini of this society is 0.43. About 30% of the population has no recognised economic rights.' },
+        { n:'Legal clue', text:'There exists in this society a category of people who can be bought and sold. Their price is equivalent to 300 days of work by a free craftsman.' },
+        { n:'Philosophical clue', text:'An influential thinker of this epoch distinguishes those "born to command" from those "born to obey", and says this distinction is natural.' },
+        { n:'Demographic clue', text:'This city has about 300,000 inhabitants, of whom 100,000 belong to the category without rights.' }
+      ],
+      question: 'Which society and epoch is this?',
+      answer: 'athens',
+      accepted: ['athens', 'classical athens', 'ancient greece', 'ancient greek', 'antiquity', 'greece 350 bce', 'act i', 'act 1'],
+      explanation: 'This is Classical Athens (~350 BCE). The Gini of 0.43, 100,000 slaves out of 300,000 inhabitants, the price of 3–5 minae (≈300 days wages), and Aristotle\'s description of the slave as an "animated instrument born to obey" point unambiguously to the Athenian city-state.',
+      epoch: 'Act I — Antiquity'
+    },
+    {
+      id: 2,
+      title: 'Mystery #2 — The Grieving City',
+      xp: 25,
+      clues: [
+        { n:'Demographic clue', text:'This European city lost between 40% and 60% of its population in less than a year.' },
+        { n:'Economic clue', text:'The price of an agricultural day\'s work has risen 200% in 30 years. Emergency laws were passed to block this rise.' },
+        { n:'Legal clue', text:'A royal ordinance, issued a few years after the catastrophe, forbids workers from demanding more than their pre-disaster wage.' },
+        { n:'Gini clue', text:'The Gini coefficient fell from ~0.44 before the event to ~0.38 after — its lowest level in centuries.' }
+      ],
+      question: 'What event and epoch? (name the event and/or period)',
+      answer: 'black death',
+      accepted: ['black death', 'plague', 'the plague', 'bubonic plague', 'middle ages', '1348', '1347', '14th century', 'act ii', 'act 2'],
+      explanation: 'This is the Black Death (1347–1353) in Europe. The exceptional mortality (30–50% in France, 40–60% in some cities) created a labour scarcity and drove wages up — so much so that the King of France issued Ordinances in 1351 to block this rise.',
+      epoch: 'Act II — Middle Ages'
+    },
+    {
+      id: 3,
+      title: 'Mystery #3 — The Mill and the Smoke',
+      xp: 25,
+      clues: [
+        { n:'Spatial clue', text:'New cities spring up in decades around a new energy source. They are grey and their inhabitants have a life expectancy of 30 years.' },
+        { n:'Economic clue', text:'A parliamentary report reveals that children as young as 5 work 14 hours a day in underground galleries.' },
+        { n:'Theoretical clue', text:'An economist has just published a book arguing that poverty is inevitable because population grows faster than food resources.' },
+        { n:'Political clue', text:'A political movement has just published a text beginning "A spectre is haunting Europe." Workers are organising into trade unions for the first time.' }
+      ],
+      question: 'Which epoch and country or region?',
+      answer: 'industrial revolution',
+      accepted: ['industrial revolution', 'england 19th', '19th century', 'manchester', 'england', 'britain', '1848', 'act iv', 'act 4'],
+      explanation: 'This is industrial England in the 19th century (Act IV), around 1848. Life expectancy of 30 in industrial cities, child labour (documented by 1840s parliamentary inquiries), Malthus (Essay on Population, 1798) and the Communist Manifesto (Marx & Engels, 1848) point unambiguously to this epoch.',
+      epoch: 'Act IV — 19th Century'
+    },
+    {
+      id: 4,
+      title: 'Mystery #4 — The Golden Parenthesis',
+      xp: 25,
+      clues: [
+        { n:'Fiscal clue', text:'The marginal tax rate on the highest incomes reaches 90% in this country. An influential economist theorised the importance of effective demand.' },
+        { n:'Gini clue', text:'The income Gini fell from 0.50 to 0.32 in 40 years in rich countries — a historically unprecedented compression of inequalities.' },
+        { n:'Social clue', text:'Trade unions represent 35% of workers. Universal pension and health insurance systems are created by law.' },
+        { n:'Temporal clue', text:'This period ends around 1975–1980, when a new economic paradigm begins to dismantle what had been built.' }
+      ],
+      question: 'How is this period known? (look in Act V)',
+      answer: 'glorious thirty',
+      accepted: ['glorious thirty', 'trente glorieuses', 'post-war', 'postwar', 'golden age', 'welfare state', 'keynesian', '1945', 'act v', 'act 5'],
+      explanation: 'The Glorious Thirty (1945–1975), also called the "Golden Age of Capitalism". Keynes theorised effective demand. Highly progressive taxation (up to 90% in the USA), mass unionisation and the welfare state compressed inequalities to historically low levels — before Thatcher and Reagan reversed the trend from 1979–1980.',
+      epoch: 'Act V — 20th Century'
+    }
+  ];
+
+  var current = 0;
+  var solved = {};
+  try { solved = JSON.parse(localStorage.getItem('ineg_en_detective') || '{}'); } catch(e){}
+
+  function renderNav() {
+    var nav = document.getElementById('detective-nav');
+    nav.innerHTML = MYSTERIES.map(function(m, i) {
+      var done = solved['e' + m.id];
+      return '<button onclick="showMystery(' + i + ')" style="padding:.35rem .8rem;border-radius:6px;border:0.5px solid ' +
+        (i === current ? '#1F4E8C' : '#C8D4E0') + ';background:' +
+        (done ? '#EAF5EF' : i === current ? '#1F4E8C' : 'white') +
+        ';color:' + (done ? '#1B3A6B' : i === current ? '#FFFFFF' : '#5A6A7A') +
+        ';font-size:.8rem;cursor:pointer;">' +
+        (done ? '✓ ' : '') + 'Mystery ' + m.id + '</button>';
+    }).join('');
+  }
+
+  function showMystery(idx) {
+    current = idx;
+    renderNav();
+    var m = MYSTERIES[idx];
+    var done = solved['e' + m.id];
+
+    var html = '<div class="detective-wrap">' +
+      '<div class="detective-header">' +
+        '<span>' + m.title + '</span>' +
+        '<span style="font-family:\'DM Sans\',sans-serif;font-size:.72rem;color:' + (done ? '#F2D27A' : '#DCE8F8') + ';">+' + m.xp + ' XP · ' + m.epoch + '</span>' +
+      '</div>' +
+      '<div class="detective-body">' +
+        '<div style="font-size:.78rem;color:#5A6B82;margin-bottom:.9rem;font-family:\'DM Sans\',sans-serif;">Analyse the clues and identify the epoch or historical event.</div>';
+
+    m.clues.forEach(function(clue, i) {
+      html += '<div class="detective-indice"><div class="detective-indice-num">Clue ' + (i+1) + ' — ' + clue.n + '</div>' + clue.text + '</div>';
+    });
+
+    html += '<div style="margin-top:1.1rem;">' +
+      '<div style="font-family:\'EB Garamond\',Georgia,serif;font-weight:500;color:#14284B;margin-bottom:.5rem;">' + m.question + '</div>';
+
+    if (done) {
+      html += '<div style="background:#EAF5EF;border:0.5px solid #2A6A9A;border-radius:8px;padding:.9rem 1rem;font-size:.92rem;color:#1B3A6B;">' +
+        '✓ <strong>Solved!</strong> ' + m.explanation + '</div>';
+    } else {
+      html += '<div style="display:flex;gap:.6rem;align-items:center;">' +
+        '<input type="text" class="detective-input" id="det-input-' + m.id + '" placeholder="Your answer…" style="flex:1;" onkeydown="if(event.key===\'Enter\')checkAnswer(' + idx + ')">' +
+        '<button onclick="checkAnswer(' + idx + ')" style="background:#1F4E8C;color:#fff;border:none;padding:.7rem 1.2rem;border-radius:8px;font-family:\'DM Sans\',sans-serif;font-size:.85rem;cursor:pointer;white-space:nowrap;">Check →</button>' +
+        '</div>' +
+        '<div id="det-feedback-' + m.id + '" style="display:none;margin-top:.6rem;padding:.7rem 1rem;border-radius:8px;font-size:.88rem;"></div>';
+    }
+
+    html += '</div></div></div>';
+    document.getElementById('detective-main').innerHTML = html;
+  }
+
+  window.showMystery = showMystery;
+
+  window.checkAnswer = function(idx) {
+    var m = MYSTERIES[idx];
+    var input = document.getElementById('det-input-' + m.id);
+    var fb = document.getElementById('det-feedback-' + m.id);
+    if (!input || !fb) return;
+    var val = input.value.trim().toLowerCase()
+      .normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+
+    var ok = m.accepted.some(function(r) {
+      var r2 = r.normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+      return val.includes(r2) || r2.includes(val.split(' ')[0]);
+    });
+
+    if (ok) {
+      solved['e' + m.id] = true;
+      try { localStorage.setItem('ineg_en_detective', JSON.stringify(solved)); } catch(err){}
+      window.INEG && window.INEG.gagne('detective_resolu');
+      fb.style.display = 'block';
+      fb.style.background = '#EAF5EF';
+      fb.style.color = '#1B3A6B';
+      fb.style.borderLeft = '3px solid #2A6A9A';
+      fb.innerHTML = '<strong>✓ Correct!</strong> +25 XP earned.<br><br>' + m.explanation;
+      input.disabled = true;
+      renderNav();
+    } else {
+      fb.style.display = 'block';
+      fb.style.background = '#FBF0F0';
+      fb.style.color = '#6A1818';
+      fb.style.borderLeft = '3px solid #8B2020';
+      fb.innerHTML = '✗ Not quite. Re-read the clues — look for the epoch or event, not necessarily the exact date.';
+    }
+  };
+
+  renderNav();
+  showMystery(0);
+});
+</script>
+```
+
+---
+
+::: {.callout-tip}
+**Detective tips**  
+The clues are progressive: the first are broad, the last very specific. Try answering early to challenge yourself. Accepted answers include different formulations — epoch, event, country, century.
+:::

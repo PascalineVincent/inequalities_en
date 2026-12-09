@@ -1,0 +1,510 @@
+---
+title: "Act I — Inequality as Natural Order"
+subtitle: "Antiquity · 350 BCE → 500 CE"
+---
+
+```{=html}
+<style>
+.quarto-title-block { border-bottom: 2px solid rgba(15,42,82,.22) !important; }
+.quarto-title-block .title { color: #0F2A52 !important; }
+.quarto-title-block .subtitle { color: #0F2A52; opacity: .5; }
+</style>
+```
+
+
+```{r setup, include=FALSE}
+library(tibble); library(dplyr); library(plotly); library(knitr)
+```
+
+```{=html}
+<div class="acte-nav-strip">
+  <span class="acte-nav-prev">← <a href="../index.html">Home</a></span>
+  <span class="acte-nav-breadcrumb">Act I / 6 · Antiquity</span>
+  <a href="02_feodal.html">Act II →</a>
+</div>
+<div class="acte-sommaire">
+  <div class="acte-sommaire-item"><div class="acte-sommaire-icon">🏛️</div><div class="acte-sommaire-label">Epoch</div><div class="acte-sommaire-sub">350 BCE → 500 CE</div></div>
+  <div class="acte-sommaire-item"><div class="acte-sommaire-icon">🧠</div><div class="acte-sommaire-label">Thinkers</div><div class="acte-sommaire-sub">Aristotle · Plato · Epicurus</div></div>
+  <div class="acte-sommaire-item"><div class="acte-sommaire-icon">📊</div><div class="acte-sommaire-label">Gini</div><div class="acte-sommaire-sub">0.42 → 0.49</div></div>
+  <div class="acte-sommaire-item"><div class="acte-sommaire-icon">⚡</div><div class="acte-sommaire-label">Quiz</div><div class="acte-sommaire-sub">+75 XP max</div></div>
+  <div class="acte-sommaire-item"><div class="acte-sommaire-icon">✍️</div><div class="acte-sommaire-label">Logbook</div><div class="acte-sommaire-sub">2 questions</div></div>
+</div>
+<div class="acte-progress-strip">
+  <div class="acte-progress-item" id="prog1-journal"><span class="pip"></span>Journal read</div>
+  <div class="acte-progress-item" id="prog1-quiz"><span class="pip"></span>Quiz</div>
+  <div class="acte-progress-item" id="prog1-decision"><span class="pip"></span>Decision</div>
+  <div class="acte-progress-item" id="prog1-carnet1"><span class="pip"></span>Logbook Q1</div>
+  <div class="acte-progress-item" id="prog1-carnet2"><span class="pip"></span>Logbook Q2</div>
+</div>
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  if (!window.INEG) return;
+  var q=window.INEG.loadQuiz(),d=window.INEG.loadDecisions(),c=window.INEG.loadCarnet();
+  if(q['acte_1']) document.getElementById('prog1-quiz').classList.add('done');
+  if(d['acte_1']) document.getElementById('prog1-decision').classList.add('done');
+  if(c['acte_1_q1']&&c['acte_1_q1'].texte) document.getElementById('prog1-carnet1').classList.add('done');
+  if(c['acte_1_q2']&&c['acte_1_q2'].texte) document.getElementById('prog1-carnet2').classList.add('done');
+  document.getElementById('prog1-journal').classList.add('done');
+});
+</script>
+```
+
+---
+
+::::::::: {.stage #stg-arrive data-stage="arrive" data-label="Arrival"}
+
+```{=html}
+<div class="tsay"><img class="tsay-img" src="../assets/thomas/thomas-1-happy.svg" alt="Thomas the time traveller"><div class="tsay-bub"><div class="tsay-name">Thomas · Athens, 350 BCE</div><p>It worked! The chronometer has dropped me in Athens, 350 BCE. Stay close, because I will tell you what I see in my journal, and you will tell me what you think.</p></div></div>
+```
+
+<!-- THOMAS — Journal entry -->
+```{=html}
+<div class="thomas-wrap">
+  <div class="thomas-card">
+    <div class="thomas-header">
+      <div class="thomas-avatar niveau-1" id="thomas-avatar-1">🎒</div>
+      <div>
+        <div class="thomas-level-badge">Your travel companion</div>
+        <div style="font-size:.95rem;font-weight:500;color:#C5D2E3;">Thomas — Apprentice Traveller</div>
+        <div class="thomas-xp-bar-wrap"><div class="thomas-xp-bar" id="xp-bar-1" style="width:0%"></div></div>
+        <div class="thomas-xp-val" id="xp-val-1">0 XP</div>
+      </div>
+    </div>
+        <div class="thomas-body">
+      <div class="thomas-lieu">Logbook · Athens, 350 BCE</div>
+      <div class="thomas-texte">
+        I arrived in a city of 300,000 souls, of whom 100,000 are slaves. The philosopher Aristotle explains that the slave is an "animated instrument" — a tool that speaks. When I ask whether the tool suffers, he changes the subject.
+      </div>
+      <div class="thomas-note-eco">
+        <strong>Economic note</strong> The price of a skilled slave: 3–5 minae. A free craftsman earns 1 drachma (1/100 mina) per day — the slave pays for himself in 300 days.
+      </div>
+      <div class="thomas-emporte">
+        Ancient inequality is not a malfunction — it is the foundation of the system.
+      </div>
+    </div>
+  </div>
+</div>
+<script>
+(function(){
+  document.addEventListener('DOMContentLoaded', function(){
+    var data = window.INEG ? window.INEG.loadXP() : null;
+    if (!data) return;
+    var lev = window.INEG.getNiveau(data.total);
+    var next = window.INEG.getNextNiveau(data.total);
+    var pct = next ? Math.round((data.total-lev.threshold)/(next.threshold-lev.threshold)*100) : 100;
+    var av = document.getElementById('thomas-avatar-1');
+    if (av) av.className = 'thomas-avatar niveau-' + (window.INEG.NIVEAUX.indexOf(lev)+1);
+    var bar = document.getElementById('xp-bar-1');
+    if (bar) bar.style.width = pct + '%';
+    var val = document.getElementById('xp-val-1');
+    if (val) val.textContent = data.total + ' XP · ' + lev.name;
+  });
+})();
+</script>
+```
+
+:::::::::
+
+::::::::: {.stage #stg-ideas data-stage="ideas" data-label="Ideas"}
+
+```{=html}
+<div class="tsay"><img class="tsay-img" src="../assets/thomas/thomas-1-thinking.svg" alt="Thomas the time traveller"><div class="tsay-bub"><div class="tsay-name">Thomas · Athens, 350 BCE</div><p>Everyone here treats inequality as natural. Watch how Aristotle and Plato justify it, and notice what each of them conveniently leaves out.</p></div></div>
+```
+
+## How inequality is perceived
+
+Ancient inequality is **ontological**: it precedes economics. It is not the result of a system — it is the condition of the system.
+
+Aristotle distinguishes *oikonomia* (rational household management) from *chrematistics* (unlimited accumulation), which he condemns as unnatural. A founding paradox: the same philosophy justifies slavery and criticises greed.
+
+## How it is justified
+
+```{r penseurs-table}
+tibble::tribble(
+  ~Thinker, ~Justification, ~`Blind spot`,
+  "Aristotle", "Natural hierarchies",           "The slave as 'animated instrument'",
+  "Plato",     "Myth of the metals",            "Equality reserved for the guardians",
+  "Epicurus",  "Voluntary frugality",           "Addresses only free men",
+  "Xenophon",  "Efficient household management","Women as resource, not as subjects"
+) |> knitr::kable()
+```
+
+::: {.fil-femmes}
+::: {.fil-femmes-label}
+Women's Thread — Act I
+:::
+**Aspasia of Miletus** (~470–400 BCE): companion of Pericles, influential rhetorician, excluded
+from citizenship despite her central intellectual role in Athens. Her case illustrates how
+the regime of *ontological* inequality applies simultaneously to slaves and free women.
+Aristotle does not include women among beings capable of full political reason.
+:::
+
+:::::::::
+
+::::::::: {.stage #stg-data data-stage="data" data-label="Data"}
+
+```{=html}
+<div class="tsay"><img class="tsay-img" src="../assets/thomas/thomas-1-neutral.svg" alt="Thomas the time traveller"><div class="tsay-bub"><div class="tsay-name">Thomas · Athens, 350 BCE</div><p>Now the numbers. Historians estimate how unequal a society was with the Gini coefficient: 0 means perfect equality, 1 means one person owns everything.</p></div></div>
+```
+
+## The data
+
+```{r gini-antiquite}
+df <- tibble::tribble(
+  ~society,             ~gini, ~year,
+  "Classical Athens",    0.42,  -400,
+  "Republican Rome",     0.43,  -100,
+  "Imperial Rome",       0.49,   100,
+  "Roman Egypt",         0.45,   200,
+  "Byzantium",           0.41,   600
+) |> dplyr::mutate(society = forcats::fct_reorder(society, year))
+
+p <- ggplot2::ggplot(df, ggplot2::aes(
+  x = society, y = gini,
+  text = paste0(society, "<br>Estimated Gini: ", gini, "<br>ca. ",
+                ifelse(year < 0, paste0(abs(year), " BCE"), paste0(year, " CE")))
+)) +
+  ggplot2::geom_col(fill = "#1F4E8C", alpha = .75, width = .6) +
+  ggplot2::geom_hline(yintercept = .40, linetype = "dashed",
+                       color = "#1F4E8C", linewidth = .5) +
+  ggplot2::annotate("text", x = .7, y = .41,
+                     label = "extraction threshold (Milanovic)", hjust = 0,
+                     size = 3, color = "#1F4E8C") +
+  ggplot2::scale_y_continuous(limits = c(0, .65)) +
+  ggplot2::labs(x = NULL, y = "Estimated Gini",
+                caption = "Source: Milanovic, Lindert & Williamson (2011)") +
+  ggplot2::theme_minimal(base_size = 11, base_family = "serif") +
+  ggplot2::theme(panel.grid.minor = ggplot2::element_blank(),
+                  panel.grid.major.x = ggplot2::element_blank())
+
+plotly::ggplotly(p, tooltip = "text", height = 340) |>
+  plotly::layout(margin = list(l=45, r=10, t=10, b=55),
+                 autosize = TRUE) |>
+  plotly::config(responsive = TRUE, displayModeBar = FALSE)
+```
+
+*Estimated Gini coefficients in Antiquity. 0 = perfect equality; 1 = total inequality.*
+
+:::::::::
+
+::::::::: {.stage #stg-deeper data-stage="deeper" data-label="Go deeper"}
+
+```{=html}
+<div class="tsay"><img class="tsay-img" src="../assets/thomas/thomas-1-thinking.svg" alt="Thomas the time traveller"><div class="tsay-bub"><div class="tsay-name">Thomas · Athens, 350 BCE</div><p>Back home, my professor turned all this into a course. The cards below hold the models, the authors and the full handouts. They are optional, but worth opening.</p></div></div>
+```
+
+## Deepen with the course {#course-deepen}
+
+::: {.lead}
+This section follows the course syllabus (Session 1). Open a chapter card for the key ideas, models and authors; download the full printable handout when you want the complete text. Terms in the card are defined in the [Glossary](../seances/glossaire.html) and the formulas are gathered in [Models &amp; Formulas](../seances/formules.html).
+:::
+
+```{=html}
+<div class="cd-wrap">
+<details class="cd-card">
+<summary><span class="cd-num">Ch. 1</span><span class="cd-title">Ancient and Medieval Thought (antiquity part)</span><span class="cd-sess">Session 1</span></summary>
+<div class="cd-body">
+<p class="cd-intro">From Mesopotamia and Egypt (land empires) to the Phoenician and Greek sea empires and Rome, economic thought is born inside household management, not in markets.</p>
+<h4>Key ideas from the course</h4><ul><li><b>Oikonomia vs chrematistics.</b> Xenophon coins “economics” (household management); Aristotle condemns accumulation of money for its own sake as unnatural.</li><li><b>Use value vs exchange value.</b> Aristotle separates what a good is for from what it fetches, the seed of all later value theory.</li><li><b>Money as convention.</b> For Plato, money is a social convention whose value is guaranteed by political power.</li><li><b>Plato’s ideal city:</b> 5,040 citizens in three castes, sometimes read as a forerunner of communism.</li><li><b>Why it matters for inequality:</b> natural slavery and hierarchy are justified as part of the order of things, the “natural inequality” thesis of Act I.</li></ul>
+<h4>Models and formulas</h4><p><span class="cd-model">Oikonomia → chrematistics (natural vs mercantile)</span><span class="cd-model">Use value ≠ exchange value</span></p>
+<h4>Authors to know</h4><p><span class="cd-chip">Xenophon</span><span class="cd-chip">Plato</span><span class="cd-chip">Aristotle</span></p>
+<div class="cd-try"><b>Think about it</b> · Aristotle accepts household trade but condemns profit-seeking exchange. Where would he put a modern bank? <a href="../journal/index.html">Write it in your logbook →</a></div>
+<p class="cd-links"><a class="cd-pdf" href="../assets/pdf/Chapter01.pdf" download>⬇ Printable handout, Chapter 1 (PDF)</a> <a href="../seances/handouts.html#ch1">Course map</a></p>
+</div></details>
+</div>
+```
+
+::: {.callout-tip}
+**Course quiz.** Test the chapters of this act in the [Course Quiz](../interactif/quiz_cours.html#cq1) (+XP for Thomas).
+:::
+
+## Suggested readings
+
+```{=html}
+<div class="lectures-block">
+  <div class="lectures-label">Further reading — Act I</div>
+  <div class="lecture-item">
+    <span class="lecture-type essentiel">Essential</span>
+    <div>
+      <div class="lecture-ref">Aristotle — <em>Politics</em>, Book I (trans. C.D.C. Reeve, Hackett)</div>
+      <div class="lecture-desc">Read chapters 4–7 on natural slavery in particular. Short, dense, indispensable.</div>
+    </div>
+  </div>
+  <div class="lecture-item">
+    <span class="lecture-type essentiel">Essential</span>
+    <div>
+      <div class="lecture-ref">Milanovic B. — <em>Global Inequality</em> (2016), Appendix A</div>
+      <div class="lecture-desc">Method for estimating historical Gini coefficients. Accessible and rigorous.</div>
+    </div>
+  </div>
+  <div class="lecture-item">
+    <span class="lecture-type approfond">In-depth</span>
+    <div>
+      <div class="lecture-ref">Moses Finley — <em>The Ancient Economy</em> (1973, University of California Press)</div>
+      <div class="lecture-desc">The classic thesis: the ancient economy cannot be read through modern categories.</div>
+    </div>
+  </div>
+  <div class="lecture-item">
+    <span class="lecture-type culture">Culture</span>
+    <div>
+      <div class="lecture-ref">Spartacus — Stanley Kubrick (1960)</div>
+      <div class="lecture-desc">Historical fiction on the slave revolt. Watch with a critical eye on Hollywood reconstruction.</div>
+    </div>
+  </div>
+  <div class="lecture-item">
+    <span class="lecture-type donnees">Data</span>
+    <div>
+      <div class="lecture-ref"><a href="https://wid.world" target="_blank">wid.world</a> — World Inequality Database</div>
+      <div class="lecture-desc">To compare ancient Gini figures with contemporary data. Explore the "Historical" tab.</div>
+    </div>
+  </div>
+</div>
+```
+
+```{=html}
+<div class="doc-tache">
+  <div class="doc-tache-label">🔍 Documentary task</div>
+  <p>
+    Find a primary source or archival image representing ancient slavery (Greek pottery,
+    inscription, Roman legal text). Note in your logbook: what does this document represent?
+    What does it reveal about the <em>normalisation</em> of inequality?
+  </p>
+</div>
+```
+
+---
+
+- Rousseau, J.-J. — *Discourse on the Origin of Inequality* (1755)
+- Finley, M.I. — *Economy and Society in Ancient Greece* (Penguin)
+- Garnsey, P. — *Ideas of Slavery from Aristotle to Augustine* (Cambridge, 1996)
+
+:::::::::
+
+::::::::: {.stage #stg-dilemma data-stage="dilemma" data-label="Dilemma"}
+
+```{=html}
+<div class="tsay"><img class="tsay-img" src="../assets/thomas/thomas-1-surprised.svg" alt="Thomas the time traveller"><div class="tsay-bub"><div class="tsay-name">Thomas · Athens, 350 BCE</div><p>Uh-oh. In the Agora, Aristotle has just asked my opinion about slavery, in public. I need an advisor. What would you tell me?</p></div></div>
+```
+
+## Thomas's Decision {#decision}
+
+```{=html}
+<div class="decision-wrap" id="decision-wrap-1">
+  <div class="decision-card">
+    <div class="decision-header">
+      <div class="decision-icon">✦</div>
+      <div>
+        <div class="decision-guide-name">Thomas — Agora of Athens, 350 BCE</div>
+        <div class="decision-parole">"Aristotle asks my opinion on the nature of the slave."</div>
+      </div>
+    </div>
+    <div class="decision-body">
+      <div class="decision-lieu">Dilemma · Act I</div>
+      <div class="decision-dilemme">
+        Aristotle explains that some are born to command, others to obey —
+        it is nature that decides. When you ask him how to tell them apart,
+        he answers: "by their capacity for reason." You look at the slaves in the street.
+        <em>How do you respond to the philosopher?</em>
+      </div>
+      <div class="decision-opts">
+        <button class="decision-opt" data-choice="a">
+          <span class="decision-opt-label">Position A — Aristotle</span>
+          "He is right. Nature knows best. Every society needs order."
+        </button>
+        <button class="decision-opt" data-choice="b">
+          <span class="decision-opt-label">Position B — Reformist</span>
+          "Order can exist without slavery. Legal compulsion would suffice."
+        </button>
+        <button class="decision-opt" data-choice="c">
+          <span class="decision-opt-label">Position C — Critical</span>
+          "'Nature' is the word we use to avoid saying 'power'. I reject the framework."
+        </button>
+      </div>
+      <div class="decision-echo" id="decision-echo-1">
+        <div class="decision-echo-label">Historical echo</div>
+        <span class="decision-echo-text"></span>
+      </div>
+    </div>
+    <div class="decision-footer">
+      <div>
+        <span class="decision-status-dot" id="decision-dot-1"></span>
+        <span class="decision-status-txt" id="decision-stxt-1">Awaiting your decision</span>
+      </div>
+      <button class="decision-change-btn" style="font-size:.75rem;background:none;border:none;color:#5A6B82;cursor:pointer;">Change</button>
+    </div>
+  </div>
+</div>
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  window.INEG && window.INEG.initDecision(1, {
+    a: { label: 'Position A', echo: "You join Burke and Hayek two millennia later: natural or functional hierarchies deserve to be preserved. Efficiency takes precedence over equality in principle." },
+    b: { label: 'Position B', echo: "You anticipate the Enlightenment reformers: Smith will acknowledge the division of labour but criticise slavery as economically inefficient. The system can be humanised without being abolished." },
+    c: { label: 'Position C', echo: "You anticipate Marx and the feminist economists: 'nature' is a political construction. Aristotle says 'nature' where he should say 'relation of domination'. This radical reading will be that of the abolitionists." }
+  });
+});
+</script>
+```
+
+:::::::::
+
+::::::::: {.stage #stg-qcm data-stage="qcm" data-label="Quiz"}
+
+```{=html}
+<div class="tsay"><img class="tsay-img" src="../assets/thomas/thomas-1-neutral.svg" alt="Thomas the time traveller"><div class="tsay-bub"><div class="tsay-name">Thomas · Athens, 350 BCE</div><p>Before the chronometer lets me leave, it wants to check what stuck. Three questions. Take your time.</p></div></div>
+```
+
+## Check what stuck {#quiz-check}
+
+<!-- QUIZ ACT I -->
+```{=html}
+<div class="quiz-wrap" id="quiz-acte1">
+  <div class="quiz-header">
+    <span class="quiz-label">⚡ Quiz · Act I — Antiquity</span>
+    <span class="quiz-xp-badge">+ XP</span>
+  </div>
+  <div class="quiz-progress"></div>
+  <div class="quiz-body">Loading…</div>
+</div>
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  window.INEG && window.INEG.initQuiz('quiz-acte1', [
+    {
+      epoch: 'Ancient Greece',
+      q: "Aristotle distinguishes oikonomia from chrematistics. What does he condemn as 'unnatural'?",
+      opts: [
+        "The rational management of the household",
+        "The accumulation of money for its own sake",
+        "The redistribution of agricultural land",
+        "Maritime trade between city-states"
+      ],
+      ans: 1,
+      expl: "Chrematistics refers to the art of accumulating money as an end in itself. Oikonomia — the rational management of household resources — is valued by Aristotle. Unlimited accumulation is condemned because it has no natural end.",
+      ref: "Aristotle, Politics, I, 8–10"
+    },
+    {
+      epoch: 'Antiquity — data',
+      q: "According to Milanovic's estimates, what type of historical event tends to reduce the Gini in ancient societies?",
+      opts: [
+        "Military conquest of new territory",
+        "A major epidemic or demographic catastrophe",
+        "The introduction of a new currency",
+        "Expansion of maritime trade"
+      ],
+      ans: 1,
+      expl: "Demographic shocks (epidemics, wars) mechanically reduce inequalities by destroying wealth and raising the price of labour. This grim paradox recurs with the Black Death in the Middle Ages.",
+      ref: "Milanovic, Lindert & Williamson, 2011"
+    },
+    {
+      epoch: 'Political philosophy',
+      q: "What is the basis of the hierarchical society Plato proposes in The Republic?",
+      opts: [
+        "Inherited family wealth",
+        "The myth of the metals — gold, silver, bronze according to nature",
+        "Election by free citizens",
+        "Physical and military strength"
+      ],
+      ans: 1,
+      expl: "Plato's 'myth of the metals' justifies a natural hierarchy: guardians (gold) govern, auxiliaries (silver) defend, producers (bronze) work. Equality is reserved among guardians themselves.",
+      ref: "Plato, The Republic, III"
+    }
+  ], 1);
+});
+</script>
+```
+
+:::::::::
+
+::::::::: {.stage #stg-logbook data-stage="logbook" data-label="Logbook"}
+
+```{=html}
+<div class="tsay"><img class="tsay-img" src="../assets/thomas/thomas-1-thinking.svg" alt="Thomas the time traveller"><div class="tsay-bub"><div class="tsay-name">Thomas · Athens, 350 BCE</div><p>Let me write this down while it is fresh. There are no perfect answers here, so use your own words.</p></div></div>
+```
+
+## Logbook — Act I {#carnet}
+
+```{=html}
+<div class="carnet-section">
+  <div class="carnet-title">Question 1 · Perception of inequality</div>
+  <div class="carnet-prompts">
+    <div class="carnet-prompt-label">To help you write</div>
+    <ul class="carnet-prompt-list">
+      <li>How does 'ontological' inequality differ from 'constructed' inequality?</li>
+      <li>Can one be a philosopher of justice and legitimise slavery? How does Aristotle hold these two positions together?</li>
+      <li>Are there contemporary equivalents of justification by 'nature'?</li>
+    </ul>
+  </div>
+  <textarea class="carnet-textarea" id="carnet-ta-1a1"
+    placeholder="Start writing here — your notes are saved locally in your browser…"></textarea>
+  <div class="carnet-actions">
+    <span class="carnet-word-count" id="carnet-wc-1a1">0 words</span>
+    <div style="display:flex;align-items:center;gap:.75rem;">
+      <span class="carnet-saved-badge" id="carnet-saved-1a1">✓ Saved (+20 XP)</span>
+      <button class="carnet-save-btn" onclick="saveCarnet_1a1()">Save</button>
+    </div>
+  </div>
+
+  <div class="carnet-title" style="margin-top:1.5rem;">Question 2 · The data</div>
+  <div class="carnet-prompts">
+    <div class="carnet-prompt-label">To help you write</div>
+    <ul class="carnet-prompt-list">
+      <li>What does a Gini of 0.49 in Imperial Rome reveal? Compare with a contemporary country.</li>
+      <li>Why is it difficult to estimate the Gini for ancient societies? What sources do historians use?</li>
+      <li>Milanovic's 'extraction threshold' (0.40): what does this mean in concrete terms?</li>
+    </ul>
+  </div>
+  <textarea class="carnet-textarea" id="carnet-ta-1a2"
+    placeholder="Your observations on the data…"></textarea>
+  <div class="carnet-actions">
+    <span class="carnet-word-count" id="carnet-wc-1a2">0 words</span>
+    <div style="display:flex;align-items:center;gap:.75rem;">
+      <span class="carnet-saved-badge" id="carnet-saved-1a2">✓ Saved (+20 XP)</span>
+      <button class="carnet-save-btn" onclick="saveCarnet_1a2()">Save</button>
+    </div>
+  </div>
+</div>
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  window.INEG && window.INEG.initCarnet('1a1', 1, 1);
+  window.INEG && window.INEG.initCarnet('1a2', 1, 2);
+});
+</script>
+```
+
+:::::::::
+
+::::::::: {.stage #stg-bridge data-stage="bridge" data-label="Bridge"}
+
+```{=html}
+<div class="tsay"><img class="tsay-img" src="../assets/thomas/thomas-1-neutral.svg" alt="Thomas the time traveller"><div class="tsay-bub"><div class="tsay-name">Thomas · Athens, 350 BCE</div><p>The chronometer is humming. Before it jumps, it needs me to carry across the questions Athens left unanswered. Can you help me match them with their next answers?</p></div></div>
+```
+
+## Bridge to the next act {#bridge}
+
+```{=html}
+<div class="bridge-wrap" id="bridge-1" data-act="1"></div>
+<script>
+document.addEventListener('DOMContentLoaded',function(){
+  window.INEG && window.INEG.initBridge && window.INEG.initBridge('bridge-1', 1, {"title": "Match what Athens left unanswered", "pairs": [["Aristotle: chasing money for its own sake is unnatural", "The Church bans lending at interest (usury)"], ["Aristotle: a good has a use value and an exchange value", "Aquinas’s “just price”: a fair exchange between equals"], ["Plato: a city of three castes (gold, silver, bronze)", "The three orders: those who pray, fight and work"], ["Aristotle: some are born to command, others to obey", "An order willed by God (Isidore, Aquinas)"]], "ok": "Notice how the Middle Ages do not drop Greek ideas. They give them a new, sacred foundation."});
+});
+</script>
+```
+
+::: {.callout-note}
+**Connection to the next act**  
+Aristotle justified inequality through *nature*. Act II will show how the medieval Church
+reinterprets this argument: the hierarchy is no longer natural — it is *willed by God*.
+Same result, different justification — and different blind spots.
+:::
+
+```{=html}
+<div class="tsay"><img class="tsay-img" src="../assets/thomas/thomas-1-happy.svg" alt="Thomas the time traveller"><div class="tsay-bub"><div class="tsay-name">Thomas · Athens, 350 BCE</div><p>Ready? Next stop: the Middle Ages, 500 to 1400. Inequality stops being merely natural and becomes sacred.</p></div></div>
+```
+
+
+```{=html}
+<a class="depart-card" href="02_feodal.html"><span class="depart-eyebrow">Next stop</span><span class="depart-title">Act II — Sacred Inequality</span><span class="depart-sub">Middle Ages · 500 → 1400</span><span class="depart-go">Jump with Thomas →</span></a>
+```
+
+
+:::::::::
+

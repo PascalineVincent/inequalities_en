@@ -1,0 +1,202 @@
+---
+title: "📊 Data Workshop"
+subtitle: "Read, question and critique indicators · +15 XP per completed workshop"
+toc: true
+---
+
+```{r setup, include=FALSE}
+library(tibble); library(dplyr); library(plotly)
+```
+
+Understanding inequalities means understanding **how they are measured** — and the limits of that measurement. Each workshop presents an interactive chart with guided questions.
+
+---
+
+## Workshop 1 — Income vs wealth: the great divide
+
+```{r gini-mondial}
+df <- tibble::tribble(
+  ~country,       ~gini_inc, ~gini_wlt, ~region,
+  "Denmark",       0.29, 0.64, "N. Europe",
+  "Sweden",        0.27, 0.62, "N. Europe",
+  "Germany",       0.32, 0.67, "Europe",
+  "France",        0.30, 0.65, "Europe",
+  "Italy",         0.34, 0.61, "S. Europe",
+  "United States", 0.39, 0.87, "Americas",
+  "Brazil",        0.53, 0.77, "Americas",
+  "China",         0.38, 0.71, "Asia",
+  "India",         0.35, 0.75, "Asia",
+  "South Africa",  0.63, 0.82, "Africa"
+)
+
+p1 <- ggplot2::ggplot(df, ggplot2::aes(gini_inc, gini_wlt, color=region,
+  text=paste0(country,"<br>Income Gini: ",gini_inc,"  Wealth Gini: ",gini_wlt))) +
+  ggplot2::geom_abline(slope=1, intercept=0, linetype="dashed", color="#E2E8F0") +
+  ggplot2::geom_point(size=4, alpha=.85) +
+  ggplot2::geom_text(ggplot2::aes(label=country), vjust=-1, size=2.8, family="sans") +
+  ggplot2::scale_color_brewer(palette="Set2") +
+  ggplot2::labs(x="Income Gini", y="Wealth Gini", color=NULL,
+    caption="Sources: OECD, WID.world · estimates 2022–2023") +
+  ggplot2::theme_minimal(base_size=11) +
+  ggplot2::theme(legend.position="bottom", panel.grid.minor=ggplot2::element_blank())
+
+plotly::ggplotly(p1, tooltip = "text", height = 340) |>
+  plotly::config(responsive = TRUE, displayModeBar = FALSE)
+```
+
+```{=html}
+<div class="atelier-wrap">
+  <div class="atelier-header">Workshop 1 questions</div>
+  <div class="atelier-question">
+    All points lie <em>above</em> the diagonal. What does this mean?
+    Why is wealth always more unequally distributed than income?
+    Are the United States a special case compared to other rich countries?
+  </div>
+  <div style="padding:.5rem 1.25rem 1rem;">
+    <textarea class="carnet-textarea" id="carnet-ta-at1" placeholder="Your observations…" style="min-height:100px;"></textarea>
+    <div class="carnet-actions" style="margin-top:.5rem;">
+      <span class="carnet-word-count" id="carnet-wc-at1">0 words</span>
+      <div style="display:flex;align-items:center;gap:.75rem;">
+        <span class="carnet-saved-badge" id="carnet-saved-at1">✓ Saved (+15 XP)</span>
+        <button class="carnet-save-btn" onclick="saveAtelier('at1')">Save</button>
+      </div>
+    </div>
+  </div>
+</div>
+```
+
+---
+
+## Workshop 2 — Does the Kuznets curve hold?
+
+Simon Kuznets (1955) proposed a hypothesis: inequalities first rise during industrialisation, then fall spontaneously with development — an inverted U.
+
+```{r kuznets}
+df_k <- tibble::tibble(
+  gdp = c(500,1000,2000,4000,8000,15000,25000,40000),
+  gini = c(.32,.40,.48,.52,.49,.43,.35,.31),
+  label = c("Subsistence","Take-off","Industrialisation","Peak",
+            "Growth","Services","Developed","Advanced")
+)
+p2 <- ggplot2::ggplot(df_k, ggplot2::aes(gdp, gini,
+    text=paste0(label,"<br>GDP/cap: $",gdp,"<br>Gini: ",gini))) +
+  ggplot2::geom_line(color="#2563EB", linewidth=1.2) +
+  ggplot2::geom_point(color="#2563EB", size=3) +
+  ggplot2::scale_x_log10(labels=scales::dollar_format()) +
+  ggplot2::annotate("point", x=39000, y=.47, color="#DC2626", size=5, shape=17) +
+  ggplot2::annotate("text",  x=39000, y=.50, label="USA 2023", size=3, color="#DC2626") +
+  ggplot2::annotate("point", x=13000, y=.38, color="#059669", size=5, shape=17) +
+  ggplot2::annotate("text",  x=13000, y=.41, label="China 2023", size=3, color="#059669") +
+  ggplot2::labs(x="GDP per capita (log, USD)", y="Estimated Gini",
+    caption="Kuznets curve schema + contemporary counter-examples") +
+  ggplot2::theme_minimal(base_size=11) +
+  ggplot2::theme(panel.grid.minor=ggplot2::element_blank())
+plotly::ggplotly(p2, tooltip = "text", height = 340) |>
+  plotly::config(responsive = TRUE, displayModeBar = FALSE)
+```
+
+```{=html}
+<div class="atelier-wrap">
+  <div class="atelier-header">Workshop 2 questions</div>
+  <div class="atelier-question">
+    The United States and China (triangles) deviate from the Kuznets curve. How do you
+    interpret these counter-examples? Can the fall in inequalities be automatic — or does it
+    require political choices? What do the Glorious Thirty tell us on this point?
+  </div>
+  <div style="padding:.5rem 1.25rem 1rem;">
+    <textarea class="carnet-textarea" id="carnet-ta-at2" placeholder="Your observations on Kuznets…" style="min-height:100px;"></textarea>
+    <div class="carnet-actions" style="margin-top:.5rem;">
+      <span class="carnet-word-count" id="carnet-wc-at2">0 words</span>
+      <div style="display:flex;align-items:center;gap:.75rem;">
+        <span class="carnet-saved-badge" id="carnet-saved-at2">✓ Saved (+15 XP)</span>
+        <button class="carnet-save-btn" onclick="saveAtelier('at2')">Save</button>
+      </div>
+    </div>
+  </div>
+</div>
+```
+
+---
+
+## Workshop 3 — Understanding r > g
+
+Piketty shows that when the return on capital **r** exceeds the growth rate **g**, wealth accumulates faster than labour income. Here is the historical data.
+
+```{r rg-data}
+df_rg <- tibble::tribble(
+  ~period,              ~r,   ~g,
+  "Middle Ages",         4.5,  0.2,
+  "18th century",        5.0,  0.5,
+  "19th century",        5.0,  1.5,
+  "1913-1950",           3.5,  1.5,
+  "1950-1980",           4.0,  4.5,
+  "1980-2010",           4.5,  2.5,
+  "2010-2020",           5.0,  1.8,
+  "Projection 2100",     4.0,  1.2
+)
+
+p3 <- plotly::plot_ly(df_rg, x=~period) |>
+  plotly::add_bars(y=~r, name="r (capital return %)", marker=list(color="#2563EB"),
+    text=~paste0(period,"<br>r=",r,"%")) |>
+  plotly::add_bars(y=~g, name="g (growth %)", marker=list(color="#059669"),
+    text=~paste0(period,"<br>g=",g,"%")) |>
+  plotly::layout(
+    barmode="group", xaxis=list(title=""), yaxis=list(title="Rate (%)"),
+    hovermode="x unified", font=list(family="sans"),
+    paper_bgcolor="rgba(0,0,0,0)", plot_bgcolor="rgba(0,0,0,0)",
+    shapes=list(list(type="rect",x0=3.5,x1=4.5,y0=0,y1=5,
+      fillcolor="rgba(5,150,105,.07)",line=list(width=0))),
+    annotations=list(list(x=4,y=4.8,text="Glorious Thirty\ng > r",showarrow=FALSE,
+      font=list(size=10,color="#059669")))
+  )
+p3
+```
+
+::: {.callout-tip}
+**The exception of the Glorious Thirty**  
+This is the only period where g > r durably. Piketty explains: wealth destruction by two world wars, very progressive taxation (up to 91% in the USA), powerful unions. Without these political counter-forces, r > g is the rule.
+:::
+
+```{=html}
+<div class="atelier-wrap">
+  <div class="atelier-header">Workshop 3 questions</div>
+  <div class="atelier-question">
+    The period 1950–1980 is the only one where g > r. What policies made this possible?
+    Since 1980, r > g has returned. What economic instruments could correct this tendency?
+    Is Piketty's proposed global wealth tax realistic?
+  </div>
+  <div style="padding:.5rem 1.25rem 1rem;">
+    <textarea class="carnet-textarea" id="carnet-ta-at3" placeholder="Your reflections on r > g…" style="min-height:100px;"></textarea>
+    <div class="carnet-actions" style="margin-top:.5rem;">
+      <span class="carnet-word-count" id="carnet-wc-at3">0 words</span>
+      <div style="display:flex;align-items:center;gap:.75rem;">
+        <span class="carnet-saved-badge" id="carnet-saved-at3">✓ Saved (+15 XP)</span>
+        <button class="carnet-save-btn" onclick="saveAtelier('at3')">Save</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  ['at1','at2','at3'].forEach(function(id) {
+    var ta = document.getElementById('carnet-ta-' + id);
+    var wc = document.getElementById('carnet-wc-' + id);
+    if (!ta) return;
+    try { var s = JSON.parse(localStorage.getItem('ineg_en_ateliers')||'{}'); if(s[id]) ta.value=s[id]; } catch(e){}
+    ta.addEventListener('input', function() {
+      if(wc) wc.textContent = ta.value.trim().split(/\s+/).filter(Boolean).length + ' words';
+    });
+  });
+  window.saveAtelier = function(id) {
+    var ta = document.getElementById('carnet-ta-' + id); if(!ta||!ta.value.trim()) return;
+    var data={}; try{data=JSON.parse(localStorage.getItem('ineg_en_ateliers')||'{}');}catch(e){}
+    var isNew=!data[id]; data[id]=ta.value.trim();
+    localStorage.setItem('ineg_en_ateliers', JSON.stringify(data));
+    if(isNew && window.INEG) window.INEG.gagne('atelier_donnees');
+    var badge=document.getElementById('carnet-saved-'+id);
+    if(badge){badge.classList.add('show');setTimeout(function(){badge.classList.remove('show');},2500);}
+  };
+});
+</script>
+```

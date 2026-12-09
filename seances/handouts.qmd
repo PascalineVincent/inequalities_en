@@ -1,0 +1,29 @@
+---
+title: "Course Map and Handouts"
+subtitle: "12 chapters · 12 sessions · 6 acts"
+---
+
+::: {.lead}
+The course follows twelve chapters, each with a printable handout. Every chapter is linked to one or more acts of the platform, where the same ideas are met through Thomas, the quizzes, the logbook and the debates.
+:::
+
+```{=html}
+<div class="hd-wrap"><table class="hd-table"><thead><tr><th>#</th><th>Chapter</th><th>Platform act</th><th>Session</th><th>Handout</th></tr></thead><tbody><tr id="ch1"><td>1</td><td>Ancient and Medieval Thought</td><td><a href="../actes/01_antiquite.html#course-deepen">Acts I–II</a></td><td>Session 1</td><td><a href="../assets/pdf/Chapter01.pdf" download>PDF</a></td></tr><tr id="ch2"><td>2</td><td>The Birth of Political Economy: Mercantilism</td><td><a href="../actes/03_renaissance.html#course-deepen">Act III</a></td><td>Session 2</td><td><a href="../assets/pdf/Chapter02.pdf" download>PDF</a></td></tr><tr id="ch3"><td>3</td><td>The Physiocrats</td><td><a href="../actes/03_renaissance.html#course-deepen">Act III</a></td><td>Session 3</td><td><a href="../assets/pdf/Chapter03.pdf" download>PDF</a></td></tr><tr id="ch4"><td>4</td><td>The Classics (I): Smith, Ricardo, the Labour Theory of Value</td><td><a href="../actes/03_renaissance.html#course-deepen">Acts III–IV</a></td><td>Session 4</td><td><a href="../assets/pdf/Chapter04.pdf" download>PDF</a></td></tr><tr id="ch5"><td>5</td><td>The Classics (II): Malthus, Mill, Say, the German Historical School</td><td><a href="../actes/04_industrie.html#course-deepen">Act IV</a></td><td>Session 5</td><td><a href="../assets/pdf/Chapter05.pdf" download>PDF</a></td></tr><tr id="ch6"><td>6</td><td>Marx and Socialism</td><td><a href="../actes/04_industrie.html#course-deepen">Act IV</a></td><td>Session 6</td><td><a href="../assets/pdf/Chapter06.pdf" download>PDF</a></td></tr><tr id="ch7"><td>7</td><td>Marginalism and the Neoclassicals</td><td><a href="../actes/04_industrie.html#course-deepen">Acts IV–V</a></td><td>Session 7</td><td><a href="../assets/pdf/Chapter07.pdf" download>PDF</a></td></tr><tr id="ch8"><td>8</td><td>The Affirmation of the Neoclassicals</td><td><a href="../actes/04_industrie.html#course-deepen">Acts IV–V</a></td><td>Session 8</td><td><a href="../assets/pdf/Chapter08.pdf" download>PDF</a></td></tr><tr id="ch9"><td>9</td><td>The Keynesian Revolution</td><td><a href="../actes/05_regulation.html#course-deepen">Act V</a></td><td>Session 9</td><td><a href="../assets/pdf/Chapter09.pdf" download>PDF</a></td></tr><tr id="ch10"><td>10</td><td>Samuelson and the Neoclassical Synthesis</td><td><a href="../actes/05_regulation.html#course-deepen">Act V</a></td><td>Session 10</td><td><a href="../assets/pdf/Chapter10.pdf" download>PDF</a></td></tr><tr id="ch11"><td>11</td><td>Monetarism and the New Classical Macroeconomics</td><td><a href="../actes/05_regulation.html#course-deepen">Acts V–VI</a></td><td>Session 11</td><td><a href="../assets/pdf/Chapter11.pdf" download>PDF</a></td></tr><tr id="ch12"><td>12</td><td>The State of Economics Today and Women Economists</td><td><a href="../actes/06_contemporain.html#course-deepen">Act VI</a></td><td>Session 12</td><td><a href="../assets/pdf/Chapter12.pdf" download>PDF</a></td></tr></tbody></table></div>
+<p><a class="cd-pdf" href="../assets/pdf/Syllabus.pdf" download>⬇ Download the full syllabus (PDF)</a></p>
+```
+
+## How the pieces fit together
+
+| Activity | Purpose |
+|---|---|
+| Read the act with Thomas | Context and key authors |
+| **Deepen with the course** (inside each act) | Key ideas, models and authors per chapter |
+| Course quiz | Test the chapters, earn XP |
+| Logbook | Reflective answers |
+| Debates | Argue both sides with the authors |
+| Data Workshop | Read Gini and tax series against the ideas of the time |
+| [Glossary](glossaire.html) and [Models &amp; Formulas](formules.html) | Revision tools |
+
+## Assessment in the original course
+
+Two course questions (5 points each) and a 10-point multiple-choice test. The platform activities (XP, quizzes, logbook, debates) are formative; the syllabus proposes optional bonus points for completing them.

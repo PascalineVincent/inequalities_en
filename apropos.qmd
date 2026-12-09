@@ -1,0 +1,54 @@
+---
+title: "About"
+subtitle: "This site · its sources · the role of AI"
+toc: false
+---
+
+```{=html}
+<style>
+.ap-grid { display:grid; grid-template-columns:1fr 1fr; gap:1.25rem; margin:2rem 0; }
+.ap-card { border:1px solid #D3DCE8; border-radius:10px; padding:1.35rem 1.25rem; background:#F4F7FB; }
+.ap-card-icon { font-size:1.5rem; margin-bottom:.6rem; }
+.ap-card-title { font-family:'DM Sans',sans-serif; font-size:.85rem; font-weight:600; color:#14284B; margin-bottom:.4rem; }
+.ap-card-text { font-family:'EB Garamond',Georgia,serif; font-size:.95rem; color:#5A6B82; line-height:1.7; font-style:italic; }
+.ap-ai-box { background:#EAF0F8; border-radius:10px; padding:1.75rem 2rem; margin:2rem 0; color:#5A6B82; }
+.ap-ai-title { font-family:'DM Sans',sans-serif; font-size:.65rem; text-transform:uppercase; letter-spacing:.13em; color:#1F4E8C; margin-bottom:.75rem; }
+.ap-ai-text { font-family:'EB Garamond',Georgia,serif; font-size:1.05rem; line-height:1.8; color:#3A4A60; }
+.ap-ai-text strong { color:#14284B; font-style:normal; }
+.ap-ai-text em { color:#5A6B82; }
+.ap-tasks { display:grid; grid-template-columns:1fr 1fr; gap:.65rem; margin:1rem 0; }
+.ap-task { background:rgba(255,255,255,.05); border:1px solid rgba(255,255,255,.08); border-radius:8px; padding:.85rem 1rem; }
+.ap-task-label { font-family:'DM Sans',sans-serif; font-size:.6rem; text-transform:uppercase; letter-spacing:.1em; margin-bottom:.25rem; }
+.ap-task-label.yes { color:#34D399; }
+.ap-task-label.no  { color:#F87171; }
+.ap-task-text { font-family:'EB Garamond',Georgia,serif; font-size:.9rem; color:#3A4A60; line-height:1.55; }
+@media(max-width:600px) { .ap-grid,.ap-tasks { grid-template-columns:1fr; } }
+</style>
+
+<div class="ap-grid">
+  <div class="ap-card"><div class="ap-card-icon">🎓</div><div class="ap-card-title">Educational context</div><div class="ap-card-text">Undergraduate / graduate course in economics and economic history. Designed for a self-directed 8–10 hour journey, with option for in-person use for debates and logbook sharing.</div></div>
+  <div class="ap-card"><div class="ap-card-icon">📊</div><div class="ap-card-title">Data sources</div><div class="ap-card-text">World Inequality Database (wid.world), OECD, Milanovic, Lindert & Williamson (2011) estimates, Our World in Data. All charts are reproducible — R code is visible in each act.</div></div>
+  <div class="ap-card"><div class="ap-card-icon">📚</div><div class="ap-card-title">Academic references</div><div class="ap-card-text">Piketty (2013, 2019), Milanovic (2016), Goldin (2021, 2023), Rawls (1971), Marx (1867), Smith (1776), Rousseau (1755), Ibn Khaldun (1377). Each act lists essential and further readings.</div></div>
+  <div class="ap-card"><div class="ap-card-icon">⚖️</div><div class="ap-card-title">Licence and reuse</div><div class="ap-card-text">Content under CC BY-NC-SA 4.0 — free to reuse and adapt for non-commercial purposes, with attribution and sharing under the same terms.</div></div>
+</div>
+```
+
+## The role of artificial intelligence
+
+```{=html}
+<div class="ap-ai-box">
+  <div class="ap-ai-title">AI Transparency — Claude (Anthropic)</div>
+  <p class="ap-ai-text">This site was designed and developed with the assistance of <strong>Claude</strong>, an AI assistant by Anthropic. The AI played the role of a <em>production tool</em> — not an intellectual authority. Here is what it did, and what it did not do.</p>
+  <div class="ap-tasks">
+    <div class="ap-task"><div class="ap-task-label yes">✓ What the AI produced</div><div class="ap-task-text">Site architecture in Quarto, R chart code, interactive HTML/CSS/JS components (quiz, logbook, XP system), page layout and Thomas's narrative.</div></div>
+    <div class="ap-task"><div class="ap-task-label no">✗ What the AI did not do</div><div class="ap-task-text">Choose the authors studied, define critical angles (gender, colonialism), select data, validate historical claims, or decide on pedagogical positions.</div></div>
+    <div class="ap-task"><div class="ap-task-label yes">✓ Human review</div><div class="ap-task-text">All bibliographic references, quantitative data and historical interpretations were read and validated by the course author.</div></div>
+    <div class="ap-task"><div class="ap-task-label no">✗ Known limitations</div><div class="ap-task-text">AI can produce factual errors. If you spot an inaccuracy, please flag it — primary sources remain the final arbiter.</div></div>
+  </div>
+</div>
+```
+
+::: {.callout-note}
+**Why this transparency?**  
+The use of AI in academic contexts raises legitimate questions about authenticity and intellectual responsibility. This site publicly acknowledges this usage: AI is a formatting and development tool, not a source of knowledge. The scientific content, editorial choices and pedagogical responsibility remain entirely human.
+:::

@@ -1,0 +1,466 @@
+---
+title: "Act II — Sacred Inequality"
+subtitle: "Middle Ages · 500 → 1400"
+---
+
+```{=html}
+<style>
+.quarto-title-block { border-bottom: 2px solid rgba(23,64,122,.22) !important; }
+.quarto-title-block .title { color: #17407A !important; }
+.quarto-title-block .subtitle { color: #17407A; opacity: .5; }
+</style>
+```
+
+
+```{r setup, include=FALSE}
+library(tibble); library(dplyr); library(plotly); library(knitr)
+```
+
+```{=html}
+<div class="acte-nav-strip">
+  <span class="acte-nav-prev">← <a href="01_antiquite.html">Antiquity</a></span>
+  <span class="acte-nav-breadcrumb">Act II / 6 · Middle Ages</span>
+  <a href="03_renaissance.html">Act III →</a>
+</div>
+<div class="acte-sommaire">
+  <div class="acte-sommaire-item"><div class="acte-sommaire-icon">⛪</div><div class="acte-sommaire-label">Epoch</div><div class="acte-sommaire-sub">500 → 1400</div></div>
+  <div class="acte-sommaire-item"><div class="acte-sommaire-icon">🧠</div><div class="acte-sommaire-label">Thinkers</div><div class="acte-sommaire-sub">Thomas Aquinas · Ibn Khaldun</div></div>
+  <div class="acte-sommaire-item"><div class="acte-sommaire-icon">📊</div><div class="acte-sommaire-label">Gini</div><div class="acte-sommaire-sub">0.38 → 0.44</div></div>
+  <div class="acte-sommaire-item"><div class="acte-sommaire-icon">⚡</div><div class="acte-sommaire-label">Quiz</div><div class="acte-sommaire-sub">+75 XP max</div></div>
+  <div class="acte-sommaire-item"><div class="acte-sommaire-icon">✍️</div><div class="acte-sommaire-label">Logbook</div><div class="acte-sommaire-sub">2 questions</div></div>
+</div>
+<div class="acte-progress-strip">
+  <div class="acte-progress-item" id="prog2-journal"><span class="pip"></span>Journal read</div>
+  <div class="acte-progress-item" id="prog2-quiz"><span class="pip"></span>Quiz</div>
+  <div class="acte-progress-item" id="prog2-decision"><span class="pip"></span>Decision</div>
+  <div class="acte-progress-item" id="prog2-carnet1"><span class="pip"></span>Logbook Q1</div>
+  <div class="acte-progress-item" id="prog2-carnet2"><span class="pip"></span>Logbook Q2</div>
+</div>
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  if (!window.INEG) return;
+  var q=window.INEG.loadQuiz(),d=window.INEG.loadDecisions(),c=window.INEG.loadCarnet();
+  if(q['acte_2']) document.getElementById('prog2-quiz').classList.add('done');
+  if(d['acte_2']) document.getElementById('prog2-decision').classList.add('done');
+  if(c['acte_2_q1']&&c['acte_2_q1'].texte) document.getElementById('prog2-carnet1').classList.add('done');
+  if(c['acte_2_q2']&&c['acte_2_q2'].texte) document.getElementById('prog2-carnet2').classList.add('done');
+  document.getElementById('prog2-journal').classList.add('done');
+});
+</script>
+```
+
+::::::::: {.stage #stg-arrive data-stage="arrive" data-label="Arrival"}
+
+```{=html}
+<div class="tsay"><img class="tsay-img" src="../assets/thomas/thomas-2-surprised.svg" alt="Thomas the time traveller"><div class="tsay-bub"><div class="tsay-name">Thomas · Paris, 1349</div><p>Paris, January 1349. The streets are half empty. The Black Death has just killed about a third of the city. Keep a scarf over your face, and your eyes open.</p></div></div>
+```
+
+::: {.callout-note}
+**What Act I left open**  
+Aristotle justified inequality through *nature* — some are born to command. But he also condemned chrematistics. Act II shows how the feudal order takes up this framework and sacralises it: the hierarchy is no longer natural — it is willed by God.
+:::
+
+---
+
+```{=html}
+<div class="thomas-wrap">
+  <div class="thomas-card">
+    <div class="thomas-header">
+      <div class="thomas-avatar" id="thomas-avatar-2">🎒</div>
+      <div>
+        <div class="thomas-level-badge">Travel journal</div>
+        <div style="font-size:.95rem;font-weight:500;color:#C5D2E3;">Thomas — Paris, winter 1348</div>
+        <div class="thomas-xp-bar-wrap"><div class="thomas-xp-bar" id="xp-bar-2" style="width:0%"></div></div>
+        <div class="thomas-xp-val" id="xp-val-2">Loading…</div>
+      </div>
+    </div>
+        <div class="thomas-body">
+      <div class="thomas-lieu">Logbook · Paris, January 1349</div>
+      <div class="thomas-texte">
+        The Plague killed a third of the city in six months. The survivors who worked yesterday for almost nothing are suddenly demanding double. The lords call it ingratitude. I call it economics.
+      </div>
+      <div class="thomas-note-eco">
+        <strong>Economic note</strong> Before the Plague: 1 denier/day for an agricultural labourer. After (1380): 3–4 deniers. The Ordinances of 1351 tried to freeze wages — in vain.
+      </div>
+      <div class="thomas-emporte">
+        Even a catastrophe can reduce inequalities — if it redistributes the balance of power.
+      </div>
+    </div>
+  </div>
+</div>
+<script>
+document.addEventListener('DOMContentLoaded', function(){
+  var data = window.INEG ? window.INEG.loadXP() : null;
+  if (!data) return;
+  var lev = window.INEG.getNiveau(data.total);
+  var next = window.INEG.getNextNiveau(data.total);
+  var pct = next ? Math.round((data.total-lev.threshold)/(next.threshold-lev.threshold)*100) : 100;
+  var av = document.getElementById('thomas-avatar-2');
+  if (av) av.className = 'thomas-avatar niveau-' + (window.INEG.NIVEAUX.indexOf(lev)+1);
+  var bar = document.getElementById('xp-bar-2');
+  if (bar) bar.style.width = pct + '%';
+  var val = document.getElementById('xp-val-2');
+  if (val) val.textContent = data.total + ' XP · ' + lev.name;
+});
+</script>
+```
+
+:::::::::
+
+::::::::: {.stage #stg-ideas data-stage="ideas" data-label="Ideas"}
+
+```{=html}
+<div class="tsay"><img class="tsay-img" src="../assets/thomas/thomas-2-thinking.svg" alt="Thomas the time traveller"><div class="tsay-bub"><div class="tsay-name">Thomas · Paris, 1349</div><p>Here inequality is not just natural, it is willed by God: those who pray, those who fight, those who work. Listen to the theologians, and to a North African historian.</p></div></div>
+```
+
+## How inequality is perceived
+
+The feudal order produces a radically different justification from Antiquity: inequality is no longer natural — it is **theological**. God willed the three orders — those who pray, those who fight, those who work — and to question this is to question divine will.
+
+Thomas Aquinas takes up Aristotle but integrates him into a Christian framework: earthly hierarchy reflects celestial order. Inequality is providentially useful.
+
+## How it is justified
+
+```{r penseurs-feodal}
+tibble::tribble(
+  ~Thinker, ~Justification, ~`Central flaw`,
+  "Thomas Aquinas",    "Hierarchy willed by God",          "Who decides the divine interpretation?",
+  "Isidore of Seville","The 3 orders as natural order",    "Total social immobility",
+  "Ibn Khaldun",       "Cycles of asabiyya (cohesion)",    "Applies only to tribal societies",
+  "John Wycliffe",     "Dominium founded on grace",         "Challenges the Church — condemned"
+) |> knitr::kable()
+```
+
+::: {.fil-femmes}
+::: {.fil-femmes-label}
+Women's Thread — Act II
+:::
+**Hildegard of Bingen** (1098–1179): abbess, composer, naturalist, theologian.
+Her case illustrates the medieval paradox: the convent as a space of intellectual autonomy
+for elite women, but a space entirely dependent on male ecclesiastical authority.
+The exception proves the rule: gender inequality is as ontological as status inequality.
+:::
+
+:::::::::
+
+::::::::: {.stage #stg-data data-stage="data" data-label="Data"}
+
+```{=html}
+<div class="tsay"><img class="tsay-img" src="../assets/thomas/thomas-2-neutral.svg" alt="Thomas the time traveller"><div class="tsay-bub"><div class="tsay-name">Thomas · Paris, 1349</div><p>The plague is also a rare experiment. When workers become scarce, what happens to inequality? The numbers tell us.</p></div></div>
+```
+
+## The data — The Black Death effect
+
+```{r gini-pest}
+df <- tibble::tribble(
+  ~period,                     ~gini, ~year,
+  "Europe, before Plague (1300)", 0.44,  1300,
+  "Black Death peak (1350)",      0.38,  1350,
+  "Recovery (1400)",              0.41,  1400,
+  "Late Middle Ages (1450)",      0.43,  1450
+) |> dplyr::mutate(period = forcats::fct_reorder(period, year))
+
+p <- ggplot2::ggplot(df, ggplot2::aes(
+  x = year, y = gini, group = 1,
+  text = paste0(period, "<br>Gini: ", gini)
+)) +
+  ggplot2::geom_line(color = "#1F4E8C", linewidth = 1) +
+  ggplot2::geom_point(color = "#1F4E8C", size = 3) +
+  ggplot2::geom_vline(xintercept = 1347, linetype = "dashed", color = "#1F4E8C", linewidth = .5) +
+  ggplot2::annotate("text", x = 1349, y = .435, label = "Black Death", hjust = 0,
+                     size = 3, color = "#1F4E8C") +
+  ggplot2::scale_y_continuous(limits = c(.35, .48)) +
+  ggplot2::labs(x = NULL, y = "Estimated Gini (Europe)",
+                caption = "Source: Milanovic & al. (2011), estimates for Western Europe") +
+  ggplot2::theme_minimal(base_size = 11, base_family = "serif") +
+  ggplot2::theme(panel.grid.minor = ggplot2::element_blank())
+
+plotly::ggplotly(p, tooltip = "text", height = 340) |>
+  plotly::layout(margin = list(l=45, r=10, t=10, b=55),
+                 autosize = TRUE) |>
+  plotly::config(responsive = TRUE, displayModeBar = FALSE)
+```
+
+*The demographic shock of the Black Death produces a compression of inequalities — rare in pre-industrial history.*
+
+:::::::::
+
+::::::::: {.stage #stg-deeper data-stage="deeper" data-label="Go deeper"}
+
+```{=html}
+<div class="tsay"><img class="tsay-img" src="../assets/thomas/thomas-2-thinking.svg" alt="Thomas the time traveller"><div class="tsay-bub"><div class="tsay-name">Thomas · Paris, 1349</div><p>The course goes further on the just price, usury and Ibn Khaldun. Open a card if you want the full detail.</p></div></div>
+```
+
+## Deepen with the course {#course-deepen}
+
+::: {.lead}
+This section follows the course syllabus (Session 1). Open a chapter card for the key ideas, models and authors; download the full printable handout when you want the complete text. Terms in the card are defined in the [Glossary](../seances/glossaire.html) and the formulas are gathered in [Models &amp; Formulas](../seances/formules.html).
+:::
+
+```{=html}
+<div class="cd-wrap">
+<details class="cd-card">
+<summary><span class="cd-num">Ch. 1</span><span class="cd-title">Ancient and Medieval Thought (medieval part)</span><span class="cd-sess">Session 1</span></summary>
+<div class="cd-body">
+<p class="cd-intro">The Middle Ages add a religious and legal layer: money, price and lending are moral questions, and feudal order is presented as sacred.</p>
+<h4>Key ideas from the course</h4><ul><li><b>Good money is stable money:</b> for Oresme money belongs to the community, not the Prince; a ruler who clips or debases coins gains short-term but creates inflation and harms trade.</li><li><b>The “just price”:</b> Aristotle requires a buyer free in his choice and a seller not in a position of strength; for Aquinas an exchange is just when both feel better off, a fair exchange between equals rather than a cost-fixed price.</li><li><b>Lending at interest:</b> Aristotle calls interest unnatural (money should not “breed” money); the scholastic ban on usury is kept in principle, while Aquinas and successors look for ways to soften it.</li><li><b>The beginnings of feudalism</b> turn land and obligation into the basis of status: the three orders of Act II.</li><li><b>Link to the data:</b> the Black Death’s fall in the European Gini (.44 → .38) shows how far prices of labour could override a moral price.</li></ul>
+<h4>Models and formulas</h4><p><span class="cd-model">Just price = fair exchange between equals</span><span class="cd-model">Usury ban and its scholastic exceptions</span></p>
+<h4>Authors to know</h4><p><span class="cd-chip">Isidore of Seville</span><span class="cd-chip">Thomas Aquinas</span><span class="cd-chip">Ibn Khaldun</span><span class="cd-chip">John Wycliffe</span></p>
+<div class="cd-try"><b>Think about it</b> · Was the Statute of Labourers (1351) a “fair exchange between equals”? Use the Aristotle/Aquinas criteria. <a href="../journal/index.html">Write it in your logbook →</a></div>
+<p class="cd-links"><a class="cd-pdf" href="../assets/pdf/Chapter01.pdf" download>⬇ Printable handout, Chapter 1 (PDF)</a> <a href="../seances/handouts.html#ch1">Course map</a></p>
+</div></details>
+</div>
+```
+
+::: {.callout-tip}
+**Course quiz.** Test the chapters of this act in the [Course Quiz](../interactif/quiz_cours.html#cq2) (+XP for Thomas).
+:::
+
+```{=html}
+<div class="lectures-block">
+  <div class="lectures-label">Further reading — Act II</div>
+  <div class="lecture-item"><span class="lecture-type essentiel">Essential</span><div>
+    <div class="lecture-ref">Ibn Khaldun — <em>Muqaddimah</em> (1377), ch. II and III</div>
+    <div class="lecture-desc">The first theory of economic and political cycles. Available in Franz Rosenthal's English translation.</div>
+  </div></div>
+  <div class="lecture-item"><span class="lecture-type approfond">In-depth</span><div>
+    <div class="lecture-ref">Cohn Jr., S. — <em>The Black Death Transformed</em> (Arnold, 2002)</div>
+    <div class="lecture-desc">The economic and social effects of the Plague. Revises the classic narrative.</div>
+  </div></div>
+  <div class="lecture-item"><span class="lecture-type culture">Culture</span><div>
+    <div class="lecture-ref">B.R. Ambedkar — <em>Annihilation of Caste</em> (1936)</div>
+    <div class="lecture-desc">Direct connection: the caste system as ontological inequality persisting into the 20th century.</div>
+  </div></div>
+  <div class="lecture-item"><span class="lecture-type donnees">Data</span><div>
+    <div class="lecture-ref">Our World in Data — <a href="https://ourworldindata.org/economic-history" target="_blank">Economic History</a></div>
+    <div class="lecture-desc">Charts on medieval real wages and their evolution post-Plague.</div>
+  </div></div>
+</div>
+```
+
+:::::::::
+
+::::::::: {.stage #stg-dilemma data-stage="dilemma" data-label="Dilemma"}
+
+```{=html}
+<div class="tsay"><img class="tsay-img" src="../assets/thomas/thomas-2-surprised.svg" alt="Thomas the time traveller"><div class="tsay-bub"><div class="tsay-name">Thomas · Paris, 1349</div><p>Surviving serfs are asking me what to do. The lords call their demands ingratitude. Which side do I take? Be honest.</p></div></div>
+```
+
+## Thomas's Decision
+
+```{=html}
+<div class="decision-wrap" id="decision-wrap-2">
+  <div class="decision-card">
+    <div class="decision-header">
+      <div class="decision-icon">✦</div>
+      <div>
+        <div class="decision-guide-name">Thomas — Paris, 1349</div>
+        <div class="decision-parole">"Surviving serfs are asking my advice."</div>
+      </div>
+    </div>
+    <div class="decision-body">
+      <div class="decision-lieu">Dilemma · Act II</div>
+      <div class="decision-dilemme">
+        After the Plague, a group of surviving serfs asks your advice. They want to
+        negotiate better wages — they know they have power now. But the lord invokes
+        divine order and anti-wage laws. <em>What do you advise them?</em>
+      </div>
+      <div class="decision-opts">
+        <button class="decision-opt" data-choice="a">
+          <span class="decision-opt-label">Option A — Conservative</span>
+          "Accept the established order. Divine law and the lord must be respected."
+        </button>
+        <button class="decision-opt" data-choice="b">
+          <span class="decision-opt-label">Option B — Pragmatic</span>
+          "Negotiate quietly, exploit your de facto power without open confrontation."
+        </button>
+        <button class="decision-opt" data-choice="c">
+          <span class="decision-opt-label">Option C — Subversive</span>
+          "The 'divine' order is a construction of the powerful. Demand your rights collectively."
+        </button>
+      </div>
+      <div class="decision-echo" id="decision-echo-2">
+        <div class="decision-echo-label">Historical echo</div>
+        <span class="decision-echo-text"></span>
+      </div>
+    </div>
+    <div class="decision-footer">
+      <div>
+        <span class="decision-status-dot" id="decision-dot-2"></span>
+        <span class="decision-status-txt" id="decision-stxt-2">Awaiting your decision</span>
+      </div>
+      <button class="decision-change-btn" style="font-size:.75rem;background:none;border:none;color:#5A6B82;cursor:pointer;">Change</button>
+    </div>
+  </div>
+</div>
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  window.INEG && window.INEG.initDecision(2, {
+    a: { label: 'Option A', echo: "The position of the official Church and royal lawyers. The Ordinances of 1351 (France) and the Statute of Labourers (England) do attempt to block wage rises. Without lasting success: the market is stronger than the law when demography demands it." },
+    b: { label: 'Option B', echo: "The effective strategy of many serfs: migration to towns, changing lord, individual negotiation. A form of silent resistance that, over a century, profoundly transformed feudal relations without open revolutionary rupture." },
+    c: { label: 'Option C', echo: "The path of the French Jacquerie (1358) and the English Peasants' Revolt (1381). These uprisings fail militarily but accelerate the dissolution of serfdom. Wat Tyler and John Ball already pose the question: 'When Adam delved and Eve span, who was then the gentleman?'" }
+  });
+});
+</script>
+```
+
+:::::::::
+
+::::::::: {.stage #stg-qcm data-stage="qcm" data-label="Quiz"}
+
+```{=html}
+<div class="tsay"><img class="tsay-img" src="../assets/thomas/thomas-2-neutral.svg" alt="Thomas the time traveller"><div class="tsay-bub"><div class="tsay-name">Thomas · Paris, 1349</div><p>The chronometer is checking my medieval history. Three questions again.</p></div></div>
+```
+
+## Check what stuck {#quiz-check}
+
+```{=html}
+<div class="quiz-wrap" id="quiz-acte2">
+  <div class="quiz-header">
+    <span class="quiz-label">⚡ Quiz · Act II — Middle Ages</span>
+    <span class="quiz-xp-badge">+ XP</span>
+  </div>
+  <div class="quiz-progress"></div>
+  <div class="quiz-body">Loading…</div>
+</div>
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  window.INEG && window.INEG.initQuiz('quiz-acte2', [
+    {
+      epoch: 'Middle Ages — demography',
+      q: "Did the Black Death (1347–1351) increase or reduce inequalities in Europe?",
+      opts: [
+        "Increased — the rich profited from the disruption",
+        "Reduced — the labour scarcity drove wages up",
+        "No effect — feudal relations were immutable",
+        "Increased — lords seized abandoned lands"
+      ],
+      ans: 1,
+      expl: "The estimated European Gini falls from ~0.44 (1300) to ~0.38 (1370) — a historical trough. The death of a third of the population gave survivors unprecedented bargaining power. Lords responded with laws blocking wage rises.",
+      ref: "Milanovic, Lindert & Williamson (2011); Statute of Labourers (1351)"
+    },
+    {
+      epoch: 'Medieval theology',
+      q: "What is the 'theory of the three orders' in medieval thought?",
+      opts: [
+        "The division of the Empire between clergy, nobility and third estate",
+        "The providentially ordained hierarchy: those who pray, fight, and work",
+        "The distinction between canon, Roman and customary law",
+        "The three capital sins related to wealth according to Thomas Aquinas"
+      ],
+      ans: 1,
+      expl: "Adalberon of Laon (c.1030) formulates trifunctionality: oratores (clergy), bellatores (nobility), laboratores (serfs/craftsmen). This division is presented as willed by God — and therefore immutable. It legitimises inequality by making it sacred.",
+      ref: "Adalberon of Laon, Carmen ad Rotbertum regem (~1030)"
+    },
+    {
+      epoch: 'Ibn Khaldun',
+      q: "What is asabiyya according to Ibn Khaldun, and what role does it play in inequalities?",
+      opts: [
+        "A commercial tax that widens gaps between towns and countryside",
+        "The tribal solidarity that allows groups to seize power and then decline",
+        "Berber customary law guaranteeing equality among clan members",
+        "The philosophy of frugality that reduces material needs"
+      ],
+      ans: 1,
+      expl: "Ibn Khaldun (Muqaddimah, 1377) proposes a cyclical theory: groups with strong cohesion (asabiyya) overthrow elites weakened by luxury, grow rich, lose their cohesion, and are in turn overthrown. A vision of inequalities as dynamic process, not fixed state.",
+      ref: "Ibn Khaldun, Muqaddimah (1377)"
+    }
+  ], 2);
+});
+</script>
+```
+
+:::::::::
+
+::::::::: {.stage #stg-logbook data-stage="logbook" data-label="Logbook"}
+
+```{=html}
+<div class="tsay"><img class="tsay-img" src="../assets/thomas/thomas-2-thinking.svg" alt="Thomas the time traveller"><div class="tsay-bub"><div class="tsay-name">Thomas · Paris, 1349</div><p>So much changed in six months. I want to write down why a catastrophe could reduce inequality.</p></div></div>
+```
+
+## Logbook — Act II
+
+```{=html}
+<div class="carnet-section">
+  <div class="carnet-title">Question 1 · The Plague as economic laboratory</div>
+  <div class="carnet-prompts">
+    <div class="carnet-prompt-label">To help you write</div>
+    <ul class="carnet-prompt-list">
+      <li>In what sense does the Black Death constitute a 'natural experiment' for economists?</li>
+      <li>Why did lords try to block wages by law? Did it work?</li>
+      <li>Can you think of other catastrophes that have redistributed economic power?</li>
+    </ul>
+  </div>
+  <textarea class="carnet-textarea" id="carnet-ta-2a1"
+    placeholder="Your reflections on the Black Death and economics…"></textarea>
+  <div class="carnet-actions">
+    <span class="carnet-word-count" id="carnet-wc-2a1">0 words</span>
+    <div style="display:flex;align-items:center;gap:.75rem;">
+      <span class="carnet-saved-badge" id="carnet-saved-2a1">✓ Saved (+20 XP)</span>
+      <button class="carnet-save-btn" onclick="saveCarnet_2a1()">Save</button>
+    </div>
+  </div>
+
+  <div class="carnet-title" style="margin-top:1.5rem;">Question 2 · Sacred vs natural inequality</div>
+  <div class="carnet-prompts">
+    <div class="carnet-prompt-label">To help you write</div>
+    <ul class="carnet-prompt-list">
+      <li>What is the strategic difference between justifying inequality through 'nature' (Aristotle) and through God (Middle Ages)?</li>
+      <li>In both cases, who benefits from this justification?</li>
+      <li>Are there modern equivalents of the sacralisation of hierarchies?</li>
+    </ul>
+  </div>
+  <textarea class="carnet-textarea" id="carnet-ta-2a2"
+    placeholder="Nature vs God: two legitimations, one same result?"></textarea>
+  <div class="carnet-actions">
+    <span class="carnet-word-count" id="carnet-wc-2a2">0 words</span>
+    <div style="display:flex;align-items:center;gap:.75rem;">
+      <span class="carnet-saved-badge" id="carnet-saved-2a2">✓ Saved (+20 XP)</span>
+      <button class="carnet-save-btn" onclick="saveCarnet_2a2()">Save</button>
+    </div>
+  </div>
+</div>
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  window.INEG && window.INEG.initCarnet('2a1', 2, 1);
+  window.INEG && window.INEG.initCarnet('2a2', 2, 2);
+});
+</script>
+```
+
+:::::::::
+
+::::::::: {.stage #stg-bridge data-stage="bridge" data-label="Bridge"}
+
+```{=html}
+<div class="tsay"><img class="tsay-img" src="../assets/thomas/thomas-2-neutral.svg" alt="Thomas the time traveller"><div class="tsay-bub"><div class="tsay-name">Thomas · Paris, 1349</div><p>Order, grace, cycles: the Middle Ages leave Europe with new puzzles about wealth and power. Help me match them with the answers of the next era.</p></div></div>
+```
+
+## Bridge to the next act {#bridge}
+
+```{=html}
+<div class="bridge-wrap" id="bridge-2" data-act="2"></div>
+<script>
+document.addEventListener('DOMContentLoaded',function(){
+  window.INEG && window.INEG.initBridge && window.INEG.initBridge('bridge-2', 2, {"title": "Match the questions the Middle Ages leave open", "pairs": [["Why do prices rise when precious metals pour into Europe?", "Bodin’s quantity theory of money"], ["How can a kingdom grow rich among rival kingdoms?", "Mun: aim for a trade surplus"], ["Where does a nation’s surplus really come from?", "Quesnay: the net product of the land"], ["What makes the wealth of nations grow?", "Smith: the division of labour"]], "ok": "From Bodin to Smith, thinkers start to look for the sources of wealth instead of its justification."});
+});
+</script>
+```
+
+::: {.callout-note}
+**Connection to the next act**  
+The Black Death showed something unsettling for the powerful: inequalities can shrink without revolution, simply through a demographic shock. Act III will show how Renaissance humanists begin to think of inequality as an *effect of progress* — no longer as divine or natural order.
+:::
+
+```{=html}
+<div class="tsay"><img class="tsay-img" src="../assets/thomas/thomas-2-happy.svg" alt="Thomas the time traveller"><div class="tsay-bub"><div class="tsay-name">Thomas · Paris, 1349</div><p>Hold on tight. Next: Renaissance and Enlightenment, 1400 to 1800, where some will argue that inequality is the price of progress.</p></div></div>
+```
+
+
+```{=html}
+<a class="depart-card" href="03_renaissance.html"><span class="depart-eyebrow">Next stop</span><span class="depart-title">Act III — Inequality as Progress</span><span class="depart-sub">Renaissance &amp; Enlightenment · 1400 → 1800</span><span class="depart-go">Jump with Thomas →</span></a>
+```
+
+
+:::::::::
+

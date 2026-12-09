@@ -1,0 +1,91 @@
+---
+title: "Teacher Guide"
+subtitle: "Pedagogical uses · Adaptations · Assessment"
+toc: true
+---
+
+```{=html}
+<style>
+.ens-grid { display:grid; grid-template-columns:1fr 1fr; gap:1rem; margin:1.5rem 0; }
+.ens-card { border:1px solid #D3DCE8; border-radius:10px; padding:1.25rem; background:#F4F7FB; }
+.ens-card-icon { font-size:1.4rem; margin-bottom:.5rem; }
+.ens-card-title { font-family:'DM Sans',sans-serif; font-size:.85rem; font-weight:600; color:#14284B; margin-bottom:.35rem; }
+.ens-card-text { font-family:'EB Garamond',Georgia,serif; font-size:.92rem; color:#5A6B82; line-height:1.68; font-style:italic; }
+.ens-seance { border:1px solid #D3DCE8; border-radius:10px; overflow:hidden; margin:.75rem 0; }
+.ens-seance-header { background:#F4F7FB; padding:.65rem 1.1rem; display:flex; align-items:center; justify-content:space-between; border-bottom:1px solid #E2E8F0; }
+.ens-seance-title { font-family:'DM Sans',sans-serif; font-size:.85rem; font-weight:600; color:#14284B; }
+.ens-seance-duration { font-family:'DM Mono',monospace; font-size:.68rem; color:#3A4A60; }
+.ens-seance-body { padding:.9rem 1.1rem; font-family:'EB Garamond',Georgia,serif; font-size:.93rem; color:#8A9BB5; line-height:1.7; }
+.ens-seance-body strong { font-family:'DM Sans',sans-serif; font-size:.72rem; text-transform:uppercase; letter-spacing:.08em; color:#1F4E8C; font-weight:600; font-style:normal; display:block; margin-top:.6rem; margin-bottom:.2rem; }
+@media(max-width:600px) { .ens-grid { grid-template-columns:1fr; } }
+</style>
+```
+
+## For whom, for what
+
+This site is intended for students from **Year 2 undergraduate to Masters** in economics, history, social sciences or political philosophy. It can be used in three ways.
+
+```{=html}
+<div class="ens-grid">
+  <div class="ens-card"><div class="ens-card-icon">🖥️</div><div class="ens-card-title">Self-directed pathway</div><div class="ens-card-text">Students follow the 6 acts at their own pace, complete quizzes and fill in the logbook. The XP system and Thomas ensure progression. Duration: 8 to 10 hours.</div></div>
+  <div class="ens-card"><div class="ens-card-icon">🏫</div><div class="ens-card-title">Hybrid (online + in-person)</div><div class="ens-card-text">Acts are read independently. In-person time is used for structured debates and logbook sharing. See suggested sessions below.</div></div>
+  <div class="ens-card"><div class="ens-card-icon">📋</div><div class="ens-card-title">Tutorial material</div><div class="ens-card-text">Each act can be used as a tutorial document: chart to comment on, group quiz, dilemma to debate. Each act is self-contained.</div></div>
+  <div class="ens-card"><div class="ens-card-icon">🎯</div><div class="ens-card-title">Formative assessment</div><div class="ens-card-text">The logbook (12 guided entries) can serve as a portfolio assessment. Export via the Journal page and paste into a Word document.</div></div>
+</div>
+```
+
+## Levels and adaptations
+
+| Audience | Recommended pathway | Duration |
+|----------|-------------------|----------|
+| Introductory (Year 1–2) | Acts I–III + global quiz + 1 debate | 5–6h |
+| Intermediate (Year 3) | 6 acts + detective + data workshop | 8–9h |
+| Advanced (Masters) | Full pathway + full logbook + all debates | 12h+ |
+
+## Suggested in-person sessions
+
+```{=html}
+<div class="ens-seance">
+  <div class="ens-seance-header"><span class="ens-seance-title">Session 1 — Launching the course</span><span class="ens-seance-duration">1h30</span></div>
+  <div class="ens-seance-body">Run the <strong>diagnostic quiz</strong> collectively (5 min, results aggregated anonymously on the board). Introduce Thomas and the XP system. Read Act I journal together (10 min). Oral debate: "Is inequality natural or constructed?" — without prior teaching, to surface initial representations.
+    <strong>Materials</strong> Projector + diagnostic quiz open on each workstation.</div>
+</div>
+
+<div class="ens-seance">
+  <div class="ens-seance-header"><span class="ens-seance-title">Session 2 — Data and method</span><span class="ens-seance-duration">1h30</span></div>
+  <div class="ens-seance-body">Data workshop in pairs: each pair analyses one chart (Global Gini, Kuznets, r > g) and presents their observations in 3 minutes. Plenary: what are the limits of the Gini as an indicator? Extension: look up France's Gini on WID.world and compare with the Act V chart.
+    <strong>Materials</strong> Data Workshop page + access to wid.world.</div>
+</div>
+
+<div class="ens-seance">
+  <div class="ens-seance-header"><span class="ens-seance-title">Session 3 — Structured debate</span><span class="ens-seance-duration">1h30</span></div>
+  <div class="ens-seance-body">Use <a href="interactif/debats.html">Debate II</a> (efficiency vs equity) or <a href="interactif/debats.html">Debate III</a> (capital taxation). Groups of 4: 2 defend position A, 2 defend position B — even if it is not their conviction. 15 min preparation, 15 min debate, 10 min debrief. Students can then revise their position in the logbook.
+    <strong>Materials</strong> Structured Debates page + board for key arguments.</div>
+</div>
+
+<div class="ens-seance">
+  <div class="ens-seance-header"><span class="ens-seance-title">Session 4 — Logbook restitution</span><span class="ens-seance-duration">1h</span></div>
+  <div class="ens-seance-body">Each student shares one logbook entry of their choice (2 min). Identify convergences and divergences in ideological profiles (My Progress page). Close with the final question of Act VI: "What is to be done?"
+    <strong>Materials</strong> Logbook export (copy-paste) + My Progress page for profile.</div>
+</div>
+```
+
+## Assessment
+
+The logbook (12 entries) forms a natural **formative assessment portfolio**. Suggested criteria:
+
+- **Mobilisation of authors** — do answers cite at least one course thinker with their specific argument?
+- **Use of data** — are claims supported by orders of magnitude or course charts?
+- **Argued position** — does the student defend a position or merely summarise?
+- **Evolution across acts** — do later answers show more nuanced thinking than earlier ones?
+
+::: {.callout-tip}
+**Logbook export**  
+The [Logbook](journal/index.html) page allows each student to export all their entries as a copyable text block. They can paste it into a Word or PDF document to submit it.
+:::
+
+## Adaptation and error reporting
+
+The full source code is available in the deployment ZIP. Each `.qmd` file can be modified to adapt content, add acts, change logbook questions or quiz questions.
+
+To report a factual error or suggest an improvement, use the [About](apropos.html) page.

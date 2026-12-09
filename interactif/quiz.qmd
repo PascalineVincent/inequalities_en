@@ -1,0 +1,127 @@
+---
+title: "Quiz — Inequalities and Economic Thought"
+subtitle: "Self-assessment · 15 questions · all epochs · XP gains"
+toc: false
+---
+
+This quiz covers all six acts. Each question is corrected immediately with a contextual explanation and reference. **Earn XP for Thomas** by answering correctly and completing series.
+
+---
+
+```{=html}
+<div style="font-family:'DM Sans',sans-serif;margin:1rem 0 2rem;">
+  <div style="display:flex;gap:1rem;flex-wrap:wrap;margin-bottom:1.5rem;">
+    <div style="background:#EFF2F6;border-radius:8px;padding:.75rem 1.1rem;flex:1;min-width:140px;">
+      <div style="font-size:.65rem;text-transform:uppercase;letter-spacing:.1em;color:#5A6B82;margin-bottom:.2rem;">Questions</div>
+      <div style="font-size:1.4rem;font-weight:500;color:#14284B;">15</div>
+    </div>
+    <div style="background:#EFF2F6;border-radius:8px;padding:.75rem 1.1rem;flex:1;min-width:140px;">
+      <div style="font-size:.65rem;text-transform:uppercase;letter-spacing:.1em;color:#5A6B82;margin-bottom:.2rem;">XP available</div>
+      <div style="font-size:1.4rem;font-weight:500;color:#6B4FBB;">195 XP</div>
+    </div>
+    <div style="background:#EFF2F6;border-radius:8px;padding:.75rem 1.1rem;flex:1;min-width:140px;">
+      <div style="font-size:.65rem;text-transform:uppercase;letter-spacing:.1em;color:#5A6B82;margin-bottom:.2rem;">Your best score</div>
+      <div style="font-size:1.4rem;font-weight:500;color:#14284B;" id="stat-best">—</div>
+    </div>
+  </div>
+</div>
+
+<div class="quiz-wrap" id="quiz-global" style="margin-bottom:2rem;">
+  <div class="quiz-header">
+    <span class="quiz-label">⚡ Global Quiz — 6 Acts</span>
+    <span class="quiz-xp-badge">+8 XP per correct answer</span>
+  </div>
+  <div class="quiz-progress"></div>
+  <div class="quiz-body">Loading…</div>
+</div>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  try {
+    var qdata = JSON.parse(localStorage.getItem('ineg_en_quiz') || '{}');
+    var best = qdata['global'];
+    if (best) document.getElementById('stat-best').textContent = best.score + '/15 (' + Math.round(best.score/15*100) + '%)';
+  } catch(e){}
+
+  var questions = [
+    { epoch:"Act I — Antiquity",
+      q:"Aristotle distinguishes oikonomia from chrematistics. What does he condemn as 'unnatural'?",
+      opts:["The rational management of the household","The accumulation of money for its own sake","The redistribution of agricultural land","Maritime trade between city-states"],
+      ans:1, expl:"Chrematistics is the art of accumulating money as an end in itself — which Marx would later take up. Oikonomia (household management) is valued by Aristotle.", ref:"Aristotle, Politics I, 8–10" },
+    { epoch:"Act I — Antiquity",
+      q:"According to Milanovic, what is the 'extraction threshold' beyond which inequality is considered structurally stable?",
+      opts:["Gini > 0.25","Gini > 0.40","Gini > 0.55","Gini > 0.70"],
+      ans:1, expl:"Above a Gini of ~0.40, an elite can durably extract resources without compromising the subsistence of the majority. This is Milanovic's 'extraction threshold'.", ref:"Milanovic, Lindert & Williamson (2011)" },
+    { epoch:"Act II — Middle Ages",
+      q:"What effect did the Black Death (1347–1353) have on European inequalities?",
+      opts:["Increased them through economic disruption","Reduced them through labour scarcity","Had no measurable effect","Mainly affected the rich"],
+      ans:1, expl:"The European Gini fell from ~0.44 to ~0.38 between 1300 and 1370. The death of 30–50% of the population raised the price of labour. The Ordinances of 1351 tried (in vain) to block wage rises.", ref:"Milanovic & al. (2011); Statute of Labourers (1351)" },
+    { epoch:"Act II — Middle Ages",
+      q:"What is the theory of the 'three orders' (trifunctionality) in medieval thought?",
+      opts:["The division of tax into three categories","The divine hierarchy: those who pray, fight and work","The three sacraments related to the economy","The distinction between Roman, canon and customary law"],
+      ans:1, expl:"Adalberon of Laon (c.1030) formulates that God willed three social functions: oratores (clergy), bellatores (nobility), laboratores (workers). This sacred division makes inequality immutable by making it God's will.", ref:"Adalberon of Laon, Carmen ad Rotbertum regem (c.1030)" },
+    { epoch:"Act III — Renaissance & Enlightenment",
+      q:"In The Wealth of Nations, what limit of the division of labour does Adam Smith himself acknowledge?",
+      opts:["It only enriches exporting nations","It degrades the intellectual faculties of the specialised worker","It destroys competition between craftsmen","It slows down capital accumulation"],
+      ans:1, expl:"In Book V of The Wealth of Nations, Smith admits that the hyper-specialised worker 'generally loses the habit of exercising his intellectual faculties'. This self-critique is often omitted from liberal readings of Smith.", ref:"Smith, Wealth of Nations, Book V (1776)" },
+    { epoch:"Act III — Renaissance & Enlightenment",
+      q:"Rousseau distinguishes two types of inequality in his Discourse. Which?",
+      opts:["Between nations and between classes","Natural/physical and moral/political inequality","Income and wealth inequality","Inequality of birth and of education"],
+      ans:1, expl:"In the Discourse on Inequality (1755), Rousseau distinguishes natural inequality (strength, beauty) — not very problematic — from moral or political inequality (wealth, power) — constructed and illegitimate. Only the second warrants critique.", ref:"Rousseau, Discourse on the Origin of Inequality (1755)" },
+    { epoch:"Act IV — 19th Century",
+      q:"What is Marx's 'surplus value' in Capital?",
+      opts:["The additional value created by automatic machines","The difference between the value produced by the worker and the wage paid","The profit derived from international trade","The tax levied by the state on profits"],
+      ans:1, expl:"Surplus value is the heart of Capital (1867). If a worker produces in 8 hours a value greater than his wage, the difference is appropriated by the capitalist. Marx calls this legalised exploitation.", ref:"Marx, Capital, Book I (1867)" },
+    { epoch:"Act IV — 19th Century",
+      q:"Why does Malthus think poverty is inevitable?",
+      opts:["Workers are naturally lazy","Population grows geometrically, resources arithmetically","The state levies too much tax","Machines destroy jobs faster than they create them"],
+      ans:1, expl:"In the Essay on the Principle of Population (1798), Malthus argues that any rise in living standards encourages fertility, which recreates overpopulation and poverty. Charity is therefore counter-productive.", ref:"Malthus, Essay on the Principle of Population (1798)" },
+    { epoch:"Act V — 20th Century",
+      q:"According to Piketty, why did inequalities fall between 1930 and 1975?",
+      opts:["Thanks to the invisible hand of the market","Through a natural law of convergence","Under the effect of historical shocks and deliberate political choices","Following the technological revolution"],
+      ans:2, expl:"Piketty insists: the fall in inequalities was not spontaneous. It results from wealth destruction by two wars, highly progressive taxation (up to 94% in the USA), mass unionisation and the welfare state. Without these counter-forces, r > g reasserts itself.", ref:"Piketty, Capital in the Twenty-First Century (2013)" },
+    { epoch:"Act V — 20th Century",
+      q:"What does Piketty's formula r > g mean?",
+      opts:["The growth rate exceeds the return on capital","The return on capital exceeds the economic growth rate","Fiscal redistribution exceeds growth","Labour income exceeds capital income"],
+      ans:1, expl:"r = annual return on capital (historically 4–5%), g = economic growth rate (historically 1–2% over the long run). When r > g, wealth accumulates faster than labour income — a structural tendency toward concentration.", ref:"Piketty, Capital in the Twenty-First Century (2013)" },
+    { epoch:"Act VI — 21st Century",
+      q:"What does Milanovic's 'elephant curve' (2016) show?",
+      opts:["Growth benefited all global classes equally","The middle classes of rich countries benefited least from globalisation","Absolute poverty receded everywhere","Emerging countries always have higher inequalities than rich countries"],
+      ans:1, expl:"The curve shows income gains by global percentile (1988–2008): the biggest winners are emerging middle classes (the back) and the global top 1% (the trunk). The lower-middle classes of rich countries stagnated — which partly explains the rise of populisms.", ref:"Milanovic, Global Inequality (2016)" },
+    { epoch:"Act VI — 21st Century",
+      q:"Claudia Goldin (Nobel 2023) shows that women's labour market participation follows what shape over two centuries?",
+      opts:["A linear upward curve","A U-shaped curve (fall then rise)","A downward then stable curve","A bell curve"],
+      ans:1, expl:"Before industrialisation, women worked extensively (agriculture, crafts). Industrialisation excluded them from formal employment (factory wages reserved for men). The tertiarisation of the 20th century progressively restored their participation — forming a U over the long run.", ref:"Goldin, Career and Family (2021); Nobel Prize Lecture (2023)" },
+    { epoch:"Cross-cutting — method",
+      q:"What does the Gini coefficient measure?",
+      opts:["The absolute level of poverty in a country","The concentration of income (0 = perfect equality, 1 = total inequality)","The rate of intergenerational social mobility","The share of GDP redistributed by the state"],
+      ans:1, expl:"The Gini measures the dispersion of income (or wealth) in a population. 0 = everyone has the same income. 1 = one person has all income. In practice, highly unequal countries have a Gini > 0.45 (Brazil, South Africa).", ref:"Gini, Variabilità e Mutabilità (1912)" },
+    { epoch:"Cross-cutting — gender",
+      q:"What is the 'child penalty' documented by Goldin and others?",
+      opts:["The reduction in household income due to the cost of raising children","The income gap between women with and without children, absent in men","The unequal treatment of children by birth order","The productivity loss due to parental leave"],
+      ans:1, expl:"The child penalty refers to the divergence in earnings trajectories when a child arrives: women see their income durably fall, men do not. This is today the main residual factor of gender inequality according to Goldin.", ref:"Kleven & al. (2019); Goldin (2021)" },
+    { epoch:"Cross-cutting — philosophy",
+      q:"John Rawls proposes the 'veil of ignorance' to define justice. What does it mean?",
+      opts:["Ignoring economic data to decide morally","Choosing society's rules without knowing which position one will occupy","Concealing inequalities to maintain social cohesion","Judging inequalities only by their final outcome"],
+      ans:1, expl:"In A Theory of Justice (1971), Rawls asks: what rules would we choose if we did not know whether we would be born rich or poor, male or female, healthy or ill? Behind this 'veil of ignorance', rational individuals would choose to protect the least advantaged.", ref:"Rawls, A Theory of Justice (1971)" }
+  ];
+
+  window.INEG && window.INEG.initQuiz('quiz-global', questions, 'global');
+});
+</script>
+```
+
+---
+
+## Quiz by act
+
+Each act also has its own 3-question quiz, available directly at the end of the chapter. XP accumulates across the whole journey.
+
+| Act | Quiz | XP available |
+|-----|------|--------------|
+| I — Antiquity | [Take the quiz →](../actes/01_antiquite.html#quiz-acte1) | +75 XP |
+| II — Middle Ages | [Take the quiz →](../actes/02_feodal.html#quiz-acte2) | +75 XP |
+| III — Renaissance | [Take the quiz →](../actes/03_renaissance.html#quiz-acte3) | +75 XP |
+| IV — 19th Century | [Take the quiz →](../actes/04_industrie.html#quiz-acte4) | +75 XP |
+| V — 20th Century | [Take the quiz →](../actes/05_regulation.html#quiz-acte5) | +75 XP |
+| VI — 21st Century | [Take the quiz →](../actes/06_contemporain.html#quiz-acte6) | +75 XP |

@@ -1,0 +1,95 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "Inequalities — Economic History"
+  description: "A progressive journey through 25 centuries of inequalities"
+  favicon: "assets/favicon.ico"
+
+  navbar:
+    left:
+      - text: "Diagnostic"
+        href: interactif/quiz_diagnostic.qmd
+      - text: "Start here"
+        href: index.qmd
+      - text: "Meet Thomas"
+        href: thomas.qmd
+      - text: "The 6 Acts"
+        menu:
+          - text: "I — Antiquity"
+            href: actes/01_antiquite.qmd
+          - text: "II — Middle Ages"
+            href: actes/02_feodal.qmd
+          - text: "III — Renaissance"
+            href: actes/03_renaissance.qmd
+          - text: "IV — 19th Century"
+            href: actes/04_industrie.qmd
+          - text: "V — 20th Century"
+            href: actes/05_regulation.qmd
+          - text: "VI — 21st Century"
+            href: actes/06_contemporain.qmd
+      - text: "Logbook"
+        href: journal/index.qmd
+      - text: "Activities"
+        menu:
+          - text: "🎯 Quiz by act"
+            href: interactif/quiz.qmd
+          - text: "📚 Course Quiz"
+            href: interactif/quiz_cours.qmd
+          - text: "⚖️ Debates"
+            href: interactif/debats.qmd
+          - text: "🔍 Inequality Detective"
+            href: interactif/detective.qmd
+          - text: "📊 Data Workshop"
+            href: interactif/atelier_donnees.qmd
+          - text: "🏆 My Progress"
+            href: interactif/ma_progression.qmd
+      - text: "Course"
+        menu:
+          - text: "Sessions"
+            href: seances/index.qmd
+          - text: "Course Map & Handouts"
+            href: seances/handouts.qmd
+          - text: "Map of Authors"
+            href: seances/carte_auteurs.qmd
+          - text: "Glossary"
+            href: seances/glossaire.qmd
+          - text: "Models & Formulas"
+            href: seances/formules.qmd
+          - text: "Women's Thread"
+            href: fil_femmes.qmd
+          - text: "Data & Sources"
+            href: seances/donnees.qmd
+    right:
+      - text: "About"
+        href: apropos.qmd
+      - text: "Teacher Guide"
+        href: enseignant.qmd
+
+  page-footer:
+    center: "Inequalities — Economic History · Quarto · CC BY-NC-SA 4.0"
+
+format:
+  html:
+    theme: [flatly, assets/custom.scss]
+    css: [assets/custom.css, assets/readability.css, assets/journey.css]
+    toc: true
+    toc-depth: 3
+    toc-location: right
+    number-sections: false
+    link-external-newwindow: true
+    include-in-header: assets/head_includes.html
+    include-after-body: [assets/body_includes.html, assets/journey_include.html]
+    grid:
+      sidebar-width: 0px
+      body-width: 820px
+      margin-width: 220px
+
+execute:
+  warning: false
+  message: false
+  echo: false
+  cache: true
+  fig-width: 7
+  fig-height: 4

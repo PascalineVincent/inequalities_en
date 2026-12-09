@@ -1,0 +1,188 @@
+---
+title: "My Progress"
+subtitle: "Thomas and you · Level, XP, decisions, logbook"
+toc: false
+---
+
+```{=html}
+<div id="prog-wrap" style="font-family:'DM Sans',sans-serif;">
+
+  <div style="border:1px solid #D3DCE8;border-radius:14px;background:#F4F7FB;overflow:hidden;margin-bottom:1.5rem;box-shadow:0 2px 12px rgba(42,50,64,.07);">
+    <div style="background:#EAF0F8;padding:1.25rem 1.5rem;display:flex;align-items:center;gap:1.1rem;">
+      <div id="thomas-big-avatar" style="width:72px;height:72px;border-radius:50%;border:3px solid #1F4E8C;display:flex;align-items:center;justify-content:center;font-size:2rem;flex-shrink:0;background:#1E2433;transition:all .4s;">🎒</div>
+      <div style="flex:1;">
+        <div style="font-family:'DM Sans',sans-serif;font-size:.65rem;text-transform:uppercase;letter-spacing:.12em;color:#1F4E8C;margin-bottom:.3rem;" id="prog-level-label">Level 1</div>
+        <div style="font-family:'EB Garamond',Georgia,serif;font-size:1.3rem;color:#14284B;margin-bottom:.2rem;" id="prog-level-name">Thomas — Apprentice Traveller</div>
+        <div style="font-size:.85rem;color:#5A6B82;font-style:italic;line-height:1.4;" id="prog-level-desc">The journey begins. Thomas unfolds his map and looks to the horizon.</div>
+        <div style="margin-top:.7rem;">
+          <div style="height:6px;background:rgba(255,255,255,.12);border-radius:3px;overflow:hidden;margin-bottom:.3rem;">
+            <div id="prog-xp-bar" style="height:100%;background:#1F4E8C;border-radius:3px;width:0%;transition:width .7s;"></div>
+          </div>
+          <div style="font-family:'DM Mono',monospace;font-size:.72rem;color:#4A5D80;" id="prog-xp-txt">0 XP</div>
+        </div>
+      </div>
+    </div>
+    <div style="padding:1rem 1.5rem;display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;">
+      <div style="background:#F4F7FB;border-radius:8px;padding:.7rem 1rem;">
+        <div style="font-size:.6rem;text-transform:uppercase;letter-spacing:.1em;color:#5A6B82;margin-bottom:.2rem;">Total XP</div>
+        <div style="font-size:1.4rem;font-weight:500;color:#14284B;" id="stat-xp-total">0</div>
+      </div>
+      <div style="background:#F4F7FB;border-radius:8px;padding:.7rem 1rem;">
+        <div style="font-size:.6rem;text-transform:uppercase;letter-spacing:.1em;color:#5A6B82;margin-bottom:.2rem;">Acts with quiz</div>
+        <div style="font-size:1.4rem;font-weight:500;color:#14284B;" id="stat-quiz-done">0 / 7</div>
+      </div>
+      <div style="background:#F4F7FB;border-radius:8px;padding:.7rem 1rem;">
+        <div style="font-size:.6rem;text-transform:uppercase;letter-spacing:.1em;color:#5A6B82;margin-bottom:.2rem;">Logbook entries</div>
+        <div style="font-size:1.4rem;font-weight:500;color:#14284B;" id="stat-carnet-done">0 / 12</div>
+      </div>
+      <div style="background:#F4F7FB;border-radius:8px;padding:.7rem 1rem;">
+        <div style="font-size:.6rem;text-transform:uppercase;letter-spacing:.1em;color:#5A6B82;margin-bottom:.2rem;">Decisions made</div>
+        <div style="font-size:1.4rem;font-weight:500;color:#14284B;" id="stat-dec-done">0 / 6</div>
+      </div>
+    </div>
+  </div>
+
+  <h2 style="font-family:'EB Garamond',Georgia,serif;font-size:1.3rem;color:#14284B;margin:1.5rem 0 .8rem;">Thomas's 5 levels</h2>
+  <div id="niveaux-list" style="display:flex;flex-direction:column;gap:.5rem;margin-bottom:2rem;"></div>
+
+  <h2 style="font-family:'EB Garamond',Georgia,serif;font-size:1.3rem;color:#14284B;margin:1.5rem 0 .8rem;">Journey through the acts</h2>
+  <div id="actes-timeline" style="margin-bottom:2rem;"></div>
+
+  <h2 style="font-family:'EB Garamond',Georgia,serif;font-size:1.3rem;color:#14284B;margin:1.5rem 0 .8rem;">Your thinking profile</h2>
+  <div id="profil-wrap" style="border:1px solid #D3DCE8;border-radius:12px;background:#F4F7FB;padding:1.25rem 1.5rem;margin-bottom:2rem;">
+    <div id="profil-content">
+      <div style="color:#5A6B82;font-size:.9rem;font-style:italic;">Make decisions in the acts to reveal your economic thinking profile.</div>
+    </div>
+  </div>
+
+  <div style="text-align:right;margin-top:1rem;">
+    <button onclick="if(confirm('Reset all your progress? This action is irreversible.')) resetProg()" style="background:none;border:1px solid #D3DCE8;color:#5A6B82;padding:.4rem .9rem;border-radius:6px;font-family:'DM Sans',sans-serif;font-size:.78rem;cursor:pointer;">
+      Reset progress
+    </button>
+  </div>
+</div>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+
+  var LEVELS = [
+    { threshold:0,   name:'Apprentice Traveller',    emoji:'🎒', desc:'The journey begins. Thomas unfolds his map and looks to the horizon.' },
+    { threshold:50,  name:'Curious Observer',         emoji:'🔭', desc:'Thomas pulls out his notebook. His eyes learn to see what others ignore.' },
+    { threshold:120, name:'Chronicle of Centuries',   emoji:'📜', desc:'Thomas grasps the grand patterns. His notebook fills with unexpected connections.' },
+    { threshold:220, name:'Inequality Analyst',        emoji:'⚖️', desc:'Thomas debates on equal footing with the great thinkers. His arguments are sharp.' },
+    { threshold:350, name:'Historian of the Journey', emoji:'🏛️', desc:'Thomas sees 25 centuries in a single glance. He understands why inequalities persist.' }
+  ];
+
+  var ACTS = [
+    { id:1, title:'Antiquity — 350 BCE → 500 CE',   href:'../actes/01_antiquite.html', icon:'🏛️' },
+    { id:2, title:'Middle Ages — 500 → 1400',         href:'../actes/02_feodal.html',    icon:'⛪' },
+    { id:3, title:'Renaissance — 1400 → 1800',        href:'../actes/03_renaissance.html',icon:'🔭' },
+    { id:4, title:'19th Century — 1800 → 1910',       href:'../actes/04_industrie.html', icon:'🏭' },
+    { id:5, title:'20th Century — 1910 → 1980',       href:'../actes/05_regulation.html',icon:'📊' },
+    { id:6, title:'21st Century — 1980 → today',      href:'../actes/06_contemporain.html',icon:'🌐' }
+  ];
+
+  var PROFILES = {
+    a: { name:'Conservative Order',   authors:'Aristotle · Burke · Hayek',
+         desc:'You tend to accept existing hierarchies as functional. Inequalities seem often the price of freedom or efficiency.', color:'#8B2020' },
+    b: { name:'Institutional Reformist', authors:'Smith · Keynes · Piketty',
+         desc:'You seek to correct excesses without overturning the system. Inequalities are a problem to manage, not a fatality.', color:'#1F4E8C' },
+    c: { name:'Subversive Thinker',   authors:'Marx · Feminists · Decolonial',
+         desc:'You question the categories themselves. Inequalities reveal power relations to be deconstructed.', color:'#2A6A9A' }
+  };
+
+  var xpData = window.INEG.loadXP();
+  var logbook = window.INEG.loadCarnet();
+  var decisions = window.INEG.loadDecisions();
+  var quizzes = window.INEG.loadQuiz();
+
+  var lev = window.INEG.getNiveau(xpData.total);
+  var next = window.INEG.getNextNiveau(xpData.total);
+  var pct = next ? Math.round((xpData.total - lev.threshold)/(next.threshold - lev.threshold) * 100) : 100;
+  var levIdx = LEVELS.indexOf(lev);
+
+  document.getElementById('thomas-big-avatar').textContent = lev.emoji;
+  document.getElementById('prog-level-label').textContent = lev.emoji + ' Level ' + (levIdx+1) + ' / ' + LEVELS.length;
+  document.getElementById('prog-level-name').textContent = 'Thomas — ' + lev.name;
+  document.getElementById('prog-level-desc').textContent = lev.desc;
+  document.getElementById('prog-xp-bar').style.width = pct + '%';
+  document.getElementById('prog-xp-txt').textContent = xpData.total + ' XP' + (next ? ' · ' + (next.threshold - xpData.total) + ' XP to level ' + (levIdx+2) : ' · Maximum level reached!');
+
+  var logbookDone = Object.keys(logbook).filter(function(k){ return logbook[k]&&logbook[k].texte&&logbook[k].texte.length>20; }).length;
+  document.getElementById('stat-xp-total').textContent = xpData.total.toLocaleString('en');
+  document.getElementById('stat-quiz-done').textContent = Object.keys(quizzes).filter(function(k){return !/^acte_cours/.test(k);}).length + ' / 7';
+  document.getElementById('stat-carnet-done').textContent = logbookDone + ' / 12';
+  document.getElementById('stat-dec-done').textContent = Object.keys(decisions).length + ' / 6';
+
+  var nl = document.getElementById('niveaux-list');
+  LEVELS.forEach(function(n, i) {
+    var unlocked = xpData.total >= n.threshold;
+    var current = i === levIdx;
+    var div = document.createElement('div');
+    div.style.cssText = 'display:flex;align-items:center;gap:.9rem;padding:.7rem 1rem;border-radius:8px;border:0.5px solid ' + (current ? '#1F4E8C' : '#C8D4E0') + ';background:' + (current ? '#F7F9FC' : (unlocked ? '#F4F7FB' : 'white')) + ';opacity:' + (unlocked ? '1' : '.72') + ';';
+    div.innerHTML = '<div style="font-size:1.4rem;flex-shrink:0;">' + n.emoji + '</div>' +
+      '<div style="flex:1;"><div style="font-size:.88rem;font-weight:500;color:#14284B;">' + n.name + (current ? ' <span style="font-family:\'DM Sans\',sans-serif;font-size:.6rem;background:#1F4E8C;color:#fff;padding:.1rem .4rem;border-radius:4px;font-weight:500;">CURRENT</span>' : '') + '</div>' +
+        '<div style="font-size:.78rem;color:#5A6B82;margin-top:.15rem;">' + n.desc + '</div></div>' +
+      '<div style="font-family:\'DM Mono\',monospace;font-size:.72rem;color:#5A6B82;flex-shrink:0;">' + n.threshold + ' XP</div>';
+    nl.appendChild(div);
+  });
+
+  var tl = document.getElementById('actes-timeline');
+  ACTS.forEach(function(act) {
+    var dec = decisions['acte_' + act.id];
+    var quiz = quizzes['acte_' + act.id];
+    var lb1 = logbook['acte_' + act.id + '_q1'];
+    var lb2 = logbook['acte_' + act.id + '_q2'];
+    var done = dec || quiz;
+    var div = document.createElement('div');
+    div.style.cssText = 'display:flex;gap:.9rem;margin-bottom:.6rem;padding:.9rem 1.1rem;border:1px solid #D3DCE8;border-radius:10px;background:' + (done ? '#F4F7FB' : 'white') + ';';
+    div.innerHTML = '<div style="font-size:1.3rem;flex-shrink:0;">' + act.icon + '</div>' +
+      '<div style="flex:1;"><a href="' + act.href + '" style="font-family:\'EB Garamond\',Georgia,serif;font-size:1rem;color:#14284B;text-decoration:none;">' + act.title + '</a>' +
+        '<div style="display:flex;gap:.5rem;margin-top:.4rem;flex-wrap:wrap;">' +
+          badge(!!quiz,'Quiz') + badge(!!dec,'Decision') +
+          badge(!!(lb1&&lb1.texte&&lb1.texte.length>20),'Logbook Q1') +
+          badge(!!(lb2&&lb2.texte&&lb2.texte.length>20),'Logbook Q2') +
+        '</div>' +
+        (dec ? '<div style="font-size:.78rem;color:#5A6B82;margin-top:.4rem;font-style:italic;">Decision: ' + dec.label + '</div>' : '') +
+      '</div>';
+    tl.appendChild(div);
+  });
+
+  function badge(done, label) {
+    return '<span style="font-family:\'DM Sans\',sans-serif;font-size:.6rem;text-transform:uppercase;letter-spacing:.07em;padding:.15rem .5rem;border-radius:4px;background:' +
+      (done ? '#EAF5EF' : '#EFF2F6') + ';color:' + (done ? '#1B3A6B' : '#4A5D80') + ';">' +
+      (done ? '✓ ' : '○ ') + label + '</span>';
+  }
+
+  var counts = {a:0,b:0,c:0};
+  Object.values(decisions).forEach(function(d){ if(d.choice && counts[d.choice]!==undefined) counts[d.choice]++; });
+  var total = counts.a + counts.b + counts.c;
+  var profWrap = document.getElementById('profil-content');
+
+  if (total >= 2) {
+    var dominant = Object.entries(counts).sort(function(x,y){ return y[1]-x[1]; })[0][0];
+    var p = PROFILES[dominant];
+    profWrap.innerHTML = '<div style="display:flex;align-items:flex-start;gap:1rem;">' +
+      '<div style="width:48px;height:48px;border-radius:50%;background:' + p.color + ';flex-shrink:0;display:flex;align-items:center;justify-content:center;color:white;font-family:\'EB Garamond\',serif;font-weight:500;font-size:1.1rem;">' + dominant.toUpperCase() + '</div>' +
+      '<div><div style="font-family:\'EB Garamond\',Georgia,serif;font-size:1.1rem;font-weight:500;color:#14284B;margin-bottom:.2rem;">' + p.name + '</div>' +
+        '<div style="font-size:.75rem;color:#1F4E8C;font-family:\'DM Sans\',sans-serif;margin-bottom:.4rem;">Close to: ' + p.authors + '</div>' +
+        '<div style="font-size:.9rem;color:#3A4A5A;line-height:1.55;">' + p.desc + '</div>' +
+        '<div style="margin-top:.8rem;display:flex;gap:.4rem;">' +
+          ['a','b','c'].map(function(k){ return '<div style="flex:1;"><div style="height:4px;background:' + PROFILES[k].color + ';border-radius:2px;opacity:' + (counts[k]/Math.max(total,1)*0.8+0.2) + ';margin-bottom:.2rem;"></div><div style="font-size:.6rem;color:#5A6B82;text-align:center;">' + counts[k] + '</div></div>'; }).join('') +
+        '</div>' +
+      '</div></div>';
+  } else if (total > 0) {
+    profWrap.innerHTML = '<div style="color:#5A6B82;font-size:.9rem;font-style:italic;">Keep making decisions — your profile will reveal itself after at least 2 choices (' + total + '/2).</div>';
+  }
+
+});
+
+function resetProg() {
+  localStorage.removeItem('ineg_en_xp');
+  localStorage.removeItem('ineg_en_carnet');
+  localStorage.removeItem('ineg_en_decisions');
+  localStorage.removeItem('ineg_en_quiz');
+  window.location.reload();
+}
+</script>
+```

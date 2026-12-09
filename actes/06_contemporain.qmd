@@ -1,0 +1,472 @@
+---
+title: "Act VI — Measured and Overflowing Inequality"
+subtitle: "21st Century · 1980 → today"
+---
+
+```{=html}
+<style>
+.quarto-title-block { border-bottom: 2px solid rgba(79,109,154,.22) !important; }
+.quarto-title-block .title { color: #4F6D9A !important; }
+.quarto-title-block .subtitle { color: #4F6D9A; opacity: .5; }
+</style>
+```
+
+
+```{r setup, include=FALSE}
+library(tibble); library(dplyr); library(plotly); library(knitr)
+```
+
+```{=html}
+<div class="acte-nav-strip">
+  <span class="acte-nav-prev">← <a href="05_regulation.html">20th Century</a></span>
+  <span class="acte-nav-breadcrumb">Act VI / 6 · 21st Century</span>
+  <a href="../interactif/ma_progression.html">My Progress →</a>
+</div>
+<div class="acte-sommaire">
+  <div class="acte-sommaire-item"><div class="acte-sommaire-icon">🌐</div><div class="acte-sommaire-label">Epoch</div><div class="acte-sommaire-sub">1980 → today</div></div>
+  <div class="acte-sommaire-item"><div class="acte-sommaire-icon">🧠</div><div class="acte-sommaire-label">Thinkers</div><div class="acte-sommaire-sub">Milanovic · Goldin</div></div>
+  <div class="acte-sommaire-item"><div class="acte-sommaire-icon">📊</div><div class="acte-sommaire-label">Gini</div><div class="acte-sommaire-sub">0.29 → 0.47</div></div>
+  <div class="acte-sommaire-item"><div class="acte-sommaire-icon">⚡</div><div class="acte-sommaire-label">Quiz</div><div class="acte-sommaire-sub">+75 XP max</div></div>
+  <div class="acte-sommaire-item"><div class="acte-sommaire-icon">✍️</div><div class="acte-sommaire-label">Logbook</div><div class="acte-sommaire-sub">2 questions</div></div>
+</div>
+<div class="acte-progress-strip">
+  <div class="acte-progress-item" id="prog6-journal"><span class="pip"></span>Journal read</div>
+  <div class="acte-progress-item" id="prog6-quiz"><span class="pip"></span>Quiz</div>
+  <div class="acte-progress-item" id="prog6-decision"><span class="pip"></span>Decision</div>
+  <div class="acte-progress-item" id="prog6-carnet1"><span class="pip"></span>Logbook Q1</div>
+  <div class="acte-progress-item" id="prog6-carnet2"><span class="pip"></span>Logbook Q2</div>
+</div>
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  if (!window.INEG) return;
+  var q=window.INEG.loadQuiz(),d=window.INEG.loadDecisions(),c=window.INEG.loadCarnet();
+  if(q['acte_6']) document.getElementById('prog6-quiz').classList.add('done');
+  if(d['acte_6']) document.getElementById('prog6-decision').classList.add('done');
+  if(c['acte_6_q1']&&c['acte_6_q1'].texte) document.getElementById('prog6-carnet1').classList.add('done');
+  if(c['acte_6_q2']&&c['acte_6_q2'].texte) document.getElementById('prog6-carnet2').classList.add('done');
+  document.getElementById('prog6-journal').classList.add('done');
+});
+</script>
+```
+
+::::::::: {.stage #stg-arrive data-stage="arrive" data-label="Arrival"}
+
+```{=html}
+<div class="tsay"><img class="tsay-img" src="../assets/thomas/thomas-6-happy.svg" alt="Thomas the time traveller"><div class="tsay-bub"><div class="tsay-name">Thomas · San Francisco, 2026</div><p>San Francisco, April 2026. Almost home. But look closer: it is the same question I met in Athens.</p></div></div>
+```
+
+::: {.callout-note}
+**What Act V left open**  
+The Glorious Thirty proved that inequalities could be sustainably reduced. But this reduction rested on a set of political counter-forces that the neo-liberal turn of the 1980s progressively dismantled. Act VI shows where we stand — and why it is difficult.
+:::
+
+---
+
+```{=html}
+<div class="thomas-wrap">
+  <div class="thomas-card">
+    <div class="thomas-header">
+      <div class="thomas-avatar" id="thomas-avatar-6">🎒</div>
+      <div>
+        <div class="thomas-level-badge">Travel journal</div>
+        <div style="font-size:.95rem;font-weight:500;color:#C5D2E3;">Thomas — San Francisco, April 2026</div>
+        <div class="thomas-xp-bar-wrap"><div class="thomas-xp-bar" id="xp-bar-6" style="width:0%"></div></div>
+        <div class="thomas-xp-val" id="xp-val-6">Loading…</div>
+      </div>
+    </div>
+        <div class="thomas-body">
+      <div class="thomas-lieu">Logbook · San Francisco, April 2026</div>
+      <div class="thomas-texte">
+        Two worlds on one street: Big Tech campuses on one side, tents on the other. A driver explains his algorithm: 10 hours a day, $1,200/month, no insurance, legally "independent".
+      </div>
+      <div class="thomas-note-eco">
+        <strong>Economic note</strong> The top 1% in the United States hold 38% of national wealth. Life expectancy varies by 20 years depending on zip code.
+      </div>
+      <div class="thomas-emporte">
+        25 centuries later, the question has not changed: who produces value? Who benefits from it? Who has the right to ask?
+      </div>
+    </div>
+  </div>
+</div>
+<script>
+document.addEventListener('DOMContentLoaded', function(){
+  var data = window.INEG ? window.INEG.loadXP() : null;
+  if (!data) return;
+  var lev = window.INEG.getNiveau(data.total);
+  var next = window.INEG.getNextNiveau(data.total);
+  var pct = next ? Math.round((data.total-lev.threshold)/(next.threshold-lev.threshold)*100) : 100;
+  var av = document.getElementById('thomas-avatar-6');
+  if (av) av.className = 'thomas-avatar niveau-' + (window.INEG.NIVEAUX.indexOf(lev)+1);
+  var bar = document.getElementById('xp-bar-6');
+  if (bar) bar.style.width = pct + '%';
+  var val = document.getElementById('xp-val-6');
+  if (val) val.textContent = data.total + ' XP · ' + lev.name;
+});
+</script>
+```
+
+:::::::::
+
+::::::::: {.stage #stg-ideas data-stage="ideas" data-label="Ideas"}
+
+```{=html}
+<div class="tsay"><img class="tsay-img" src="../assets/thomas/thomas-6-thinking.svg" alt="Thomas the time traveller"><div class="tsay-bub"><div class="tsay-name">Thomas · San Francisco, 2026</div><p>Today inequality is measured with great precision, and still contested. Piketty, Milanovic, Goldin, Chetty: each sees a different part.</p></div></div>
+```
+
+## How inequality is perceived
+
+The paradox of the 21st century: we have never measured inequalities so thoroughly (WID.world, Oxfam, OECD, public databases) — and they have never seemed so hard to reduce.
+
+Piketty provides the framework: **r > g** — the return on capital exceeds the growth rate, wealth accumulates structurally. But Milanovic complicates the picture: globally, inequalities *between* countries have fallen (thanks to the rise of China and Asia). It is inequalities *within* rich countries that are exploding.
+
+## Contemporary authors and debates
+
+```{r penseurs-xxi}
+tibble::tribble(
+  ~Thinker, ~Thesis, ~Policy_tool,
+  "Piketty (2013/2019)",   "r > g → global wealth tax",                "Progressive taxation, wealth transparency",
+  "Milanovic (2016)",      "Elephant curve — winners and losers",        "National redistribution policies",
+  "Goldin (2021/2023)",    "Child penalty = main gender gap",            "Work-family reconciliation policies",
+  "Duflo & Banerjee (2019)","Experimental method — what really works",  "RCTs in development microeconomics",
+  "Ostrom (2009)",         "The commons: neither market nor state",      "Collective resource governance",
+  "Chetty (2014+)",        "Social mobility in freefall in the USA",     "Geographic and fiscal data"
+) |> knitr::kable()
+```
+
+::: {.fil-femmes}
+::: {.fil-femmes-label}
+Women's Thread — Act VI (synthesis)
+:::
+Fewer than 20% of economics professors are women in most countries. Three women have received the Nobel Prize in economics: **Elinor Ostrom** (2009, commons), **Esther Duflo** (2019, poverty), **Claudia Goldin** (2023, labour market). Final question: would economics be different if women had not been systematically excluded since Aristotle? What questions were never asked? What data was never collected?
+:::
+
+:::::::::
+
+::::::::: {.stage #stg-data data-stage="data" data-label="Data"}
+
+```{=html}
+<div class="tsay"><img class="tsay-img" src="../assets/thomas/thomas-6-neutral.svg" alt="Thomas the time traveller"><div class="tsay-bub"><div class="tsay-name">Thomas · San Francisco, 2026</div><p>The elephant curve: who gained and who lost from globalisation? Read it carefully before you decide.</p></div></div>
+```
+
+## The elephant curve
+
+```{r elephant}
+df_el <- tibble::tibble(
+  percentile = seq(1, 99, by=2),
+  income_gain = c(
+    40,50,60,65,70,68,65,63,62,60,62,65,68,72,75,73,71,68,65,60,
+    55,50,45,42,40,38,35,32,30,28,25,22,20,18,15,12,10,12,15,20,
+    25,35,45,55,65,75,90,110,140,200
+  )
+)
+p <- ggplot2::ggplot(df_el, ggplot2::aes(x=percentile, y=income_gain,
+  text=paste0("Percentile ", percentile, "<br>Gain: +", income_gain, "%"))) +
+  ggplot2::geom_line(color="#1F4E8C", linewidth=1.2) +
+  ggplot2::geom_area(fill="#1F4E8C", alpha=.08) +
+  ggplot2::annotate("text",x=25,y=75,label="Emerging middle classes\n(China, Asia)",
+    size=3,color="#2A5A8B",family="serif") +
+  ggplot2::annotate("text",x=55,y=15,label="Middle classes\nrich countries\n(stagnation)",
+    size=3,color="#1F4E8C",family="serif") +
+  ggplot2::annotate("text",x=90,y=160,label="Global top 1%\n(big winner)",
+    size=3,color="#2A6A9A",family="serif") +
+  ggplot2::labs(x="Global income percentile", y="Real income growth (%)",
+    caption="Source: Milanovic (2016), real income gains 1988–2008") +
+  ggplot2::theme_minimal(base_size=11,base_family="serif") +
+  ggplot2::theme(panel.grid.minor=ggplot2::element_blank())
+plotly::ggplotly(p, tooltip = "text", height = 340) |>
+  plotly::layout(margin = list(l=45, r=10, t=10, b=55),
+                 autosize = TRUE) |>
+  plotly::config(responsive = TRUE, displayModeBar = FALSE)
+```
+
+*Milanovic's 'elephant curve': the big winners from globalisation are the emerging middle classes (the back) and the global top 1% (the trunk). The lower-middle classes of rich countries (the dip) have stagnated — which partly explains the rise of populisms.*
+
+:::::::::
+
+::::::::: {.stage #stg-deeper data-stage="deeper" data-label="Go deeper"}
+
+```{=html}
+<div class="tsay"><img class="tsay-img" src="../assets/thomas/thomas-6-thinking.svg" alt="Thomas the time traveller"><div class="tsay-bub"><div class="tsay-name">Thomas · San Francisco, 2026</div><p>The state of economics today, the women economists, new methods. The cards below close the course.</p></div></div>
+```
+
+## Deepen with the course {#course-deepen}
+
+::: {.lead}
+This section follows the course syllabus (Sessions 11–12). Open a chapter card for the key ideas, models and authors; download the full printable handout when you want the complete text. Terms in the card are defined in the [Glossary](../seances/glossaire.html) and the formulas are gathered in [Models &amp; Formulas](../seances/formules.html).
+:::
+
+```{=html}
+<div class="cd-wrap">
+<details class="cd-card">
+<summary><span class="cd-num">Ch. 11</span><span class="cd-title">Monetarism and the New Classical Macroeconomics (second part)</span><span class="cd-sess">Session 11</span></summary>
+<div class="cd-body">
+<p class="cd-intro">From the Lucas critique to DSGE, HANK and the inequality question the monetarists set aside.</p>
+<h4>Key ideas from the course</h4><ul><li><b>Lucas critique (1976):</b> parameters change when policy changes, so models need microfoundations.</li><li><b>Time inconsistency</b> (Kydland–Prescott) justifies central-bank independence.</li><li><b>Unconventional policy 2008–24:</b> QE, forward guidance, negative rates; Fed balance sheet from about $900 bn (2007) to about $9,000 bn (2022).</li><li><b>HANK:</b> the multiplier depends on who receives the transfer; Chetty’s COVID cheques show heterogeneity.</li><li><b>Piketty:</b> top 1% share 11% (1980) → 19% (2022); r &gt; g.</li></ul>
+<h4>Models and formulas</h4><p><span class="cd-model">Lucas critique: θ = θ(policy)</span><span class="cd-model">Dynamic IS, NK Phillips curve, Taylor rule</span><span class="cd-model">r > g</span></p>
+<h4>Authors to know</h4><p><span class="cd-chip">Lucas</span><span class="cd-chip">Kydland and Prescott</span><span class="cd-chip">Kaplan, Moll and Violante</span><span class="cd-chip">Chetty</span><span class="cd-chip">Piketty</span></p>
+<div class="cd-try"><b>Think about it</b> · Should central banks have a mandate on inequality or climate? <a href="../journal/index.html">Write it in your logbook →</a></div>
+<p class="cd-links"><a class="cd-pdf" href="../assets/pdf/Chapter11.pdf" download>⬇ Printable handout, Chapter 11 (PDF)</a> <a href="../seances/handouts.html#ch11">Course map</a></p>
+</div></details><details class="cd-card">
+<summary><span class="cd-num">Ch. 12</span><span class="cd-title">The State of Economics in the 21st Century and Women Economists</span><span class="cd-sess">Session 12</span></summary>
+<div class="cd-body">
+<p class="cd-intro">Economics after 2008: a contested science, new research programmes and the women who shaped it.</p>
+<h4>Key ideas from the course</h4><ul><li><b>2008:</b> the Great Moderation ends; DSGE had no financial sector and no household heterogeneity (Romer, 2016).</li><li><b>Methods:</b> causal econometrics (Card, Angrist, Imbens, Nobel 2021), national accounts, Kuznets’s 1934 warning that GDP is not welfare.</li><li><b>Endogenous growth (Romer), human capital (Becker), trust (Akerlof, Putnam).</b></li><li><b>Women economists</b> (Wittmann’s three categories): popularisers (Marcet, Martineau), collaborators (H. Taylor Mill, B. Webb, M. P. Marshall, E. Schumpeter), full economists (Luxemburg, Robinson).</li><li><b>Nobel laureates:</b> Ostrom 2009 (commons), Duflo 2019 (RCTs), Goldin 2023 (greedy jobs, child penalty).</li><li><b>Under 20%</b> of academic economists are women in most developed countries.</li></ul>
+<h4>Models and formulas</h4><p><span class="cd-model">Y = f(K, H) (Romer)</span><span class="cd-model">Goldin: “greedy jobs”, child penalty</span><span class="cd-model">Luxemburg: capitalism needs a non-capitalist environment</span></p>
+<h4>Authors to know</h4><p><span class="cd-chip">Romer</span><span class="cd-chip">Becker</span><span class="cd-chip">Akerlof</span><span class="cd-chip">Luxemburg</span><span class="cd-chip">Robinson</span><span class="cd-chip">Ostrom</span><span class="cd-chip">Duflo</span><span class="cd-chip">Goldin</span></p>
+<div class="cd-try"><b>Think about it</b> · Which of Wittmann’s categories fits each woman of the platform’s thread, and why were they in the shadow? <a href="../journal/index.html">Write it in your logbook →</a></div>
+<p class="cd-links"><a class="cd-pdf" href="../assets/pdf/Chapter12.pdf" download>⬇ Printable handout, Chapter 12 (PDF)</a> <a href="../seances/handouts.html#ch12">Course map</a></p>
+</div></details>
+</div>
+```
+
+::: {.callout-tip}
+**Course quiz.** Test the chapters of this act in the [Course Quiz](../interactif/quiz_cours.html#cq6) (+XP for Thomas).
+:::
+
+```{=html}
+<div class="lectures-block">
+  <div class="lectures-label">Further reading — Act VI</div>
+  <div class="lecture-item"><span class="lecture-type essentiel">Essential</span><div>
+    <div class="lecture-ref">Piketty, T. — <em>A Brief History of Equality</em> (Harvard UP, 2022)</div>
+    <div class="lecture-desc">The optimistic and accessible Piketty. 200 pages, very readable.</div>
+  </div></div>
+  <div class="lecture-item"><span class="lecture-type essentiel">Essential</span><div>
+    <div class="lecture-ref">Milanovic, B. — <em>Global Inequality</em> (Harvard UP, 2016)</div>
+    <div class="lecture-desc">The elephant curve explained. Essential for understanding globalisation.</div>
+  </div></div>
+  <div class="lecture-item"><span class="lecture-type approfond">In-depth</span><div>
+    <div class="lecture-ref">Goldin, C. — <em>Career and Family</em> (Princeton UP, 2021)</div>
+    <div class="lecture-desc">The child penalty and gender inequalities over the long run.</div>
+  </div></div>
+  <div class="lecture-item"><span class="lecture-type donnees">Data</span><div>
+    <div class="lecture-ref"><a href="https://wid.world" target="_blank">wid.world</a> — World Inequality Database</div>
+    <div class="lecture-desc">The reference source for all course data. Explore by country and epoch.</div>
+  </div></div>
+</div>
+```
+
+:::::::::
+
+::::::::: {.stage #stg-dilemma data-stage="dilemma" data-label="Dilemma"}
+
+```{=html}
+<div class="tsay"><img class="tsay-img" src="../assets/thomas/thomas-6-surprised.svg" alt="Thomas the time traveller"><div class="tsay-bub"><div class="tsay-name">Thomas · San Francisco, 2026</div><p>Twenty-five centuries of travel, and now it is your turn to advise me. What should we do about inequality today?</p></div></div>
+```
+
+## Thomas's Final Decision
+
+```{=html}
+<div class="decision-wrap" id="decision-wrap-6">
+  <div class="decision-card">
+    <div class="decision-header">
+      <div class="decision-icon">✦</div>
+      <div>
+        <div class="decision-guide-name">Thomas — San Francisco, 2026</div>
+        <div class="decision-parole">"25 centuries of travel. And now?"</div>
+      </div>
+    </div>
+    <div class="decision-body">
+      <div class="decision-lieu">Final dilemma · Act VI</div>
+      <div class="decision-dilemme">
+        You have crossed 25 centuries of inequalities. You have met Aristotle, serfs
+        surviving the Plague, Manchester workers, Glorious Thirty Keynesians.
+        And here you are, on a San Francisco street in 2026.
+        <em>What is your conclusion on inequalities?</em>
+      </div>
+      <div class="decision-opts">
+        <button class="decision-opt" data-choice="a">
+          <span class="decision-opt-label">Conclusion A — Conservative</span>
+          "Inequalities are inevitable and often functional. The question is to moderate their excesses."
+        </button>
+        <button class="decision-opt" data-choice="b">
+          <span class="decision-opt-label">Conclusion B — Reformist</span>
+          "Inequalities are politically constructed and politically reducible. The Glorious Thirty prove it."
+        </button>
+        <button class="decision-opt" data-choice="c">
+          <span class="decision-opt-label">Conclusion C — Radical</span>
+          "The categories themselves are the problem: value, merit, work. They must be reconstructed."
+        </button>
+      </div>
+      <div class="decision-echo" id="decision-echo-6">
+        <div class="decision-echo-label">What economic history says</div>
+        <span class="decision-echo-text"></span>
+      </div>
+    </div>
+    <div class="decision-footer">
+      <div>
+        <span class="decision-status-dot" id="decision-dot-6"></span>
+        <span class="decision-status-txt" id="decision-stxt-6">Your final conclusion</span>
+      </div>
+      <button class="decision-change-btn" style="font-size:.75rem;background:none;border:none;color:#5A6B82;cursor:pointer;">Change</button>
+    </div>
+  </div>
+</div>
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  window.INEG && window.INEG.initDecision(6, {
+    a: { label: 'Conclusion A', echo: "The position of Burke, Hayek, and in part Piketty himself who recognises that r > g cannot be reduced to zero. Economic history does show that moderate levels of inequality have coexisted with stable societies. The question becomes: what level is tolerable? By what criteria?" },
+    b: { label: 'Conclusion B', echo: "The central lesson of the Glorious Thirty: the compression of inequalities is not utopia — it happened, under the given conditions. Piketty, Milanovic and Goldin share this view: contemporary inequalities are the product of political choices, not natural law. They can therefore be undone by other choices." },
+    c: { label: 'Conclusion C', echo: "The position of feminist economists, decolonial economists and Marx's heirs: the categories of 'value', 'merit' and 'work' were constructed to exclude domestic labour, colonial labour, care work. Until these categories are rebuilt, inequalities will not be reduced — they will merely be displaced." }
+  });
+});
+</script>
+```
+
+:::::::::
+
+::::::::: {.stage #stg-qcm data-stage="qcm" data-label="Quiz"}
+
+```{=html}
+<div class="tsay"><img class="tsay-img" src="../assets/thomas/thomas-6-neutral.svg" alt="Thomas the time traveller"><div class="tsay-bub"><div class="tsay-name">Thomas · San Francisco, 2026</div><p>The final quiz. It is a review of the whole journey.</p></div></div>
+```
+
+## Check what stuck {#quiz-check}
+
+```{=html}
+<div class="quiz-wrap" id="quiz-acte6">
+  <div class="quiz-header">
+    <span class="quiz-label">⚡ Quiz · Act VI — 21st Century</span>
+    <span class="quiz-xp-badge">+ XP</span>
+  </div>
+  <div class="quiz-progress"></div>
+  <div class="quiz-body">Loading…</div>
+</div>
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  window.INEG && window.INEG.initQuiz('quiz-acte6', [
+    {
+      epoch: 'Milanovic (2016)',
+      q: "What does Milanovic's 'elephant curve' show between 1988 and 2008?",
+      opts: [
+        "Growth benefited all global classes equally",
+        "Middle classes in rich countries benefited least from globalisation",
+        "Absolute poverty receded in all countries",
+        "Global inequalities increased in all countries"
+      ],
+      ans: 1,
+      expl: "The curve shows income gains by global percentile: the big winners are emerging middle classes (China, Asia — the elephant's back) and the global top 1% (the trunk). The lower-middle classes of rich countries stagnated — the dip between the two humps.",
+      ref: "Milanovic, Global Inequality (2016)"
+    },
+    {
+      epoch: 'Goldin (2023)',
+      q: "What is the 'child penalty' documented by Claudia Goldin (Nobel 2023)?",
+      opts: [
+        "The economic cost of raising children for households",
+        "The income gap that opens between women and men at the birth of the first child",
+        "The fiscal penalty applied to large families",
+        "The productivity loss due to parental leave"
+      ],
+      ans: 1,
+      expl: "At the birth of the first child, women see their earnings durably fall (reduced hours, missed promotions, sector changes). Men do not — some even see their income rise. This gap, absent before the child, is today the main residual factor of the gender pay gap.",
+      ref: "Goldin, Career and Family (2021); Nobel Lecture (2023)"
+    },
+    {
+      epoch: 'Platform economy',
+      q: "Why do platform workers (Uber, Deliveroo) pose a new problem for inequality theory?",
+      opts: [
+        "They earn too well to appear in poverty statistics",
+        "Their 'independent' status conceals real economic dependence without social protection",
+        "They form a new middle class that reduces inequalities",
+        "Their income is too variable to be measured by Gini"
+      ],
+      ans: 1,
+      expl: "The legal status of 'independent contractor' strips them of employment protections (holidays, unemployment insurance, pension) while subjecting them to total algorithmic control — the economic characteristics of employment without the legal protections. Several countries have begun reclassifying them as employees.",
+      ref: "Prassl, Humans as a Service (2018); French Court of Cassation ruling 2020"
+    }
+  ], 6);
+});
+</script>
+```
+
+:::::::::
+
+::::::::: {.stage #stg-logbook data-stage="logbook" data-label="Logbook"}
+
+```{=html}
+<div class="tsay"><img class="tsay-img" src="../assets/thomas/thomas-6-thinking.svg" alt="Thomas the time traveller"><div class="tsay-bub"><div class="tsay-name">Thomas · San Francisco, 2026</div><p>This one is the most important entry of my logbook, so take your time.</p></div></div>
+```
+
+## Logbook — Act VI
+
+```{=html}
+<div class="carnet-section">
+  <div class="carnet-title">Question 1 · Contemporary inequalities</div>
+  <div class="carnet-prompts">
+    <div class="carnet-prompt-label">To help you write</div>
+    <ul class="carnet-prompt-list">
+      <li>In what ways are 21st century inequalities different from those of previous centuries?</li>
+      <li>Has globalisation broadly reduced or widened inequalities? At what scale?</li>
+      <li>What new forms of inequality are digital technology and AI producing or will they produce?</li>
+    </ul>
+  </div>
+  <textarea class="carnet-textarea" id="carnet-ta-6a1" placeholder="Your reflections on contemporary inequalities…"></textarea>
+  <div class="carnet-actions">
+    <span class="carnet-word-count" id="carnet-wc-6a1">0 words</span>
+    <div style="display:flex;align-items:center;gap:.75rem;">
+      <span class="carnet-saved-badge" id="carnet-saved-6a1">✓ Saved (+20 XP)</span>
+      <button class="carnet-save-btn" onclick="saveCarnet_6a1()">Save</button>
+    </div>
+  </div>
+  <div class="carnet-title" style="margin-top:1.5rem;">Question 2 · What is to be done?</div>
+  <div class="carnet-prompts">
+    <div class="carnet-prompt-label">To help you write</div>
+    <ul class="carnet-prompt-list">
+      <li>After 25 centuries of travel with Thomas, what is your conviction about the reducibility of inequalities?</li>
+      <li>What economic policy seems most defensible to you? On what value is it based?</li>
+      <li>What have you learned about yourself through your decisions and writings in this course?</li>
+    </ul>
+  </div>
+  <textarea class="carnet-textarea" id="carnet-ta-6a2" placeholder="Your personal synthesis of the journey…"></textarea>
+  <div class="carnet-actions">
+    <span class="carnet-word-count" id="carnet-wc-6a2">0 words</span>
+    <div style="display:flex;align-items:center;gap:.75rem;">
+      <span class="carnet-saved-badge" id="carnet-saved-6a2">✓ Saved (+20 XP)</span>
+      <button class="carnet-save-btn" onclick="saveCarnet_6a2()">Save</button>
+    </div>
+  </div>
+</div>
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  window.INEG && window.INEG.initCarnet('6a1', 6, 1);
+  window.INEG && window.INEG.initCarnet('6a2', 6, 2);
+});
+</script>
+```
+
+:::::::::
+
+::::::::: {.stage #stg-bridge data-stage="bridge" data-label="Bridge"}
+
+```{=html}
+<div class="tsay"><img class="tsay-img" src="../assets/thomas/thomas-6-happy.svg" alt="Thomas the time traveller"><div class="tsay-bub"><div class="tsay-name">Thomas · San Francisco, 2026</div><p>One last activity: help me put the six acts in order of ideas, so my final report is complete.</p></div></div>
+```
+
+## Bridge to the next act {#bridge}
+
+```{=html}
+<div class="bridge-wrap" id="bridge-6" data-act="6"></div>
+<script>
+document.addEventListener('DOMContentLoaded',function(){
+  window.INEG && window.INEG.initBridge && window.INEG.initBridge('bridge-6', 6, {"title": "Put the journey in order: match each act with its idea of inequality", "pairs": [["Act I · Antiquity", "Inequality as natural order"], ["Act II · Middle Ages", "Sacred inequality"], ["Act III · Renaissance and Enlightenment", "Inequality as progress"], ["Act IV · Nineteenth century", "Conflictual inequality"], ["Act V · Twentieth century", "Regulated inequality"], ["Act VI · Today", "Measured and overflowing inequality"]], "ok": "Six answers to the same question. That is the report I will take home."});
+});
+</script>
+```
+
+::: {.callout-tip}
+**End of the journey**  
+Thomas has crossed 25 centuries. Now compare his decisions with yours in
+[My Progress →](../interactif/ma_progression.html) and explore your economic thinking profile.
+:::
+
+```{=html}
+<div class="tsay"><img class="tsay-img" src="../assets/thomas/thomas-6-happy.svg" alt="Thomas the time traveller"><div class="tsay-bub"><div class="tsay-name">Thomas · San Francisco, 2026</div><p>We made it back. Thank you for travelling with me. Let me show you what we found.</p></div></div>
+```
+
+
+```{=html}
+<a class="depart-card" href="../interactif/ma_progression.html"><span class="depart-eyebrow">Journey complete</span><span class="depart-title">See your progress and final report</span><span class="depart-sub">Levels, XP, quizzes, logbook</span><span class="depart-go">My progress →</span></a>
+```
+
+
+:::::::::
+

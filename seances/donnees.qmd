@@ -1,0 +1,126 @@
+---
+title: "Sources and Data"
+subtitle: "All data used in the course · Direct access · Reproducibility"
+toc: true
+---
+
+```{=html}
+<style>
+.src-table-wrap { border:1px solid #D3DCE8; border-radius:10px; overflow:hidden; margin:1.5rem 0; }
+.src-table-wrap table { margin:0; font-size:.85rem; }
+.src-section { font-family:'DM Sans',sans-serif; font-size:.63rem; text-transform:uppercase; letter-spacing:.12em; color:#1F4E8C; font-weight:500; margin:2rem 0 .75rem; }
+.src-pkg { display:inline-flex; align-items:center; gap:.4rem; background:#F1F5F9; border:1px solid #D3DCE8; border-radius:6px; padding:.3rem .75rem; font-family:'DM Mono',monospace; font-size:.78rem; color:#8A9BB5; margin:.25rem; }
+.src-badge { display:inline-flex; padding:.12rem .5rem; border-radius:4px; font-family:'DM Sans',sans-serif; font-size:.6rem; font-weight:500; text-transform:uppercase; letter-spacing:.05em; }
+.src-badge.libre { background:rgba(58,138,106,.08); color:#059669; }
+.src-badge.estimee { background:rgba(31,78,140,.06); color:#D97706; }
+</style>
+```
+
+All charts in this course are reproducible. This page centralises the sources, direct access links and minimal R code to retrieve the data.
+
+## Main databases
+
+<div class="src-section">Global inequalities</div>
+
+<div class="src-table-wrap">
+
+| Database | Covers | Access | Status |
+|---------|--------|--------|--------|
+| **WID.world** — World Inequality Database | Incomes and wealth, 100+ countries, since 1800 | [wid.world](https://wid.world) | <span class="src-badge libre">Free</span> |
+| **OECD — Income Distribution** | Gini, deciles, OECD countries, since 1980 | [stats.oecd.org](https://stats.oecd.org) | <span class="src-badge libre">Free</span> |
+| **Our World in Data — Inequality** | Pedagogical synthesis, ready-to-use charts | [ourworldindata.org/income-inequality](https://ourworldindata.org/income-inequality) | <span class="src-badge libre">Free</span> |
+| **Milanovic, Lindert & Williamson (2011)** | Historical Gini pre-industrial (–100 → 1870) | Via NBER article | <span class="src-badge estimee">Estimated</span> |
+| **Slave Voyages Database** | Atlantic trade, 1500–1875 | [slavevoyages.org](https://www.slavevoyages.org) | <span class="src-badge libre">Free</span> |
+
+</div>
+
+<div class="src-section">Data by act</div>
+
+<div class="src-table-wrap">
+
+| Act | Key data | Source | Note |
+|-----|---------|--------|------|
+| I — Antiquity | Gini for Athens, Rome, Egypt | Milanovic & al. (2011) | Estimates with wide confidence intervals |
+| II — Middle Ages | European Gini before/after Black Death | Milanovic & al. (2011) | Demographic shock well documented |
+| III — Renaissance | European Gini 1500–1800, Atlantic trade | WID.world + Slave Voyages | Colonial data often absent from standard series |
+| IV — 19th century | Gini UK, France, USA 1800–1910 | WID.world | Long series available |
+| V — 20th century | Gini + top marginal tax rate 1910–2010 | WID.world + OECD tax data | Marginal rates: IRS source (USA) |
+| VI — 21st century | Elephant curve 1988–2008 | Milanovic (2016), reproduced in WID | Global income percentiles |
+
+</div>
+
+## Reproducing the charts in R
+
+Required packages:
+
+```{=html}
+<div style="margin:.75rem 0 1.5rem;">
+  <span class="src-pkg">tidyverse</span>
+  <span class="src-pkg">plotly</span>
+  <span class="src-pkg">scales</span>
+  <span class="src-pkg">tibble</span>
+  <span class="src-pkg">ggplot2</span>
+</div>
+```
+
+Install in one line:
+
+```r
+install.packages(c("tidyverse", "plotly", "scales"))
+```
+
+Retrieve WID data directly in R (using the `wid` package):
+
+```r
+# install.packages("wid")
+library(wid)
+
+# Share of national income held by top 1%, France, 1900-2022
+france_top1 <- download_wid(
+  indicators = "sptinc",   # share of pre-tax income
+  areas      = "FR",
+  perc       = "p99p100",  # top 1%
+  years      = 1900:2022
+)
+
+# Compare several countries
+compare <- download_wid(
+  indicators = "sptinc",
+  areas      = c("FR", "US", "DE", "SE"),
+  perc       = "p99p100",
+  years      = 1980:2022
+)
+```
+
+## Historical data (pre-industrial Gini)
+
+Data from Acts I to III rely on **estimates** with wide uncertainty intervals. It is pedagogically important to make this clear to students.
+
+```r
+# Data used in Acts I and II charts
+# Source: Milanovic, Lindert & Williamson (2011), Journal of Economic History
+gini_ancient <- tibble::tribble(
+  ~society,              ~gini, ~year, ~uncertainty,
+  "Classical Athens",    0.42,  -400,  0.06,
+  "Republican Rome",     0.43,  -100,  0.05,
+  "Imperial Rome",       0.49,   100,  0.07,
+  "Europe before Plague",0.44,  1300,  0.04,
+  "Europe after Plague", 0.38,  1370,  0.04,
+  "Europe, 1500",        0.41,  1500,  0.04
+)
+```
+
+::: {.callout-important}
+**On historical estimates**  
+Ancient and medieval Gini figures are *estimates* constructed from fiscal sources, wills, land registers and wage archives — often fragmentary and biased toward elites. Milanovic himself indicates confidence intervals of ±0.04 to ±0.08. These figures are orders of magnitude, not precise measurements.
+:::
+
+## Primary source bibliography
+
+Milanovic B., Lindert P.H., Williamson J.G. (2011). *Pre-Industrial Inequality*. The Economic Journal, 121(551), 255–272.
+
+Piketty T. (2014). *Capital in the Twenty-First Century*. Harvard University Press. — Data available at [piketty.pse.ens.fr](http://piketty.pse.ens.fr)
+
+Goldin C. (2023). *Gender and the Labor Market*. Nobel Prize Lecture. — [nobelprize.org](https://www.nobelprize.org/prizes/economic-sciences/2023/goldin/lecture/)
+
+Milanovic B. (2016). *Global Inequality: A New Approach for the Age of Globalization*. Harvard University Press. — Elephant curve data at [branko2f7.wordpress.com](https://branko2f7.wordpress.com)

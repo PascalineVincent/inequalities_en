@@ -1,0 +1,85 @@
+/*-- scss:defaults --*/
+$font-family-serif:      'EB Garamond', Georgia, serif;
+$font-family-sans-serif: 'DM Sans', system-ui, sans-serif;
+$font-family-monospace:  'DM Mono', monospace;
+
+$body-bg:    #F7F9FC;
+$body-color: #14213A;
+$link-color: #1F4E8C;
+$link-hover-color: #17407A;
+
+$primary:   #1F4E8C;
+$secondary: #5A6B82;
+
+$navbar-bg: #14284B;
+$navbar-fg: #9FB0C8;
+$navbar-hl: #2C6CB0;
+
+$code-bg:    #EEF2F8;
+$code-color: #1F4E8C;
+
+$callout-color-note:      #1F4E8C;
+$callout-color-tip:       #2A6DB8;
+$callout-color-important: #17407A;
+$callout-color-warning:   #1F4E8C;
+
+/*-- scss:rules --*/
+@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=DM+Sans:wght@300;400;500&family=DM+Mono:wght@400&display=swap');
+
+body { font-family: $font-family-serif; background: #F7F9FC; color: #14213A; }
+p { line-height: 1.8; font-size: 1.12rem; color: #34476A; }
+
+h1,h2,h3,h4,h5,h6 { font-family: $font-family-serif; color: #14213A; font-weight: 400; }
+h2 { font-size: 1.3rem; border-bottom: 1px solid #D3DCE8; padding-bottom: .4rem; margin-top: 2.5rem; }
+h3 { font-size: 1.1rem; color: #1F4E8C; }
+
+.navbar {
+  border-bottom: 1px solid #0F2040;
+  .navbar-brand { font-family: $font-family-serif; font-size: 1.05rem; color: #2C6CB0 !important; letter-spacing: .01em; }
+  .nav-link { font-family: $font-family-sans-serif; font-size: .75rem; text-transform: uppercase; letter-spacing: .08em; color: #9FB0C8 !important;
+    &:hover { color: #2C6CB0 !important; } }
+}
+
+#TOC {
+  font-family: $font-family-sans-serif; font-size: .75rem;
+  border-left: 2px solid #D3DCE8; background: transparent;
+  .toc-title { font-size: .6rem; text-transform: uppercase; letter-spacing: .1em; color: #8A9BB5; font-weight: 500; }
+  a { color: #8A9BB5; text-decoration: none;
+    &.active { color: #1F4E8C; font-weight: 500; }
+    &:hover { color: #14213A; } }
+}
+
+.callout { border-radius: 4px; border-left-width: 3px; background: #EEF2F8 !important; }
+.callout.callout-note      { border-left-color: #1F4E8C; }
+.callout.callout-tip       { border-left-color: #2A6DB8; }
+.callout.callout-important { border-left-color: #17407A; }
+.callout.callout-warning   { border-left-color: #1F4E8C; }
+.callout-body p { color: #5A5878; }
+.callout-title { color: #14213A !important; }
+
+
+table {
+  font-family: $font-family-sans-serif; font-size: .82rem; border-collapse: collapse; width: 100%;
+  thead tr { background: #14284B;
+    th { padding: .5rem .9rem; font-weight: 400; text-transform: uppercase; letter-spacing: .07em; font-size: .65rem; color: #E3ECF8; white-space: nowrap; } }
+  tbody tr { border-bottom: 1px solid #D3DCE8;
+    &:hover { background: #EEF2F8; }
+    td { padding: .55rem .9rem; color: #34476A; } }
+}
+
+.quarto-title-block {
+  padding-bottom: 1rem; border-bottom: 1px solid #D3DCE8; margin-bottom: 1.5rem;
+  .title { font-size: clamp(1.6rem,3.5vw,2.2rem); font-weight: 400; line-height: 1.2; color: #14213A; }
+  .subtitle { font-family: $font-family-sans-serif; font-size: .68rem; text-transform: uppercase; letter-spacing: .1em; color: #8A9BB5; margin-top: .5rem; }
+}
+
+.nav-footer { background: #14284B; color: #34476A; font-family: $font-family-sans-serif; font-size: .7rem; border-top: 1px solid #0F2040; }
+hr { border: none; border-top: 1px solid #D3DCE8; margin: 2.5rem 0; }
+
+body, .quarto-container, #quarto-content, #quarto-document-content,
+.page-layout-full, .page-layout-article, main.content, div.content-container {
+  background-color: #F7F9FC !important;
+}
+#quarto-sidebar, .sidebar, .sidebar-navigation {
+  background-color: #F7F9FC !important; border-right: 1px solid #D3DCE8;
+}

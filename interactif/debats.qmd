@@ -1,0 +1,230 @@
+---
+title: "⚖️ Structured Debates"
+subtitle: "Activity · Take and defend a position · +12 XP per argued position"
+toc: true
+---
+
+Three classic economic debates drawn from the course. For each: read both positions, write your own argued position in the logbook, then compare with the course authors. These debates can be used in class in groups of 4–6.
+
+---
+
+## Debate I — Is inequality natural or constructed?
+
+```{=html}
+<div class="debat-wrap">
+  <div class="debat-header">
+    <span class="debat-label">Debate I · Foundations of inequality</span>
+    <span style="font-family:'DM Sans',sans-serif;font-size:.7rem;color:#4A5D80;">Acts I–II</span>
+  </div>
+  <div class="debat-positions">
+    <div class="debat-pos pour">
+      <div class="debat-pos-title">Position A — Natural</div>
+      <ul>
+        <li>Aristotle: some are born to command, others to obey</li>
+        <li>Animal hierarchies are universal and functional</li>
+        <li>Diversity of talents mechanically produces income differences</li>
+        <li>Hayek: income inequalities are the price signals of an efficient market</li>
+      </ul>
+    </div>
+    <div class="debat-pos contre">
+      <div class="debat-pos-title">Position B — Constructed</div>
+      <ul>
+        <li>Rousseau: moral/political inequality is a social construction, not natural</li>
+        <li>Marx: inequalities reflect historically specific relations of production</li>
+        <li>Feminist economists: 'nature' conceals relations of domination</li>
+        <li>Inequalities vary enormously across societies and epochs</li>
+      </ul>
+    </div>
+  </div>
+  <div class="debat-verdict">
+    <strong>Pedagogical issue</strong>
+    If inequalities are natural, redistribution policies are counter-natural and inefficient.
+    If they are constructed, they can be deconstructed. This is not only a philosophical debate —
+    it has direct political consequences.
+  </div>
+</div>
+```
+
+### Your argued position
+
+```{=html}
+<div class="carnet-section">
+  <div class="carnet-prompts">
+    <div class="carnet-prompt-label">To structure your argument</div>
+    <ul class="carnet-prompt-list">
+      <li>What is your position? Natural, constructed, or both depending on the type of inequality?</li>
+      <li>Which course author best supports your position? Cite a specific argument.</li>
+      <li>What is the best objection to your position, and how would you respond to it?</li>
+    </ul>
+  </div>
+  <textarea class="carnet-textarea" id="carnet-ta-d1" placeholder="My position on this debate…" style="min-height:120px;"></textarea>
+  <div class="carnet-actions">
+    <span class="carnet-word-count" id="carnet-wc-d1">0 words</span>
+    <div style="display:flex;align-items:center;gap:.75rem;">
+      <span class="carnet-saved-badge" id="carnet-saved-d1">✓ Saved (+12 XP)</span>
+      <button class="carnet-save-btn" onclick="saveDebat_d1()">Save</button>
+    </div>
+  </div>
+</div>
+```
+
+---
+
+## Debate II — Are inequalities necessary for economic efficiency?
+
+```{=html}
+<div class="debat-wrap">
+  <div class="debat-header">
+    <span class="debat-label">Debate II · Efficiency vs equity</span>
+    <span style="font-family:'DM Sans',sans-serif;font-size:.7rem;color:#4A5D80;">Acts III–V</span>
+  </div>
+  <div class="debat-positions">
+    <div class="debat-pos pour">
+      <div class="debat-pos-title">Position A — Yes, necessary</div>
+      <ul>
+        <li>Hayek: income inequalities reflect the relative scarcity of talents</li>
+        <li>Financial incentives motivate innovation and effort</li>
+        <li>Okun: there is an inevitable trade-off between equality and efficiency</li>
+        <li>Top pay attracts the best leaders to companies</li>
+      </ul>
+    </div>
+    <div class="debat-pos contre">
+      <div class="debat-pos-title">Position B — No, harmful</div>
+      <ul>
+        <li>The Glorious Thirty: strong growth AND compression of inequalities simultaneously</li>
+        <li>Nordic countries: low Gini and high productivity</li>
+        <li>Wilkinson & Pickett (<em>The Spirit Level</em>): inequalities destroy social capital</li>
+        <li>Stiglitz: excessive inequalities dampen demand and thus growth</li>
+      </ul>
+    </div>
+  </div>
+  <div class="debat-verdict">
+    <strong>Key data</strong>
+    The Glorious Thirty (1945–1975) combined a Gini of ~0.32 with growth of ~5%/year in France.
+    Since 1980, Gini ~0.29→0.33 with growth ~1.5–2%. The inequality/efficiency link is
+    empirically contested depending on levels and context.
+  </div>
+</div>
+```
+
+### Your argued position
+
+```{=html}
+<div class="carnet-section">
+  <div class="carnet-prompts">
+    <div class="carnet-prompt-label">To structure your argument</div>
+    <ul class="carnet-prompt-list">
+      <li>Do the Glorious Thirty data refute the efficiency/equity trade-off? Why?</li>
+      <li>Are financial incentives the only driver of effort and innovation?</li>
+      <li>If an inequality is "efficient" but unjust, what do you decide? On what basis?</li>
+    </ul>
+  </div>
+  <textarea class="carnet-textarea" id="carnet-ta-d2" placeholder="My position on this debate…" style="min-height:120px;"></textarea>
+  <div class="carnet-actions">
+    <span class="carnet-word-count" id="carnet-wc-d2">0 words</span>
+    <div style="display:flex;align-items:center;gap:.75rem;">
+      <span class="carnet-saved-badge" id="carnet-saved-d2">✓ Saved (+12 XP)</span>
+      <button class="carnet-save-btn" onclick="saveDebat_d2()">Save</button>
+    </div>
+  </div>
+</div>
+```
+
+---
+
+## Debate III — Is taxing capital legitimate?
+
+```{=html}
+<div class="debat-wrap">
+  <div class="debat-header">
+    <span class="debat-label">Debate III · Wealth taxation</span>
+    <span style="font-family:'DM Sans',sans-serif;font-size:.7rem;color:#4A5D80;">Acts V–VI · Hayek vs Rawls vs Piketty</span>
+  </div>
+  <div class="debat-positions">
+    <div class="debat-pos pour">
+      <div class="debat-pos-title">Position A — Yes, legitimate</div>
+      <ul>
+        <li>Rawls: behind a veil of ignorance, we would all choose to protect the least well-off</li>
+        <li>Piketty: r > g leads to wealth concentration that breaks equality of opportunity</li>
+        <li>Inherited capital is not the fruit of merit — it violates the liberal meritocratic ideal</li>
+        <li>Progressive taxation (1920–1975) historically worked without blocking growth</li>
+      </ul>
+    </div>
+    <div class="debat-pos contre">
+      <div class="debat-pos-title">Position B — No, illegitimate</div>
+      <ul>
+        <li>Hayek: coercive redistribution violates individual liberties</li>
+        <li>Nozick: if acquisition is just and transfer voluntary, the state has no right to levy</li>
+        <li>High capital taxes incentivise wealth relocation abroad</li>
+        <li>Invested capital creates jobs — taxing it reduces productive investment</li>
+      </ul>
+    </div>
+  </div>
+  <div class="debat-verdict">
+    <strong>Central normative question</strong>
+    This debate cannot be settled by data alone — it rests on values.
+    Negative liberty (Hayek/Nozick) vs positive liberty (Rawls/Sen). Both positions are
+    defensible — what matters is knowing the premises of each.
+  </div>
+</div>
+```
+
+### Your argued position
+
+```{=html}
+<div class="carnet-section">
+  <div class="carnet-prompts">
+    <div class="carnet-prompt-label">To structure your argument</div>
+    <ul class="carnet-prompt-list">
+      <li>Which conception of liberty do you prefer: negative (absence of constraint) or positive (real capacity)?</li>
+      <li>Is inheritance morally different from labour income? Why?</li>
+      <li>What concrete fiscal policy would you propose, and on what value is it based?</li>
+    </ul>
+  </div>
+  <textarea class="carnet-textarea" id="carnet-ta-d3" placeholder="My position on this debate…" style="min-height:120px;"></textarea>
+  <div class="carnet-actions">
+    <span class="carnet-word-count" id="carnet-wc-d3">0 words</span>
+    <div style="display:flex;align-items:center;gap:.75rem;">
+      <span class="carnet-saved-badge" id="carnet-saved-d3">✓ Saved (+12 XP)</span>
+      <button class="carnet-save-btn" onclick="saveDebat_d3()">Save</button>
+    </div>
+  </div>
+</div>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  ['d1','d2','d3'].forEach(function(id) {
+    var ta = document.getElementById('carnet-ta-' + id);
+    var wc = document.getElementById('carnet-wc-' + id);
+    if (!ta) return;
+    try { var saved = JSON.parse(localStorage.getItem('ineg_en_debats') || '{}'); if(saved[id]) ta.value=saved[id]; } catch(e){}
+    ta.addEventListener('input', function() {
+      if(wc) wc.textContent = ta.value.trim().split(/\s+/).filter(Boolean).length + ' words';
+    });
+    window['saveDebat_' + id] = function() {
+      var texte = ta.value.trim(); if (!texte) return;
+      var data = {}; try { data = JSON.parse(localStorage.getItem('ineg_en_debats') || '{}'); } catch(e){}
+      var isNew = !data[id]; data[id] = texte;
+      localStorage.setItem('ineg_en_debats', JSON.stringify(data));
+      if (isNew && window.INEG) window.INEG.gagne('debat_note');
+      var badge = document.getElementById('carnet-saved-' + id);
+      if (badge) { badge.classList.add('show'); setTimeout(function(){ badge.classList.remove('show'); }, 2500); }
+    };
+  });
+});
+</script>
+```
+
+---
+
+## Classroom use
+
+::: {.callout-tip}
+**Suggested organisation (45 min)**
+
+1. **5 min** — individual reading of both positions
+2. **10 min** — write your personal position in the logbook
+3. **15 min** — debate in groups of 4: 2 defend A, 2 defend B (even if that is not their position)
+4. **10 min** — plenary: which arguments shifted positions?
+5. **5 min** — re-read and revise initial position if desired
+:::

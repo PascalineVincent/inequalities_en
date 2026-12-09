@@ -1,0 +1,772 @@
+[
+  {
+    "objectID": "thomas.html",
+    "href": "thomas.html",
+    "title": "Meet Thomas",
+    "section": "",
+    "text": "ThomasHello! I am Thomas, an economic historian in training. My professor built a chronometer that jumps across time, and I volunteered to test it. The catch: it only works if I can answer one question at every stop. Why do inequalities persist?"
+  },
+  {
+    "objectID": "thomas.html#how-the-journey-works",
+    "href": "thomas.html#how-the-journey-works",
+    "title": "Meet Thomas",
+    "section": "How the journey works",
+    "text": "How the journey works\nEach of the six acts follows the same eight steps, so you always know where you are:\n\nArrival. Thomas lands and tells you where and when he is.\nIdeas. What people of that time thought about inequality, and how they justified it.\nData. What the numbers say, with tables and charts.\nGo deeper. Optional cards from the course, plus suggested readings.\nDilemma. Thomas asks you for advice. There is no wrong answer, only reasons.\nQuiz. A short check of what stuck. Earn XP.\nLogbook. You write, in your own words. Earn XP.\nBridge. A short matching game, then the jump to the next act.\n\nA bar at the top of each act lets you move between steps. If you prefer to read an act in one go, use Show whole act: nothing is hidden, only paged."
+  },
+  {
+    "objectID": "thomas.html#thomass-six-stops",
+    "href": "thomas.html#thomass-six-stops",
+    "title": "Meet Thomas",
+    "section": "Thomas’s six stops",
+    "text": "Thomas’s six stops\n\n  Act IAthens, 350 BCE\n  Act IIParis, 1349\n  Act IIILyon 1555 · London 1776\n  Act IVManchester, 1848\n  Act VNew York 1929 · Paris 1968\n  Act VISan Francisco, 2026"
+  },
+  {
+    "objectID": "thomas.html#thomas-levels-up-with-you",
+    "href": "thomas.html#thomas-levels-up-with-you",
+    "title": "Meet Thomas",
+    "section": "Thomas levels up with you",
+    "text": "Thomas levels up with you\nEvery correct answer, logbook entry, decision and bridge game earns XP. As you progress, Thomas moves from Apprentice Traveller to Historian of the Journey. Your progress is saved in your browser only.\nThomasReady? Take the five-minute diagnostic first so I know where you start, then we jump to Athens.\nFirst stepTake the diagnostic5 questions, 5 minutesStart →"
+  },
+  {
+    "objectID": "seances/handouts.html",
+    "href": "seances/handouts.html",
+    "title": "Course Map and Handouts",
+    "section": "",
+    "text": "The course follows twelve chapters, each with a printable handout. Every chapter is linked to one or more acts of the platform, where the same ideas are met through Thomas, the quizzes, the logbook and the debates.\n⬇ Download the full syllabus (PDF)"
+  },
+  {
+    "objectID": "seances/handouts.html#how-the-pieces-fit-together",
+    "href": "seances/handouts.html#how-the-pieces-fit-together",
+    "title": "Course Map and Handouts",
+    "section": "How the pieces fit together",
+    "text": "How the pieces fit together\n\n\n\nActivity\nPurpose\n\n\n\n\nRead the act with Thomas\nContext and key authors\n\n\nDeepen with the course (inside each act)\nKey ideas, models and authors per chapter\n\n\nCourse quiz\nTest the chapters, earn XP\n\n\nLogbook\nReflective answers\n\n\nDebates\nArgue both sides with the authors\n\n\nData Workshop\nRead Gini and tax series against the ideas of the time\n\n\nGlossary and Models & Formulas\nRevision tools"
+  },
+  {
+    "objectID": "seances/handouts.html#assessment-in-the-original-course",
+    "href": "seances/handouts.html#assessment-in-the-original-course",
+    "title": "Course Map and Handouts",
+    "section": "Assessment in the original course",
+    "text": "Assessment in the original course\nTwo course questions (5 points each) and a 10-point multiple-choice test. The platform activities (XP, quizzes, logbook, debates) are formative; the syllabus proposes optional bonus points for completing them."
+  },
+  {
+    "objectID": "seances/formules.html",
+    "href": "seances/formules.html",
+    "title": "Models and Formulas",
+    "section": "",
+    "text": "Every formula below is explained step by step in the matching handout. Use this page as a revision sheet.\n\nAct III–IV · Ricardo / Marx / von Thünen Ch. 6Marx profit rateπ = Pl / (Cf + Cv) = e / (1 + q)e = Pl/Cv, q = Cf/Cv. If e is constant and q rises, π falls.Von ThünenInterest rate = (P − A)/A; natural wage = √((P − a)·a)P production, A wages, a minimum subsistence.Act IV · Marginalism Ch. 7Price elasticityε = (∂Q/Q) / (∂p/p) = (∂Q/∂p)·(p/Q)|ε| &gt; 1 elastic; &lt; 1 inelastic; = 1 unit.Act V · Keynes and IS-LM Ch. 9Multiplierk = 1 / (1 − c)c = 0.8 ⇒ k = 5.Quantity equationMV = pTMoney, velocity, price level, transactions.Mundell triangleFixed rate + free capital + own monetary policy: choose twoGold standard, Bretton Woods, floating, euro.Act V · Samuelson Ch. 10OscillatorY(t) − (c + a)Y(t−1) + aY(t−2) = 0Damped oscillations for realistic c ≈ 0.7–0.85 and a ≈ 0.5–2.Phillips (augmented)π = πe − β(u − u*)Vertical at u* in the long run.DomarΔ(d/Y) = (r − g)·d/Y + sDebt ratio stabilises if g exceeds r.Balassa–Samuelsonp̂ ≈ q̂T − q̂NProductivity growth gap between exposed and sheltered sectors.Solowk̇ = s·f(k) − (δ + n + g)kSteady state: s·f(k*) = (δ + n + g)k*.Act V–VI · Monetarism and DSGE Ch. 11Taylor rulei = 2 + π + 0.5(π − 2) + 0.5ỹTarget inflation 2%.Dynamic ISỹt = Etỹt+1 − (1/σ)(it − Etπt+1 − rn)Euler equation.NK Phillips curveπt = βEtπt+1 + κỹtForward-looking inflation.Augmented Phillipsπt = πte + α(u* − ut)Adaptive expectations.Act VI · Growth and inequality Ch. 12RomerY = f(K, H)H = education level; technical progress internal to the model.Pikettyr &gt; gReturn on capital above growth: wealth concentrates."
+  },
+  {
+    "objectID": "seances/carte_auteurs.html",
+    "href": "seances/carte_auteurs.html",
+    "title": "Map of Authors",
+    "section": "",
+    "text": "Each dot is an author or school, placed by date (left to right) and school of thought (rows). Lines show influence (blue), criticism (red, dashed) and contrast (grey, dotted). Click an author to see ideas, connections and where to read more; click an idea tag to light up everyone who shares it."
+  },
+  {
+    "objectID": "seances/carte_auteurs.html#how-to-read-the-map",
+    "href": "seances/carte_auteurs.html#how-to-read-the-map",
+    "title": "Map of Authors",
+    "section": "How to read the map",
+    "text": "How to read the map\n\nRows are schools of thought; a figure sits in the row of the school where the course places them. Some people (Samuelson, Robinson) belong to several conversations: the lines show where.\nInfluence lines are drawn only where the course states or implies a link (teacher and pupil, reception, formalisation, a title that honours another author). Criticism lines mark explicit debates (Say vs Malthus, Pigou vs Keynes, Friedman vs the Phillips curve, Hayek vs Keynes). Contrast lines connect rival approaches that are best read side by side.\nGold dots are the women economists and the women’s-thread figures of the platform. They are present in every period, though often connected through collaboration or editing rather than through the schools.\nUse the idea tags to follow a theme across time, for example Distribution and inequality from Ricardo to Piketty, or Demand and crises from Sismondi to Keynes and HANK.\n\nSee also: Course Map & Handouts · Glossary · Models & Formulas."
+  },
+  {
+    "objectID": "interactif/quiz_diagnostic.html",
+    "href": "interactif/quiz_diagnostic.html",
+    "title": "Diagnostic Quiz",
+    "section": "",
+    "text": "Welcome, traveller\n    Before setting off with Thomas, 5 quick questions to place your level and personalise your journey. No wrong answers — this is a portrait, not an exam.\n  \n  \n    ⏱️5 minutes\n    🎯5 questions\n    🗺️Tailored path\n  \n  Start →\n\n\n\n  \n  Question 1 / 5 · Your level\n  What is your relationship with economics and economic history?\n  \n    🌱Beginner — I have never really studied economics\n    📚Intermediate — I have basic knowledge in social sciences or history\n    🎓Advanced — I have taken undergraduate or graduate economics courses\n  \n\n\n\n  \n  Question 2 / 5 · A key concept\n  What does Piketty's formula « r &gt; g » mean?\n  \n    🤷No idea\n    💡Vague idea — something about inequalities and capital, I think\n    ✓I know: the return on capital exceeds economic growth → wealth concentration\n  \n\n\n\n  \n  Question 3 / 5 · Your interests\n  What draws you most to this course? (choose the first that fits)\n  \n    🏛️Long history — understanding how societies evolved over centuries\n    📊Data — measuring, comparing, critiquing indicators\n    ⚖️Debates — justice, merit, redistribution, economic philosophy\n    🗳️The present — understanding contemporary inequalities and possible policies\n  \n\n\n\n  \n  Question 4 / 5 · Your expectations\n  What do you hope to gain from this course?\n  \n    🌍General culture — being able to understand and join debates\n    🔬Method — learning to read and critique economic data\n    💬Arguments — being able to defend a position on inequality issues\n    📝Validation — preparing an exam or academic assignment\n  \n\n\n\n  \n  Question 5 / 5 · Your pace\n  How much time can you dedicate per week?\n  \n    ⚡Less than 1h — I want the essentials quickly\n    📅1 to 2h — one act per week, with quiz and logbook\n    🚀More than 2h — I want everything: acts, activities, debates, data workshop\n  \n\n\n\n  \n  \n    Your starting profile\n    \n      🎒\n      Discovery level\n      The Explorer\n      ...\n    \n    \n    Your starting recommendations\n    \n    \n      Start Act I →"
+  },
+  {
+    "objectID": "interactif/quiz.html",
+    "href": "interactif/quiz.html",
+    "title": "Quiz — Inequalities and Economic Thought",
+    "section": "",
+    "text": "This quiz covers all six acts. Each question is corrected immediately with a contextual explanation and reference. Earn XP for Thomas by answering correctly and completing series."
+  },
+  {
+    "objectID": "interactif/quiz.html#quiz-by-act",
+    "href": "interactif/quiz.html#quiz-by-act",
+    "title": "Quiz — Inequalities and Economic Thought",
+    "section": "Quiz by act",
+    "text": "Quiz by act\nEach act also has its own 3-question quiz, available directly at the end of the chapter. XP accumulates across the whole journey.\n\n\n\nAct\nQuiz\nXP available\n\n\n\n\nI — Antiquity\nTake the quiz →\n+75 XP\n\n\nII — Middle Ages\nTake the quiz →\n+75 XP\n\n\nIII — Renaissance\nTake the quiz →\n+75 XP\n\n\nIV — 19th Century\nTake the quiz →\n+75 XP\n\n\nV — 20th Century\nTake the quiz →\n+75 XP\n\n\nVI — 21st Century\nTake the quiz →\n+75 XP"
+  },
+  {
+    "objectID": "interactif/detective.html",
+    "href": "interactif/detective.html",
+    "title": "🔍 Inequality Detective",
+    "section": "",
+    "text": "In this activity, you play the role of a historian who must identify an epoch and society from raw economic clues. No date, no name — only figures, texts and context. Draw on what you have learned in the acts.\n\n\n  \n\n\n\n\n\n\n\n\n\n\n\nTip\n\n\n\nDetective tips\nThe clues are progressive: the first are broad, the last very specific. Try answering early to challenge yourself. Accepted answers include different formulations — epoch, event, country, century."
+  },
+  {
+    "objectID": "interactif/atelier_donnees.html",
+    "href": "interactif/atelier_donnees.html",
+    "title": "📊 Data Workshop",
+    "section": "",
+    "text": "Understanding inequalities means understanding how they are measured — and the limits of that measurement. Each workshop presents an interactive chart with guided questions."
+  },
+  {
+    "objectID": "interactif/atelier_donnees.html#workshop-1-income-vs-wealth-the-great-divide",
+    "href": "interactif/atelier_donnees.html#workshop-1-income-vs-wealth-the-great-divide",
+    "title": "📊 Data Workshop",
+    "section": "Workshop 1 — Income vs wealth: the great divide",
+    "text": "Workshop 1 — Income vs wealth: the great divide\n\n\n\n\n\n\n\n  Workshop 1 questions\n  \n    All points lie above the diagonal. What does this mean?\n    Why is wealth always more unequally distributed than income?\n    Are the United States a special case compared to other rich countries?\n  \n  \n    \n    \n      0 words\n      \n        ✓ Saved (+15 XP)\n        Save"
+  },
+  {
+    "objectID": "interactif/atelier_donnees.html#workshop-2-does-the-kuznets-curve-hold",
+    "href": "interactif/atelier_donnees.html#workshop-2-does-the-kuznets-curve-hold",
+    "title": "📊 Data Workshop",
+    "section": "Workshop 2 — Does the Kuznets curve hold?",
+    "text": "Workshop 2 — Does the Kuznets curve hold?\nSimon Kuznets (1955) proposed a hypothesis: inequalities first rise during industrialisation, then fall spontaneously with development — an inverted U.\n\n\n\n\n\n\n\n  Workshop 2 questions\n  \n    The United States and China (triangles) deviate from the Kuznets curve. How do you\n    interpret these counter-examples? Can the fall in inequalities be automatic — or does it\n    require political choices? What do the Glorious Thirty tell us on this point?\n  \n  \n    \n    \n      0 words\n      \n        ✓ Saved (+15 XP)\n        Save"
+  },
+  {
+    "objectID": "interactif/atelier_donnees.html#workshop-3-understanding-r-g",
+    "href": "interactif/atelier_donnees.html#workshop-3-understanding-r-g",
+    "title": "📊 Data Workshop",
+    "section": "Workshop 3 — Understanding r > g",
+    "text": "Workshop 3 — Understanding r &gt; g\nPiketty shows that when the return on capital r exceeds the growth rate g, wealth accumulates faster than labour income. Here is the historical data.\n\n\n\n\n\n\n\n\n\n\n\n\nTip\n\n\n\nThe exception of the Glorious Thirty\nThis is the only period where g &gt; r durably. Piketty explains: wealth destruction by two world wars, very progressive taxation (up to 91% in the USA), powerful unions. Without these political counter-forces, r &gt; g is the rule.\n\n\n\n  Workshop 3 questions\n  \n    The period 1950–1980 is the only one where g &gt; r. What policies made this possible?\n    Since 1980, r &gt; g has returned. What economic instruments could correct this tendency?\n    Is Piketty's proposed global wealth tax realistic?\n  \n  \n    \n    \n      0 words\n      \n        ✓ Saved (+15 XP)\n        Save"
+  },
+  {
+    "objectID": "fil_femmes.html",
+    "href": "fil_femmes.html",
+    "title": "Women’s Thread",
+    "section": "",
+    "text": "This thread runs through all six acts to restore the contributions of women to economic thought — contributions systematically erased from canonical textbooks."
+  },
+  {
+    "objectID": "fil_femmes.html#why-a-separate-thread",
+    "href": "fil_femmes.html#why-a-separate-thread",
+    "title": "Women’s Thread",
+    "section": "Why a separate thread?",
+    "text": "Why a separate thread?\nFewer than 20% of economics professors are women in most countries. Only three women have received the Nobel Prize in Economics since 1969. This is not accidental: women have been excluded from universities, academies, publication circles and professional networks for centuries.\nThis thread does not aim to produce an “alternative pantheon”. It poses a question: what would economics have said if women had not been excluded? What questions were never asked? What research was never funded? What blind spots persist?"
+  },
+  {
+    "objectID": "fil_femmes.html#figures-by-act",
+    "href": "fil_femmes.html#figures-by-act",
+    "title": "Women’s Thread",
+    "section": "Figures by act",
+    "text": "Figures by act\n\n\n\n\n\n\n\n\n\nAct\nFigure\nContribution\nWhat was suppressed\n\n\n\n\nI\nAspasia of Miletus (~470–400 BCE)\nRhetoric, political influence in Athens\nExcluded from citizenship despite her central role\n\n\nII\nHildegard of Bingen (1098–1179)\nNaturalist, theologian, composer\nAutonomy conditioned by male ecclesiastical authority\n\n\nIII\nLouise Labé (1524–1566)\nPoet, figure of merchant freedom\nLiberty purchased through paternal wealth\n\n\nIII\nMary Wollstonecraft (1759–1797)\nVindication of the Rights of Woman (1792)\nIgnored for a century\n\n\nIV\nRosa Luxemburg (1871–1919)\nThe Accumulation of Capital (1913)\nAssassinated, marginalised in Marxist orthodoxy\n\n\nIV\nBeatrice Potter Webb (1858–1943)\nCo-founder of the LSE, fieldwork on workers\nRarely cited in histories of thought\n\n\nV\nJoan Robinson (1903–1983)\nImperfect competition, Cambridge Circus\nExpected Nobel, never received\n\n\nVI\nElinor Ostrom (Nobel 2009)\nThe commons — neither market nor state\nFirst Nobel to a woman, 40 years after the prize was created\n\n\nVI\nEsther Duflo (Nobel 2019)\nExperimental method and poverty\nOften cited alongside her co-author Banerjee, rarely alone\n\n\nVI\nClaudia Goldin (Nobel 2023)\nFemale participation and child penalty\nWork on care economy still little integrated"
+  },
+  {
+    "objectID": "fil_femmes.html#closing-question",
+    "href": "fil_femmes.html#closing-question",
+    "title": "Women’s Thread",
+    "section": "Closing question",
+    "text": "Closing question\nWould economics be different if women had not been excluded? What theories would not have been built? What data would have been collected that was not collected?\nWrite your answer in your logbook →."
+  },
+  {
+    "objectID": "apropos.html",
+    "href": "apropos.html",
+    "title": "About",
+    "section": "",
+    "text": "🎓Educational contextUndergraduate / graduate course in economics and economic history. Designed for a self-directed 8–10 hour journey, with option for in-person use for debates and logbook sharing.\n  📊Data sourcesWorld Inequality Database (wid.world), OECD, Milanovic, Lindert & Williamson (2011) estimates, Our World in Data. All charts are reproducible — R code is visible in each act.\n  📚Academic referencesPiketty (2013, 2019), Milanovic (2016), Goldin (2021, 2023), Rawls (1971), Marx (1867), Smith (1776), Rousseau (1755), Ibn Khaldun (1377). Each act lists essential and further readings.\n  ⚖️Licence and reuseContent under CC BY-NC-SA 4.0 — free to reuse and adapt for non-commercial purposes, with attribution and sharing under the same terms."
+  },
+  {
+    "objectID": "apropos.html#the-role-of-artificial-intelligence",
+    "href": "apropos.html#the-role-of-artificial-intelligence",
+    "title": "About",
+    "section": "The role of artificial intelligence",
+    "text": "The role of artificial intelligence\n\n  AI Transparency — Claude (Anthropic)\n  This site was designed and developed with the assistance of Claude, an AI assistant by Anthropic. The AI played the role of a production tool — not an intellectual authority. Here is what it did, and what it did not do.\n  \n    ✓ What the AI producedSite architecture in Quarto, R chart code, interactive HTML/CSS/JS components (quiz, logbook, XP system), page layout and Thomas's narrative.\n    ✗ What the AI did not doChoose the authors studied, define critical angles (gender, colonialism), select data, validate historical claims, or decide on pedagogical positions.\n    ✓ Human reviewAll bibliographic references, quantitative data and historical interpretations were read and validated by the course author.\n    ✗ Known limitationsAI can produce factual errors. If you spot an inaccuracy, please flag it — primary sources remain the final arbiter.\n  \n\n\n\n\n\n\n\nNote\n\n\n\nWhy this transparency?\nThe use of AI in academic contexts raises legitimate questions about authenticity and intellectual responsibility. This site publicly acknowledges this usage: AI is a formatting and development tool, not a source of knowledge. The scientific content, editorial choices and pedagogical responsibility remain entirely human."
+  },
+  {
+    "objectID": "actes/05_regulation.html",
+    "href": "actes/05_regulation.html",
+    "title": "Act V — Regulated Inequality",
+    "section": "",
+    "text": "← 19th Century\n  Act V / 6 · 20th Century\n  Act VI →"
+  },
+  {
+    "objectID": "actes/05_regulation.html#how-inequality-is-perceived",
+    "href": "actes/05_regulation.html#how-inequality-is-perceived",
+    "title": "Act V — Regulated Inequality",
+    "section": "How inequality is perceived",
+    "text": "How inequality is perceived\nThe 20th century is paradoxical: it is simultaneously the century of the greatest catastrophes produced by inequalities (world wars, genocides, crises) and the century of the greatest documented compression of inequalities.\nThe parenthesis of the Glorious Thirty (1945–1975) is historically exceptional. It results from a rare conjunction: wealth destruction by two wars, highly progressive taxation, mass unionisation, and the welfare state. Piketty insists: without these political counter-forces, r &gt; g reasserts itself."
+  },
+  {
+    "objectID": "actes/05_regulation.html#how-it-is-justified-fought-and-reduced",
+    "href": "actes/05_regulation.html#how-it-is-justified-fought-and-reduced",
+    "title": "Act V — Regulated Inequality",
+    "section": "How it is justified, fought and reduced",
+    "text": "How it is justified, fought and reduced\n\n\n\n\n\n\n\n\n\n\nThinker\nPosition\nInstrument\n\n\n\n\nKeynes (1936)\nReform\nEffective demand — the state as lender of last resort\n\n\nBeveridge (1942)\nReform\nUniversal welfare state — from cradle to grave\n\n\nHayek (1944)\nLiberal\nRedistribution = serfdom; the market = liberty\n\n\nKuznets (1955)\nOptimistic\nGrowth spontaneously reduces inequalities (inverted U)\n\n\nFriedman (1962)\nLiberal\nNegative income tax — the only acceptable redistribution\n\n\nPiketty (2013)\nCritical\nr &gt; g — structural tendency toward wealth concentration\n\n\n\n\n\n\n\nWomen’s Thread — Act V\n\nJoan Robinson (1903–1983): member of Keynes’s Cambridge Circus, co-author of the Keynesian revolution, pioneer of imperfect competition (1933). She was expected to receive the Nobel Prize in 1975 when Hayek was awarded it — she never received it. A paradigmatic case of gender bias in Nobel economics awards (fewer than 5% women laureates since 1969). Rosa Parks (1913–2005) and the civil rights movement show that the American Glorious Thirty systematically exclude Black Americans — segregation, discrimination in the New Deal, banking redlining."
+  },
+  {
+    "objectID": "actes/05_regulation.html#the-data-compression-of-the-glorious-thirty",
+    "href": "actes/05_regulation.html#the-data-compression-of-the-glorious-thirty",
+    "title": "Act V — Regulated Inequality",
+    "section": "The data — Compression of the Glorious Thirty",
+    "text": "The data — Compression of the Glorious Thirty"
+  },
+  {
+    "objectID": "actes/05_regulation.html#course-deepen",
+    "href": "actes/05_regulation.html#course-deepen",
+    "title": "Act V — Regulated Inequality",
+    "section": "Deepen with the course",
+    "text": "Deepen with the course\n\nThis section follows the course syllabus (Sessions 8–11). Open a chapter card for the key ideas, models and authors; download the full printable handout when you want the complete text. Terms in the card are defined in the Glossary and the formulas are gathered in Models & Formulas.\n\n\n\nCh. 9The Keynesian RevolutionSession 9\n\nBetween the wars the liberal order collapses; Keynes explains why markets can settle at underemployment.\nKey ideas from the courseThe Depression: US output −36% (1929–32), unemployment 25% in 1933; gold standard as “golden fetters” (Eichengreen).Bretton Woods (1944): dollar at $35 an ounce; Triffin paradox; ended 1971.Keynes’s four oppositions: effective demand, marginal efficiency of capital and animal spirits, liquidity preference, underemployment equilibrium.IS-LM (Hicks, 1937) and the liquidity trap; Mundell–Fleming for open economies.New Deal vs Front populaire: Romer credits 1939–41 military spending; Keynes judged the 40-hour week badly timed.Data link: the US top tax rate rises from 25% (1930) to 94% (1945) as the Gini falls from .57 to .45.\nModels and formulasMultiplier k = 1/(1 − c)  (c = 0.8 ⇒ k = 5)IS-LM: goods market + money marketMundell triangle: fixed rate, free capital, own monetary policy: pick two\nAuthors to knowKeynesHicksEichengreenRomerSchumpeter\nThink about it · Was Keynes really applied in the 1930s? Compare the New Deal, the Front populaire and rearmament. Write it in your logbook →\n⬇ Printable handout, Chapter 9 (PDF) Course map\n\nCh. 10Samuelson and the Neoclassical SynthesisSession 10\n\nThe Trente Glorieuses: Keynes in the short run, neoclassical equilibrium in the long run, and inequality at its lowest.\nKey ideas from the courseContext 1945: UK debt about 300% of GDP, Marshall Plan ($13 bn), Trente Glorieuses growth of 5% in France and 9% in Japan.Hansen–Samuelson oscillator: investment follows past income growth, producing damped cycles.Phillips curve (1958; Samuelson–Solow 1960): a trade-off that Friedman and Phelps (1968) deny in the long run.HOS and Stolper–Samuelson: trade redistributes between factors, so compensation is needed.Stagflation 1973–79: the oil shock (×4) breaks the synthesis.\nModels and formulasY(t) − (c + a)Y(t−1) + aY(t−2) = 0Phillips: π = πe − β(u − u*)Domar: Δ(d/Y) = (r − g)·d/Y + s\nAuthors to knowSamuelsonSolowPhillipsHeckscher–OhlinStolper\nThink about it · Act V data show Gini at .32 / .30 / .37 in 1975. Which element of the synthesis best explains compression? Write it in your logbook →\n⬇ Printable handout, Chapter 10 (PDF) Course map\n\nCh. 11Monetarism and the New Classical Macroeconomics (first part)Session 11\n\nStagflation opens the road to Friedman, rational expectations and the neoliberal turn of 1979–89.\nKey ideas from the courseMonetarism: MV = pT; money is neutral in the long run; a k% growth rule.Augmented Phillips curve: vertical at the natural rate u*; the Volcker disinflation cost 3% of GDP and 10.8% unemployment.Reagan and Thatcher: tax cuts, deregulation, privatisation; the US top rate falls from 70% (1975) to 31% (1990) and the Gini rises from .37 to .43.\nModels and formulasMV = pTπ = πe + α(u* − u)Taylor rule: i = 2 + π + 0.5(π − 2) + 0.5ỹ\nAuthors to knowFriedmanHayekLucasSargentKydland and Prescott\nThink about it · Compare Volcker’s recession with a Keynesian alternative. Who pays the cost of lower inflation? Write it in your logbook →\n⬇ Printable handout, Chapter 11 (PDF) Course map\n\n\n\n\n\n\n\n\nTip\n\n\n\nCourse quiz. Test the chapters of this act in the Course Quiz (+XP for Thomas)."
+  },
+  {
+    "objectID": "actes/05_regulation.html#thomass-decision",
+    "href": "actes/05_regulation.html#thomass-decision",
+    "title": "Act V — Regulated Inequality",
+    "section": "Thomas’s Decision",
+    "text": "Thomas’s Decision\n\n  \n    \n      ✦\n      \n        Thomas — Paris, 1968\n        \"Factories are occupied. Unions are negotiating.\"\n      \n    \n    \n      Dilemma · Act V\n      \n        May 1968. Workers are occupying factories, students are barricading streets.\n        De Gaulle is about to negotiate the Grenelle Agreements: a 35% rise in the\n        minimum wage, recognition of unions in firms. Hayek says this is the beginning\n        of the end. Keynes would say it is exactly what is needed.\n        What do you think?\n      \n      \n        \n          Position A — Hayek\n          \"These concessions create inflation and destroy work incentives.\"\n        \n        \n          Position B — Keynesian\n          \"Wage rises support demand and consolidate the social contract.\"\n        \n        \n          Position C — Radical\n          \"These agreements stop the revolution — they save capitalism, not the workers.\"\n        \n      \n      \n        Historical echo\n        \n      \n    \n    \n      \n        \n        Awaiting your decision\n      \n      Change"
+  },
+  {
+    "objectID": "actes/05_regulation.html#quiz-check",
+    "href": "actes/05_regulation.html#quiz-check",
+    "title": "Act V — Regulated Inequality",
+    "section": "Check what stuck",
+    "text": "Check what stuck\n\n  \n    ⚡ Quiz · Act V — 20th Century\n    + XP\n  \n  \n  Loading…"
+  },
+  {
+    "objectID": "actes/05_regulation.html#logbook-act-v",
+    "href": "actes/05_regulation.html#logbook-act-v",
+    "title": "Act V — Regulated Inequality",
+    "section": "Logbook — Act V",
+    "text": "Logbook — Act V\n\n  Question 1 · Crisis and redistribution\n  \n    To help you write\n    \n      Why does it take two world wars and a great depression for inequalities to recede massively?\n      Did the New Deal reduce inequalities universally? Who was excluded?\n      Are there parallels between the 1929 crisis and the 2008 crisis regarding inequalities?\n    \n  \n  \n  \n    0 words\n    \n      ✓ Saved (+20 XP)\n      Save\n    \n  \n  Question 2 · Piketty and r &gt; g\n  \n    To help you write\n    \n      If r &gt; g is a structural tendency, what policies can counteract it?\n      Do the Glorious Thirty prove that equality and growth are compatible?\n      What do you think of Piketty's proposal: a global wealth tax?\n    \n  \n  \n  \n    0 words\n    \n      ✓ Saved (+20 XP)\n      Save"
+  },
+  {
+    "objectID": "actes/05_regulation.html#bridge",
+    "href": "actes/05_regulation.html#bridge",
+    "title": "Act V — Regulated Inequality",
+    "section": "Bridge to the next act",
+    "text": "Bridge to the next act\n\n\n\n\n\n\n\n\nNote\n\n\n\nConnection to Act VI\nThe Glorious Thirty proved that inequalities could be sustainably reduced. But from 1980, the neo-liberal turn reversed the trend. Act VI will show how 21st century inequalities are better measured than ever — and harder than ever to reduce.\n\n\nThomas · New York, 1929 · Paris, 1968Last jump: 1980 to today. The chronometer is warm, and the world feels closer to home.\nNext stopAct VI — Measured and Overflowing Inequality21st Century · 1980 → todayJump with Thomas →"
+  },
+  {
+    "objectID": "actes/03_renaissance.html",
+    "href": "actes/03_renaissance.html",
+    "title": "Act III — Inequality as Progress",
+    "section": "",
+    "text": "← Middle Ages\n  Act III / 6 · Renaissance\n  Act IV →"
+  },
+  {
+    "objectID": "actes/03_renaissance.html#how-inequality-is-perceived",
+    "href": "actes/03_renaissance.html#how-inequality-is-perceived",
+    "title": "Act III — Inequality as Progress",
+    "section": "How inequality is perceived",
+    "text": "How inequality is perceived\nFrom mercantilism to the Enlightenment, inequality changes justification: no longer divine, it becomes economic. It is the mechanical result of the division of labour, trade and private property.\nBut this rationalisation leaves immense blind spots: the Atlantic slave trade (12 million deported), the enclosure of commons in England, the exclusion of women from economic citizenship."
+  },
+  {
+    "objectID": "actes/03_renaissance.html#how-it-is-justified",
+    "href": "actes/03_renaissance.html#how-it-is-justified",
+    "title": "Act III — Inequality as Progress",
+    "section": "How it is justified",
+    "text": "How it is justified\n\n\n\n\n\n\n\n\n\n\nThinker\nThesis\nBlind spot\n\n\n\n\nAdam Smith (1776)\nThe invisible hand turns private interest into collective good\nHe himself admits the degradation of the specialised worker (Book V)\n\n\nLocke (1689)\nProperty arises from labour — therefore legitimate\nIgnores colonial expropriation of land\n\n\nRousseau (1755)\nMoral/political inequality is constructed, not natural\nProposes no concrete economic reform\n\n\nQuesnay (1758)\nWealth comes from land; other classes are sterile\nUnderestimates trade and industry\n\n\nMandeville (1714)\nPrivate vices make public wealth\nCynical legitimation of inequalities\n\n\n\n\n\n\n\nWomen’s Thread — Act III\n\nLouise Labé (1524–1566), Lyonnaise poet, embodies the contradiction: exceptional intellectual freedom, acquired through her father’s merchant wealth, in a society that excluded women from guilds, universities and official commerce. Mary Wollstonecraft (1759–1797) would be the first to state explicitly: if the Enlightenment speaks of universal natural rights, why does it exclude women? Her Vindication of the Rights of Woman (1792) applies Locke to the half of humanity he forgot."
+  },
+  {
+    "objectID": "actes/03_renaissance.html#the-data",
+    "href": "actes/03_renaissance.html#the-data",
+    "title": "Act III — Inequality as Progress",
+    "section": "The data",
+    "text": "The data\n\n\n\n\n\n\nThe triangles show statistical concealment: colonial economies are never aggregated into the ‘European’ Gini figures of the period."
+  },
+  {
+    "objectID": "actes/03_renaissance.html#course-deepen",
+    "href": "actes/03_renaissance.html#course-deepen",
+    "title": "Act III — Inequality as Progress",
+    "section": "Deepen with the course",
+    "text": "Deepen with the course\n\nThis section follows the course syllabus (Sessions 2–4). Open a chapter card for the key ideas, models and authors; download the full printable handout when you want the complete text. Terms in the card are defined in the Glossary and the formulas are gathered in Models & Formulas.\n\n\n\nCh. 2The Birth of Political Economy: MercantilismSession 2\n\nFrom the 16th to the 18th century, states reason about wealth as a stock of precious metals to be won through trade surpluses.\nKey ideas from the courseBodin’s quantity theory: more gold in circulation raises the general price level, so the inflow of precious metals causes inflation.Mun’s four recommendations: austere behaviour to cut imports, higher customs duties, an export sector, possibly subsidised exports.Industrial policy: Laffemas supports exports and import substitution; Petty argues not to limit imports systematically and that true wealth is the quantity of goods a country can produce.Bullionism: the “love of the ingot”; works are “recipes” for the sovereign, built on a convergence of interests between merchants and the state.Three major flaws: internal contradiction (if everyone seeks a surplus the system jams), inflation from metal inflows, and the state rather than merchants as central actor. Three lasting contributions: knowledge of economic reality (beginnings of macroeconomics), the need for a real economic policy, and the state as a non-ordinary actor.Inequality angle (Act III data): the European Gini rises from about .41 (1500) to .51 (1790); the colonial side shows who paid for the trade surplus.\nModels and formulasTrade balance = exports − importsQuantity theory (Bodin): M ↑ ⇒ prices ↑\nAuthors to knowJean BodinBarthélemy de LaffemasThomas MunWilliam Petty\nThink about it · If trade is a zero-sum game, who is the loser in each case? Use the Act III colonial data. Write it in your logbook →\n⬇ Printable handout, Chapter 2 (PDF) Course map\n\nCh. 3The PhysiocratsSession 3\n\nA reaction against over-regulation: land, not gold, is the source of wealth, and the economy obeys a natural order.\nKey ideas from the courseThe net product (produit net): agriculture alone yields more than it consumes, the surplus that supports the other classes.Productive vs sterile classes: farmers are productive; artisans and merchants are called sterile.Quesnay’s Tableau économique (1758) traces the circulation of income between classes, an ancestor of national accounts and circular-flow models.Laissez faire follows from the natural order; the state should not obstruct it.Precursors: Boisguilbert (against metal-as-wealth), Cantillon (money, production, trade), Vauban.\nModels and formulasNet product (surplus)Tableau économique: circulation of income between classes\nAuthors to knowFrançois QuesnayBoisguilbertCantillonVauban\nThink about it · Which class gains most under a natural order in which landowners receive the net product? Write it in your logbook →\n⬇ Printable handout, Chapter 3 (PDF) Course map\n\nCh. 4The Classics (I): Smith, Ricardo and the Labour Theory of Value (Smith)Session 4\n\nSmith’s Wealth of Nations (1776) moves the source of wealth from land to labour and the division of labour.\nKey ideas from the courseSmith in brief: philosopher of The Theory of Moral Sentiments and economist of the Wealth of Nations; met Quesnay and Turgot in France in 1764.Causes of wealth: “labour is the primitive fund of all wealth”; its productivity comes from the division of labour (the pin factory), which favours specialisation and technical progress.Natural vs market price: market prices gravitate around natural prices; above-natural prices attract new producers.Embodied vs commanded labour: Smith oscillates between two conceptions of value that Ricardo will separate.Context: the Industrial Revolution, the passage from merchant to industrial capitalism, and new social struggles.\nModels and formulasMarket price gravitates around natural priceEmbodied vs commanded labour\nAuthors to knowAdam Smith\nThink about it · Smith defends the market but also sees the dangers of merchants’ conspiracies. How does this fit Thomas’s Act III decision? Write it in your logbook →\n⬇ Printable handout, Chapter 4 (PDF) Course map\n\n\n\n\n\n\n\n\nTip\n\n\n\nCourse quiz. Test the chapters of this act in the Course Quiz (+XP for Thomas).\n\n\n\n  Further reading — Act III\n  Essential\n    Smith, A. — The Wealth of Nations, Books I and V (1776)\n    Read ch. 1 (division of labour) and ch. 1 of Book V (degradation of the worker).\n  \n  Essential\n    Rousseau, J.-J. — Discourse on the Origin of Inequality (1755)\n    Second part — the most important. Short text, very readable.\n  \n  In-depth\n    Williams, E. — Capitalism and Slavery (1944, University of North Carolina Press)\n    The founding thesis: the British Industrial Revolution was financed by the slave trade.\n  \n  Culture\n    Wollstonecraft, M. — A Vindication of the Rights of Woman (1792)\n    Applying Enlightenment natural rights to women — the founding text of liberal feminism."
+  },
+  {
+    "objectID": "actes/03_renaissance.html#thomass-decision",
+    "href": "actes/03_renaissance.html#thomass-decision",
+    "title": "Act III — Inequality as Progress",
+    "section": "Thomas’s Decision",
+    "text": "Thomas’s Decision\n\n  \n    \n      ✦\n      \n        Thomas — London, 1776\n        \"Adam Smith has just published his book.\"\n      \n    \n    \n      Dilemma · Act III\n      \n        You are reading The Wealth of Nations. Smith is brilliant: the invisible hand,\n        the division of labour, free trade. But he slips in that extreme specialisation\n        degrades the worker. And he says nothing about the colonies.\n        What is your reading of Smith?\n      \n      \n        \n          Reading A — Liberal\n          \"Smith is right: the free market creates wealth. His reservations are minor.\"\n        \n        \n          Reading B — Internal critique\n          \"Smith sees the limits himself. We should take his reservations seriously.\"\n        \n        \n          Reading C — Radical\n          \"The entire framework ignores the slave trade and colonies. It is a constitutive blind spot.\"\n        \n      \n      \n        Historical echo\n        \n      \n    \n    \n      \n        \n        Awaiting your decision\n      \n      Change"
+  },
+  {
+    "objectID": "actes/03_renaissance.html#quiz-check",
+    "href": "actes/03_renaissance.html#quiz-check",
+    "title": "Act III — Inequality as Progress",
+    "section": "Check what stuck",
+    "text": "Check what stuck\n\n  \n    ⚡ Quiz · Act III — Renaissance & Enlightenment\n    + XP\n  \n  \n  Loading…"
+  },
+  {
+    "objectID": "actes/03_renaissance.html#logbook-act-iii",
+    "href": "actes/03_renaissance.html#logbook-act-iii",
+    "title": "Act III — Inequality as Progress",
+    "section": "Logbook — Act III",
+    "text": "Logbook — Act III\n\n  Question 1 · Trade and inequalities\n  \n    To help you write\n    \n      Did Enlightenment free trade reduce or widen inequalities? At what scale?\n      How do Enlightenment economists justify private property? On what grounds?\n      Is the notion of the 'invisible hand' still valid in your view? Under what conditions?\n    \n  \n  \n  \n    0 words\n    \n      ✓ Saved (+20 XP)\n      Save\n    \n  \n  Question 2 · Progress and inequality\n  \n    To help you write\n    \n      Did Enlightenment 'progress' benefit everyone? Identify who was excluded.\n      Why did Enlightenment economists not include the slave trade in their calculations?\n      Can one defend Smith while acknowledging his blind spots? How?\n    \n  \n  \n  \n    0 words\n    \n      ✓ Saved (+20 XP)\n      Save"
+  },
+  {
+    "objectID": "actes/03_renaissance.html#bridge",
+    "href": "actes/03_renaissance.html#bridge",
+    "title": "Act III — Inequality as Progress",
+    "section": "Bridge to the next act",
+    "text": "Bridge to the next act\n\n\n\n\n\n\n\n\nNote\n\n\n\nConnection to Act IV\nSmith thought the division of labour created wealth. Ricardo and Marx would ask how that wealth is distributed between capitalists and workers — and whether this distribution is just or inevitably conflictual.\n\n\nThomas · Lyon, 1555 · London, 1776The chronometer is shaking! Next: the nineteenth century, 1800 to 1910, steam, smoke, and inequality that is openly contested.\nNext stopAct IV — Conflictual Inequality19th Century · 1800 → 1910Jump with Thomas →"
+  },
+  {
+    "objectID": "actes/01_antiquite.html",
+    "href": "actes/01_antiquite.html",
+    "title": "Act I — Inequality as Natural Order",
+    "section": "",
+    "text": "← Home\n  Act I / 6 · Antiquity\n  Act II →"
+  },
+  {
+    "objectID": "actes/01_antiquite.html#how-inequality-is-perceived",
+    "href": "actes/01_antiquite.html#how-inequality-is-perceived",
+    "title": "Act I — Inequality as Natural Order",
+    "section": "How inequality is perceived",
+    "text": "How inequality is perceived\nAncient inequality is ontological: it precedes economics. It is not the result of a system — it is the condition of the system.\nAristotle distinguishes oikonomia (rational household management) from chrematistics (unlimited accumulation), which he condemns as unnatural. A founding paradox: the same philosophy justifies slavery and criticises greed."
+  },
+  {
+    "objectID": "actes/01_antiquite.html#how-it-is-justified",
+    "href": "actes/01_antiquite.html#how-it-is-justified",
+    "title": "Act I — Inequality as Natural Order",
+    "section": "How it is justified",
+    "text": "How it is justified\n\n\n\n\n\n\n\n\n\n\nThinker\nJustification\nBlind spot\n\n\n\n\nAristotle\nNatural hierarchies\nThe slave as ‘animated instrument’\n\n\nPlato\nMyth of the metals\nEquality reserved for the guardians\n\n\nEpicurus\nVoluntary frugality\nAddresses only free men\n\n\nXenophon\nEfficient household management\nWomen as resource, not as subjects\n\n\n\n\n\n\n\nWomen’s Thread — Act I\n\nAspasia of Miletus (~470–400 BCE): companion of Pericles, influential rhetorician, excluded from citizenship despite her central intellectual role in Athens. Her case illustrates how the regime of ontological inequality applies simultaneously to slaves and free women. Aristotle does not include women among beings capable of full political reason."
+  },
+  {
+    "objectID": "actes/01_antiquite.html#the-data",
+    "href": "actes/01_antiquite.html#the-data",
+    "title": "Act I — Inequality as Natural Order",
+    "section": "The data",
+    "text": "The data\n\n\n\n\n\n\nEstimated Gini coefficients in Antiquity. 0 = perfect equality; 1 = total inequality."
+  },
+  {
+    "objectID": "actes/01_antiquite.html#course-deepen",
+    "href": "actes/01_antiquite.html#course-deepen",
+    "title": "Act I — Inequality as Natural Order",
+    "section": "Deepen with the course",
+    "text": "Deepen with the course\n\nThis section follows the course syllabus (Session 1). Open a chapter card for the key ideas, models and authors; download the full printable handout when you want the complete text. Terms in the card are defined in the Glossary and the formulas are gathered in Models & Formulas.\n\n\n\nCh. 1Ancient and Medieval Thought (antiquity part)Session 1\n\nFrom Mesopotamia and Egypt (land empires) to the Phoenician and Greek sea empires and Rome, economic thought is born inside household management, not in markets.\nKey ideas from the courseOikonomia vs chrematistics. Xenophon coins “economics” (household management); Aristotle condemns accumulation of money for its own sake as unnatural.Use value vs exchange value. Aristotle separates what a good is for from what it fetches, the seed of all later value theory.Money as convention. For Plato, money is a social convention whose value is guaranteed by political power.Plato’s ideal city: 5,040 citizens in three castes, sometimes read as a forerunner of communism.Why it matters for inequality: natural slavery and hierarchy are justified as part of the order of things, the “natural inequality” thesis of Act I.\nModels and formulasOikonomia → chrematistics (natural vs mercantile)Use value ≠ exchange value\nAuthors to knowXenophonPlatoAristotle\nThink about it · Aristotle accepts household trade but condemns profit-seeking exchange. Where would he put a modern bank? Write it in your logbook →\n⬇ Printable handout, Chapter 1 (PDF) Course map\n\n\n\n\n\n\n\n\nTip\n\n\n\nCourse quiz. Test the chapters of this act in the Course Quiz (+XP for Thomas)."
+  },
+  {
+    "objectID": "actes/01_antiquite.html#suggested-readings",
+    "href": "actes/01_antiquite.html#suggested-readings",
+    "title": "Act I — Inequality as Natural Order",
+    "section": "Suggested readings",
+    "text": "Suggested readings\n\n  Further reading — Act I\n  \n    Essential\n    \n      Aristotle — Politics, Book I (trans. C.D.C. Reeve, Hackett)\n      Read chapters 4–7 on natural slavery in particular. Short, dense, indispensable.\n    \n  \n  \n    Essential\n    \n      Milanovic B. — Global Inequality (2016), Appendix A\n      Method for estimating historical Gini coefficients. Accessible and rigorous.\n    \n  \n  \n    In-depth\n    \n      Moses Finley — The Ancient Economy (1973, University of California Press)\n      The classic thesis: the ancient economy cannot be read through modern categories.\n    \n  \n  \n    Culture\n    \n      Spartacus — Stanley Kubrick (1960)\n      Historical fiction on the slave revolt. Watch with a critical eye on Hollywood reconstruction.\n    \n  \n  \n    Data\n    \n      wid.world — World Inequality Database\n      To compare ancient Gini figures with contemporary data. Explore the \"Historical\" tab.\n    \n  \n\n\n  🔍 Documentary task\n  \n    Find a primary source or archival image representing ancient slavery (Greek pottery,\n    inscription, Roman legal text). Note in your logbook: what does this document represent?\n    What does it reveal about the normalisation of inequality?\n  \n\n\n\nRousseau, J.-J. — Discourse on the Origin of Inequality (1755)\nFinley, M.I. — Economy and Society in Ancient Greece (Penguin)\nGarnsey, P. — Ideas of Slavery from Aristotle to Augustine (Cambridge, 1996)"
+  },
+  {
+    "objectID": "actes/01_antiquite.html#decision",
+    "href": "actes/01_antiquite.html#decision",
+    "title": "Act I — Inequality as Natural Order",
+    "section": "Thomas’s Decision",
+    "text": "Thomas’s Decision\n\n  \n    \n      ✦\n      \n        Thomas — Agora of Athens, 350 BCE\n        \"Aristotle asks my opinion on the nature of the slave.\"\n      \n    \n    \n      Dilemma · Act I\n      \n        Aristotle explains that some are born to command, others to obey —\n        it is nature that decides. When you ask him how to tell them apart,\n        he answers: \"by their capacity for reason.\" You look at the slaves in the street.\n        How do you respond to the philosopher?\n      \n      \n        \n          Position A — Aristotle\n          \"He is right. Nature knows best. Every society needs order.\"\n        \n        \n          Position B — Reformist\n          \"Order can exist without slavery. Legal compulsion would suffice.\"\n        \n        \n          Position C — Critical\n          \"'Nature' is the word we use to avoid saying 'power'. I reject the framework.\"\n        \n      \n      \n        Historical echo\n        \n      \n    \n    \n      \n        \n        Awaiting your decision\n      \n      Change"
+  },
+  {
+    "objectID": "actes/01_antiquite.html#quiz-check",
+    "href": "actes/01_antiquite.html#quiz-check",
+    "title": "Act I — Inequality as Natural Order",
+    "section": "Check what stuck",
+    "text": "Check what stuck\n\n\n  \n    ⚡ Quiz · Act I — Antiquity\n    + XP\n  \n  \n  Loading…"
+  },
+  {
+    "objectID": "actes/01_antiquite.html#carnet",
+    "href": "actes/01_antiquite.html#carnet",
+    "title": "Act I — Inequality as Natural Order",
+    "section": "Logbook — Act I",
+    "text": "Logbook — Act I\n\n  Question 1 · Perception of inequality\n  \n    To help you write\n    \n      How does 'ontological' inequality differ from 'constructed' inequality?\n      Can one be a philosopher of justice and legitimise slavery? How does Aristotle hold these two positions together?\n      Are there contemporary equivalents of justification by 'nature'?\n    \n  \n  \n  \n    0 words\n    \n      ✓ Saved (+20 XP)\n      Save\n    \n  \n\n  Question 2 · The data\n  \n    To help you write\n    \n      What does a Gini of 0.49 in Imperial Rome reveal? Compare with a contemporary country.\n      Why is it difficult to estimate the Gini for ancient societies? What sources do historians use?\n      Milanovic's 'extraction threshold' (0.40): what does this mean in concrete terms?\n    \n  \n  \n  \n    0 words\n    \n      ✓ Saved (+20 XP)\n      Save"
+  },
+  {
+    "objectID": "actes/01_antiquite.html#bridge",
+    "href": "actes/01_antiquite.html#bridge",
+    "title": "Act I — Inequality as Natural Order",
+    "section": "Bridge to the next act",
+    "text": "Bridge to the next act\n\n\n\n\n\n\n\n\nNote\n\n\n\nConnection to the next act\nAristotle justified inequality through nature. Act II will show how the medieval Church reinterprets this argument: the hierarchy is no longer natural — it is willed by God. Same result, different justification — and different blind spots.\n\n\nThomas · Athens, 350 BCEReady? Next stop: the Middle Ages, 500 to 1400. Inequality stops being merely natural and becomes sacred.\nNext stopAct II — Sacred InequalityMiddle Ages · 500 → 1400Jump with Thomas →"
+  },
+  {
+    "objectID": "actes/02_feodal.html",
+    "href": "actes/02_feodal.html",
+    "title": "Act II — Sacred Inequality",
+    "section": "",
+    "text": "← Antiquity\n  Act II / 6 · Middle Ages\n  Act III →"
+  },
+  {
+    "objectID": "actes/02_feodal.html#how-inequality-is-perceived",
+    "href": "actes/02_feodal.html#how-inequality-is-perceived",
+    "title": "Act II — Sacred Inequality",
+    "section": "How inequality is perceived",
+    "text": "How inequality is perceived\nThe feudal order produces a radically different justification from Antiquity: inequality is no longer natural — it is theological. God willed the three orders — those who pray, those who fight, those who work — and to question this is to question divine will.\nThomas Aquinas takes up Aristotle but integrates him into a Christian framework: earthly hierarchy reflects celestial order. Inequality is providentially useful."
+  },
+  {
+    "objectID": "actes/02_feodal.html#how-it-is-justified",
+    "href": "actes/02_feodal.html#how-it-is-justified",
+    "title": "Act II — Sacred Inequality",
+    "section": "How it is justified",
+    "text": "How it is justified\n\n\n\n\n\n\n\n\n\n\nThinker\nJustification\nCentral flaw\n\n\n\n\nThomas Aquinas\nHierarchy willed by God\nWho decides the divine interpretation?\n\n\nIsidore of Seville\nThe 3 orders as natural order\nTotal social immobility\n\n\nIbn Khaldun\nCycles of asabiyya (cohesion)\nApplies only to tribal societies\n\n\nJohn Wycliffe\nDominium founded on grace\nChallenges the Church — condemned\n\n\n\n\n\n\n\nWomen’s Thread — Act II\n\nHildegard of Bingen (1098–1179): abbess, composer, naturalist, theologian. Her case illustrates the medieval paradox: the convent as a space of intellectual autonomy for elite women, but a space entirely dependent on male ecclesiastical authority. The exception proves the rule: gender inequality is as ontological as status inequality."
+  },
+  {
+    "objectID": "actes/02_feodal.html#the-data-the-black-death-effect",
+    "href": "actes/02_feodal.html#the-data-the-black-death-effect",
+    "title": "Act II — Sacred Inequality",
+    "section": "The data — The Black Death effect",
+    "text": "The data — The Black Death effect\n\n\n\n\n\n\nThe demographic shock of the Black Death produces a compression of inequalities — rare in pre-industrial history."
+  },
+  {
+    "objectID": "actes/02_feodal.html#course-deepen",
+    "href": "actes/02_feodal.html#course-deepen",
+    "title": "Act II — Sacred Inequality",
+    "section": "Deepen with the course",
+    "text": "Deepen with the course\n\nThis section follows the course syllabus (Session 1). Open a chapter card for the key ideas, models and authors; download the full printable handout when you want the complete text. Terms in the card are defined in the Glossary and the formulas are gathered in Models & Formulas.\n\n\n\nCh. 1Ancient and Medieval Thought (medieval part)Session 1\n\nThe Middle Ages add a religious and legal layer: money, price and lending are moral questions, and feudal order is presented as sacred.\nKey ideas from the courseGood money is stable money: for Oresme money belongs to the community, not the Prince; a ruler who clips or debases coins gains short-term but creates inflation and harms trade.The “just price”: Aristotle requires a buyer free in his choice and a seller not in a position of strength; for Aquinas an exchange is just when both feel better off, a fair exchange between equals rather than a cost-fixed price.Lending at interest: Aristotle calls interest unnatural (money should not “breed” money); the scholastic ban on usury is kept in principle, while Aquinas and successors look for ways to soften it.The beginnings of feudalism turn land and obligation into the basis of status: the three orders of Act II.Link to the data: the Black Death’s fall in the European Gini (.44 → .38) shows how far prices of labour could override a moral price.\nModels and formulasJust price = fair exchange between equalsUsury ban and its scholastic exceptions\nAuthors to knowIsidore of SevilleThomas AquinasIbn KhaldunJohn Wycliffe\nThink about it · Was the Statute of Labourers (1351) a “fair exchange between equals”? Use the Aristotle/Aquinas criteria. Write it in your logbook →\n⬇ Printable handout, Chapter 1 (PDF) Course map\n\n\n\n\n\n\n\n\nTip\n\n\n\nCourse quiz. Test the chapters of this act in the Course Quiz (+XP for Thomas).\n\n\n\n  Further reading — Act II\n  Essential\n    Ibn Khaldun — Muqaddimah (1377), ch. II and III\n    The first theory of economic and political cycles. Available in Franz Rosenthal's English translation.\n  \n  In-depth\n    Cohn Jr., S. — The Black Death Transformed (Arnold, 2002)\n    The economic and social effects of the Plague. Revises the classic narrative.\n  \n  Culture\n    B.R. Ambedkar — Annihilation of Caste (1936)\n    Direct connection: the caste system as ontological inequality persisting into the 20th century.\n  \n  Data\n    Our World in Data — Economic History\n    Charts on medieval real wages and their evolution post-Plague."
+  },
+  {
+    "objectID": "actes/02_feodal.html#thomass-decision",
+    "href": "actes/02_feodal.html#thomass-decision",
+    "title": "Act II — Sacred Inequality",
+    "section": "Thomas’s Decision",
+    "text": "Thomas’s Decision\n\n  \n    \n      ✦\n      \n        Thomas — Paris, 1349\n        \"Surviving serfs are asking my advice.\"\n      \n    \n    \n      Dilemma · Act II\n      \n        After the Plague, a group of surviving serfs asks your advice. They want to\n        negotiate better wages — they know they have power now. But the lord invokes\n        divine order and anti-wage laws. What do you advise them?\n      \n      \n        \n          Option A — Conservative\n          \"Accept the established order. Divine law and the lord must be respected.\"\n        \n        \n          Option B — Pragmatic\n          \"Negotiate quietly, exploit your de facto power without open confrontation.\"\n        \n        \n          Option C — Subversive\n          \"The 'divine' order is a construction of the powerful. Demand your rights collectively.\"\n        \n      \n      \n        Historical echo\n        \n      \n    \n    \n      \n        \n        Awaiting your decision\n      \n      Change"
+  },
+  {
+    "objectID": "actes/02_feodal.html#quiz-check",
+    "href": "actes/02_feodal.html#quiz-check",
+    "title": "Act II — Sacred Inequality",
+    "section": "Check what stuck",
+    "text": "Check what stuck\n\n  \n    ⚡ Quiz · Act II — Middle Ages\n    + XP\n  \n  \n  Loading…"
+  },
+  {
+    "objectID": "actes/02_feodal.html#logbook-act-ii",
+    "href": "actes/02_feodal.html#logbook-act-ii",
+    "title": "Act II — Sacred Inequality",
+    "section": "Logbook — Act II",
+    "text": "Logbook — Act II\n\n  Question 1 · The Plague as economic laboratory\n  \n    To help you write\n    \n      In what sense does the Black Death constitute a 'natural experiment' for economists?\n      Why did lords try to block wages by law? Did it work?\n      Can you think of other catastrophes that have redistributed economic power?\n    \n  \n  \n  \n    0 words\n    \n      ✓ Saved (+20 XP)\n      Save\n    \n  \n\n  Question 2 · Sacred vs natural inequality\n  \n    To help you write\n    \n      What is the strategic difference between justifying inequality through 'nature' (Aristotle) and through God (Middle Ages)?\n      In both cases, who benefits from this justification?\n      Are there modern equivalents of the sacralisation of hierarchies?\n    \n  \n  \n  \n    0 words\n    \n      ✓ Saved (+20 XP)\n      Save"
+  },
+  {
+    "objectID": "actes/02_feodal.html#bridge",
+    "href": "actes/02_feodal.html#bridge",
+    "title": "Act II — Sacred Inequality",
+    "section": "Bridge to the next act",
+    "text": "Bridge to the next act\n\n\n\n\n\n\n\n\nNote\n\n\n\nConnection to the next act\nThe Black Death showed something unsettling for the powerful: inequalities can shrink without revolution, simply through a demographic shock. Act III will show how Renaissance humanists begin to think of inequality as an effect of progress — no longer as divine or natural order.\n\n\nThomas · Paris, 1349Hold on tight. Next: Renaissance and Enlightenment, 1400 to 1800, where some will argue that inequality is the price of progress.\nNext stopAct III — Inequality as ProgressRenaissance & Enlightenment · 1400 → 1800Jump with Thomas →"
+  },
+  {
+    "objectID": "actes/04_industrie.html",
+    "href": "actes/04_industrie.html",
+    "title": "Act IV — Conflictual Inequality",
+    "section": "",
+    "text": "← Renaissance\n  Act IV / 6 · 19th Century\n  Act V →"
+  },
+  {
+    "objectID": "actes/04_industrie.html#how-inequality-is-perceived",
+    "href": "actes/04_industrie.html#how-inequality-is-perceived",
+    "title": "Act IV — Conflictual Inequality",
+    "section": "How inequality is perceived",
+    "text": "How inequality is perceived\nIn the 19th century, inequality ceases to be invisible. It piles up in cities, pours out of chimneys, is documented by parliamentary inquiries, novels and nascent statistics. And for the first time, it is frontally challenged as a system.\nMarx does not say poverty is sad — he says it is structurally produced by capitalism. This changes entirely what political response is possible."
+  },
+  {
+    "objectID": "actes/04_industrie.html#how-it-is-justified-and-contested",
+    "href": "actes/04_industrie.html#how-it-is-justified-and-contested",
+    "title": "Act IV — Conflictual Inequality",
+    "section": "How it is justified and contested",
+    "text": "How it is justified and contested\n\n\n\n\n\n\n\n\n\n\nThinker\nPosition\nKey_argument\n\n\n\n\nRicardo\nJustifies\nIron law of wages — tend toward subsistence minimum\n\n\nMalthus\nJustifies\nPoverty inevitable — population grows faster than resources\n\n\nMarx\nContests\nSurplus value = legalised exploitation; capital is stolen labour\n\n\nEngels\nContests\nFieldwork inquiry (Condition of the Working Class, 1845)\n\n\nMill\nReforms\nTempered liberalism — redistribution possible without destroying liberty\n\n\nProudhon\nContests\n‘Property is theft’ — economic anarchism\n\n\n\n\n\n\n\nWomen’s Thread — Act IV\n\nRosa Luxemburg (1871–1919): the first woman to produce a major theoretical work in Marxist economics. The Accumulation of Capital (1913) anticipates Keynes on effective demand and grounds imperialism in economic necessity. Beatrice Potter Webb (1858–1943): co-founder of the London School of Economics, pioneer of fieldwork on working conditions. Her research on cooperatives and trade unions shapes British labourism."
+  },
+  {
+    "objectID": "actes/04_industrie.html#the-data-inequalities-and-industrialisation",
+    "href": "actes/04_industrie.html#the-data-inequalities-and-industrialisation",
+    "title": "Act IV — Conflictual Inequality",
+    "section": "The data — Inequalities and industrialisation",
+    "text": "The data — Inequalities and industrialisation"
+  },
+  {
+    "objectID": "actes/04_industrie.html#course-deepen",
+    "href": "actes/04_industrie.html#course-deepen",
+    "title": "Act IV — Conflictual Inequality",
+    "section": "Deepen with the course",
+    "text": "Deepen with the course\n\nThis section follows the course syllabus (Sessions 4–8). Open a chapter card for the key ideas, models and authors; download the full printable handout when you want the complete text. Terms in the card are defined in the Glossary and the formulas are gathered in Models & Formulas.\n\n\n\nCh. 4The Classics (I): Smith, Ricardo and the Labour Theory of Value (Ricardo)Session 4\n\nRicardo (1817) corrects Smith’s measure of value and builds the first theory of distribution among wages, profit and rent.\nKey ideas from the courseRicardo’s critique: value depends on labour embodied in production, not on the labour a good can command.Distribution is the central question: what rises for one class falls for another.Profit, accumulation and the stationary state: diminishing returns on land raise rent and squeeze profit until accumulation stops.Real wage data (course): the real wage index rises only slowly over the industrial century (1750 = 42, 1890 = 102, 1900 = 100), while the Act IV Gini rises from .50 (1800) to .58 in the UK by 1860.\nModels and formulasValue = labour embodiedRent from diminishing returns on landStationary state\nAuthors to knowDavid Ricardo\nThink about it · In Ricardo’s model who gains when land becomes scarce? Compare with the UK Gini series in the Data Workshop. Write it in your logbook →\n⬇ Printable handout, Chapter 4 (PDF) Course map\n\nCh. 5The Classics (II): Malthus, Mill, Say and the German Historical SchoolSession 5\n\nA century of debates: population, poor relief, outlets, and whether a universal economic theory exists.\nKey ideas from the courseMalthus’s mechanism: population grows faster than food unless checked, so poor relief only raises numbers (the Poor Laws debate).Say’s law and the controversy over outlets: supply creates its own demand; Malthus and Sismondi contest it, anticipating Keynes.Mill (1848): separates economic science (what is) from political decision (what ought to be); his programme includes progressive land taxation, high inheritance duties, workers’ cooperatives and votes for women.Von Thünen is the first to use the differential tool in economics; Bastiat is a radical liberal polemicist; List defends protection of national industry.German Historical School: a method of history over deduction, ending in the Methodenstreit (1883–84) against Menger.\nModels and formulasSay’s law: supply creates its own demandMalthus: population ↑ geometrically, food ↑ arithmeticallyVon Thünen: interest rate = (P − A)/A; natural wage = √((P − a)·a)\nAuthors to knowMalthusTorrensJ. S. Millvon ThünenSayBastiatList\nThink about it · Malthus opposed poor relief; Mill allowed redistribution. Which would Thomas meet in Manchester? Write it in your logbook →\n⬇ Printable handout, Chapter 5 (PDF) Course map\n\nCh. 6Marx and SocialismSession 6\n\nThe “social question” turns inequality into a conflict between classes, and socialist thought becomes a rival tradition.\nKey ideas from the coursePrecursors: Rousseau, Babeuf (the first communist), Sismondi (theorist of crises), the Ricardian and utopian socialists.Marx’s approach: historical materialism, class struggle, dialectics.Empirical datum: Engels measured in Manchester (1845) a working-class life expectancy of 28 years against 38 for the middle classes.Surplus value and alienation: profit comes from surplus value (Pl); if the exploitation rate is constant and mechanisation raises q, the profit rate tends to fall.Capital (1867) and the role of money.1848 in action: Louis Blanc and Proudhon.Contemporary tests: Piketty on concentration, Saito on Marx as ecologist, Dardot–Laval and Ostrom on the common.\nModels and formulasRate of exploitation e = Pl / CvOrganic composition q = Cf / CvProfit rate π = Pl / (Cf + Cv) = e / (1 + q)\nAuthors to knowMarxEngelsSismondiBabeufLouis BlancProudhon\nThink about it · Which Marxist predictions does the Act IV Gini series support, and which did the 20th century refute? Write it in your logbook →\n⬇ Printable handout, Chapter 6 (PDF) Course map\n\nCh. 7Marginalism and the NeoclassicalsSession 7\n\nThe 1870s revolution changes the unit of analysis: from classes to individual choices at the margin.\nKey ideas from the courseSubjective value: price reflects marginal utility, not labour (Condillac, Jevons, Menger, Walras).Precursors: Cournot (price elasticity of demand), Dupuit (consumer surplus), Bentham (utilitarianism).Reasoning “as in physics”: mathematics and equilibrium become the language of the discipline.Classicals vs neoclassicals: distribution gives way to allocation; the social question fades from the core of theory.Two limits of utilitarianism: utility cannot be compared across persons, and the sum of utilities ignores who bears the cost.\nModels and formulasMarginal utility, U′(x)Price elasticity ε = (∂Q/Q) / (∂p/p)General equilibrium (Walras)\nAuthors to knowJevonsWalrasMengerCournotDupuitBentham\nThink about it · Marginalism removes the labour theory of value. What does that do to the argument that profit is exploitation? Write it in your logbook →\n⬇ Printable handout, Chapter 7 (PDF) Course map\n\nCh. 8The Affirmation of the Neoclassicals: Marshall, Edgeworth, Pigou, ParetoSession 8\n\nCambridge and Lausanne give the neoclassical programme its tools: supply and demand, indifference curves, externalities, the Pareto optimum.\nKey ideas from the courseMarshall (Principles, 1890): supply and demand as a cross, partial equilibrium, consumer surplus, economies of scale.Edgeworth: indifference curves and the Edgeworth box.Pigou: welfare economics and the Pigouvian tax on externalities.Pareto: the 20/80 law, ordinal utility and the Pareto optimum; silent on distribution.Link to Act V: Pigou’s wage flexibility is what Keynes attacks in 1936.\nModels and formulasPareto optimum: nobody can gain without someone losingPigouvian tax = marginal external costEdgeworth box\nAuthors to knowMarshallEdgeworthPigouPareto\nThink about it · A Pareto-optimal outcome can be extremely unequal. Is it acceptable? Use this in the Act V debate. Write it in your logbook →\n⬇ Printable handout, Chapter 8 (PDF) Course map\n\n\n\n\n\n\n\n\nTip\n\n\n\nCourse quiz. Test the chapters of this act in the Course Quiz (+XP for Thomas)."
+  },
+  {
+    "objectID": "actes/04_industrie.html#thomass-decision",
+    "href": "actes/04_industrie.html#thomass-decision",
+    "title": "Act IV — Conflictual Inequality",
+    "section": "Thomas’s Decision",
+    "text": "Thomas’s Decision\n\n  \n    \n      ✦\n      \n        Thomas — Manchester, 1848\n        \"A 9-year-old child works in the mill opposite.\"\n      \n    \n    \n      Dilemma · Act IV\n      \n        You are attending the parliamentary inquiry on child labour. Children aged 6 to 12\n        testify to their conditions. The mill owner argues that without this work, working-class\n        families would starve — and that restrictive laws would drive investors away.\n        What do you think of this argument?\n      \n      \n        \n          Position A — Liberal\n          \"The owner is right. Banning child labour would impoverish families.\"\n        \n        \n          Position B — Reformist\n          \"The law must set a minimum age. The market alone does not protect children.\"\n        \n        \n          Position C — Radical\n          \"The system that makes child labour necessary is itself illegitimate.\"\n        \n      \n      \n        Historical echo\n        \n      \n    \n    \n      \n        \n        Awaiting your decision\n      \n      Change"
+  },
+  {
+    "objectID": "actes/04_industrie.html#quiz-check",
+    "href": "actes/04_industrie.html#quiz-check",
+    "title": "Act IV — Conflictual Inequality",
+    "section": "Check what stuck",
+    "text": "Check what stuck\n\n  \n    ⚡ Quiz · Act IV — 19th Century\n    + XP\n  \n  \n  Loading…"
+  },
+  {
+    "objectID": "actes/04_industrie.html#logbook-act-iv",
+    "href": "actes/04_industrie.html#logbook-act-iv",
+    "title": "Act IV — Conflictual Inequality",
+    "section": "Logbook — Act IV",
+    "text": "Logbook — Act IV\n\n  Question 1 · Labour and capital\n  \n    To help you write\n    \n      In what way is Marx's concept of 'surplus value' different from simple profit?\n      Is Ricardo's iron law of wages confirmed by 19th century data?\n      Can one say that wages rose in the 19th century and that Marx was wrong?\n    \n  \n  \n  \n    0 words\n    \n      ✓ Saved (+20 XP)\n      Save\n    \n  \n  Question 2 · Thinkers of the 19th century\n  \n    To help you write\n    \n      Who sees inequality as inevitable (Malthus, Ricardo) and who as constructed (Marx)?\n      What is the methodological difference between Engels (fieldwork) and Ricardo (deduction)?\n      What remains of Marx that seems still valid or invalid to you today?\n    \n  \n  \n  \n    0 words\n    \n      ✓ Saved (+20 XP)\n      Save"
+  },
+  {
+    "objectID": "actes/04_industrie.html#bridge",
+    "href": "actes/04_industrie.html#bridge",
+    "title": "Act IV — Conflictual Inequality",
+    "section": "Bridge to the next act",
+    "text": "Bridge to the next act\n\n\n\n\n\n\n\n\nNote\n\n\n\nConnection to Act V\nMarx predicted the collapse of capitalism through its internal contradictions. In the 20th century, it does not collapse — it is regulated. Keynes, the welfare state and trade unions produce the compression of inequalities of the Glorious Thirty. Act V shows how and why.\n\n\nThomas · Manchester, 1848Next stop: 1910 to 1980. Two wars, a crash, and the state takes a central role.\nNext stopAct V — Regulated Inequality20th Century · 1910 → 1980Jump with Thomas →"
+  },
+  {
+    "objectID": "actes/06_contemporain.html",
+    "href": "actes/06_contemporain.html",
+    "title": "Act VI — Measured and Overflowing Inequality",
+    "section": "",
+    "text": "← 20th Century\n  Act VI / 6 · 21st Century\n  My Progress →"
+  },
+  {
+    "objectID": "actes/06_contemporain.html#how-inequality-is-perceived",
+    "href": "actes/06_contemporain.html#how-inequality-is-perceived",
+    "title": "Act VI — Measured and Overflowing Inequality",
+    "section": "How inequality is perceived",
+    "text": "How inequality is perceived\nThe paradox of the 21st century: we have never measured inequalities so thoroughly (WID.world, Oxfam, OECD, public databases) — and they have never seemed so hard to reduce.\nPiketty provides the framework: r &gt; g — the return on capital exceeds the growth rate, wealth accumulates structurally. But Milanovic complicates the picture: globally, inequalities between countries have fallen (thanks to the rise of China and Asia). It is inequalities within rich countries that are exploding."
+  },
+  {
+    "objectID": "actes/06_contemporain.html#contemporary-authors-and-debates",
+    "href": "actes/06_contemporain.html#contemporary-authors-and-debates",
+    "title": "Act VI — Measured and Overflowing Inequality",
+    "section": "Contemporary authors and debates",
+    "text": "Contemporary authors and debates\n\n\n\n\n\n\n\n\n\n\nThinker\nThesis\nPolicy_tool\n\n\n\n\nPiketty (2013/2019)\nr &gt; g → global wealth tax\nProgressive taxation, wealth transparency\n\n\nMilanovic (2016)\nElephant curve — winners and losers\nNational redistribution policies\n\n\nGoldin (2021/2023)\nChild penalty = main gender gap\nWork-family reconciliation policies\n\n\nDuflo & Banerjee (2019)\nExperimental method — what really works\nRCTs in development microeconomics\n\n\nOstrom (2009)\nThe commons: neither market nor state\nCollective resource governance\n\n\nChetty (2014+)\nSocial mobility in freefall in the USA\nGeographic and fiscal data\n\n\n\n\n\n\n\nWomen’s Thread — Act VI (synthesis)\n\nFewer than 20% of economics professors are women in most countries. Three women have received the Nobel Prize in economics: Elinor Ostrom (2009, commons), Esther Duflo (2019, poverty), Claudia Goldin (2023, labour market). Final question: would economics be different if women had not been systematically excluded since Aristotle? What questions were never asked? What data was never collected?"
+  },
+  {
+    "objectID": "actes/06_contemporain.html#the-elephant-curve",
+    "href": "actes/06_contemporain.html#the-elephant-curve",
+    "title": "Act VI — Measured and Overflowing Inequality",
+    "section": "The elephant curve",
+    "text": "The elephant curve\n\n\n\n\n\n\nMilanovic’s ‘elephant curve’: the big winners from globalisation are the emerging middle classes (the back) and the global top 1% (the trunk). The lower-middle classes of rich countries (the dip) have stagnated — which partly explains the rise of populisms."
+  },
+  {
+    "objectID": "actes/06_contemporain.html#course-deepen",
+    "href": "actes/06_contemporain.html#course-deepen",
+    "title": "Act VI — Measured and Overflowing Inequality",
+    "section": "Deepen with the course",
+    "text": "Deepen with the course\n\nThis section follows the course syllabus (Sessions 11–12). Open a chapter card for the key ideas, models and authors; download the full printable handout when you want the complete text. Terms in the card are defined in the Glossary and the formulas are gathered in Models & Formulas.\n\n\n\nCh. 11Monetarism and the New Classical Macroeconomics (second part)Session 11\n\nFrom the Lucas critique to DSGE, HANK and the inequality question the monetarists set aside.\nKey ideas from the courseLucas critique (1976): parameters change when policy changes, so models need microfoundations.Time inconsistency (Kydland–Prescott) justifies central-bank independence.Unconventional policy 2008–24: QE, forward guidance, negative rates; Fed balance sheet from about $900 bn (2007) to about $9,000 bn (2022).HANK: the multiplier depends on who receives the transfer; Chetty’s COVID cheques show heterogeneity.Piketty: top 1% share 11% (1980) → 19% (2022); r &gt; g.\nModels and formulasLucas critique: θ = θ(policy)Dynamic IS, NK Phillips curve, Taylor ruler &gt; g\nAuthors to knowLucasKydland and PrescottKaplan, Moll and ViolanteChettyPiketty\nThink about it · Should central banks have a mandate on inequality or climate? Write it in your logbook →\n⬇ Printable handout, Chapter 11 (PDF) Course map\n\nCh. 12The State of Economics in the 21st Century and Women EconomistsSession 12\n\nEconomics after 2008: a contested science, new research programmes and the women who shaped it.\nKey ideas from the course2008: the Great Moderation ends; DSGE had no financial sector and no household heterogeneity (Romer, 2016).Methods: causal econometrics (Card, Angrist, Imbens, Nobel 2021), national accounts, Kuznets’s 1934 warning that GDP is not welfare.Endogenous growth (Romer), human capital (Becker), trust (Akerlof, Putnam).Women economists (Wittmann’s three categories): popularisers (Marcet, Martineau), collaborators (H. Taylor Mill, B. Webb, M. P. Marshall, E. Schumpeter), full economists (Luxemburg, Robinson).Nobel laureates: Ostrom 2009 (commons), Duflo 2019 (RCTs), Goldin 2023 (greedy jobs, child penalty).Under 20% of academic economists are women in most developed countries.\nModels and formulasY = f(K, H) (Romer)Goldin: “greedy jobs”, child penaltyLuxemburg: capitalism needs a non-capitalist environment\nAuthors to knowRomerBeckerAkerlofLuxemburgRobinsonOstromDufloGoldin\nThink about it · Which of Wittmann’s categories fits each woman of the platform’s thread, and why were they in the shadow? Write it in your logbook →\n⬇ Printable handout, Chapter 12 (PDF) Course map\n\n\n\n\n\n\n\n\nTip\n\n\n\nCourse quiz. Test the chapters of this act in the Course Quiz (+XP for Thomas).\n\n\n\n  Further reading — Act VI\n  Essential\n    Piketty, T. — A Brief History of Equality (Harvard UP, 2022)\n    The optimistic and accessible Piketty. 200 pages, very readable.\n  \n  Essential\n    Milanovic, B. — Global Inequality (Harvard UP, 2016)\n    The elephant curve explained. Essential for understanding globalisation.\n  \n  In-depth\n    Goldin, C. — Career and Family (Princeton UP, 2021)\n    The child penalty and gender inequalities over the long run.\n  \n  Data\n    wid.world — World Inequality Database\n    The reference source for all course data. Explore by country and epoch."
+  },
+  {
+    "objectID": "actes/06_contemporain.html#thomass-final-decision",
+    "href": "actes/06_contemporain.html#thomass-final-decision",
+    "title": "Act VI — Measured and Overflowing Inequality",
+    "section": "Thomas’s Final Decision",
+    "text": "Thomas’s Final Decision\n\n  \n    \n      ✦\n      \n        Thomas — San Francisco, 2026\n        \"25 centuries of travel. And now?\"\n      \n    \n    \n      Final dilemma · Act VI\n      \n        You have crossed 25 centuries of inequalities. You have met Aristotle, serfs\n        surviving the Plague, Manchester workers, Glorious Thirty Keynesians.\n        And here you are, on a San Francisco street in 2026.\n        What is your conclusion on inequalities?\n      \n      \n        \n          Conclusion A — Conservative\n          \"Inequalities are inevitable and often functional. The question is to moderate their excesses.\"\n        \n        \n          Conclusion B — Reformist\n          \"Inequalities are politically constructed and politically reducible. The Glorious Thirty prove it.\"\n        \n        \n          Conclusion C — Radical\n          \"The categories themselves are the problem: value, merit, work. They must be reconstructed.\"\n        \n      \n      \n        What economic history says\n        \n      \n    \n    \n      \n        \n        Your final conclusion\n      \n      Change"
+  },
+  {
+    "objectID": "actes/06_contemporain.html#quiz-check",
+    "href": "actes/06_contemporain.html#quiz-check",
+    "title": "Act VI — Measured and Overflowing Inequality",
+    "section": "Check what stuck",
+    "text": "Check what stuck\n\n  \n    ⚡ Quiz · Act VI — 21st Century\n    + XP\n  \n  \n  Loading…"
+  },
+  {
+    "objectID": "actes/06_contemporain.html#logbook-act-vi",
+    "href": "actes/06_contemporain.html#logbook-act-vi",
+    "title": "Act VI — Measured and Overflowing Inequality",
+    "section": "Logbook — Act VI",
+    "text": "Logbook — Act VI\n\n  Question 1 · Contemporary inequalities\n  \n    To help you write\n    \n      In what ways are 21st century inequalities different from those of previous centuries?\n      Has globalisation broadly reduced or widened inequalities? At what scale?\n      What new forms of inequality are digital technology and AI producing or will they produce?\n    \n  \n  \n  \n    0 words\n    \n      ✓ Saved (+20 XP)\n      Save\n    \n  \n  Question 2 · What is to be done?\n  \n    To help you write\n    \n      After 25 centuries of travel with Thomas, what is your conviction about the reducibility of inequalities?\n      What economic policy seems most defensible to you? On what value is it based?\n      What have you learned about yourself through your decisions and writings in this course?\n    \n  \n  \n  \n    0 words\n    \n      ✓ Saved (+20 XP)\n      Save"
+  },
+  {
+    "objectID": "actes/06_contemporain.html#bridge",
+    "href": "actes/06_contemporain.html#bridge",
+    "title": "Act VI — Measured and Overflowing Inequality",
+    "section": "Bridge to the next act",
+    "text": "Bridge to the next act\n\n\n\n\n\n\n\n\nTip\n\n\n\nEnd of the journey\nThomas has crossed 25 centuries. Now compare his decisions with yours in My Progress → and explore your economic thinking profile.\n\n\nThomas · San Francisco, 2026We made it back. Thank you for travelling with me. Let me show you what we found.\nJourney completeSee your progress and final reportLevels, XP, quizzes, logbookMy progress →"
+  },
+  {
+    "objectID": "enseignant.html",
+    "href": "enseignant.html",
+    "title": "Teacher Guide",
+    "section": "",
+    "text": "This site is intended for students from Year 2 undergraduate to Masters in economics, history, social sciences or political philosophy. It can be used in three ways.\n\n  🖥️Self-directed pathwayStudents follow the 6 acts at their own pace, complete quizzes and fill in the logbook. The XP system and Thomas ensure progression. Duration: 8 to 10 hours.\n  🏫Hybrid (online + in-person)Acts are read independently. In-person time is used for structured debates and logbook sharing. See suggested sessions below.\n  📋Tutorial materialEach act can be used as a tutorial document: chart to comment on, group quiz, dilemma to debate. Each act is self-contained.\n  🎯Formative assessmentThe logbook (12 guided entries) can serve as a portfolio assessment. Export via the Journal page and paste into a Word document."
+  },
+  {
+    "objectID": "enseignant.html#for-whom-for-what",
+    "href": "enseignant.html#for-whom-for-what",
+    "title": "Teacher Guide",
+    "section": "",
+    "text": "This site is intended for students from Year 2 undergraduate to Masters in economics, history, social sciences or political philosophy. It can be used in three ways.\n\n  🖥️Self-directed pathwayStudents follow the 6 acts at their own pace, complete quizzes and fill in the logbook. The XP system and Thomas ensure progression. Duration: 8 to 10 hours.\n  🏫Hybrid (online + in-person)Acts are read independently. In-person time is used for structured debates and logbook sharing. See suggested sessions below.\n  📋Tutorial materialEach act can be used as a tutorial document: chart to comment on, group quiz, dilemma to debate. Each act is self-contained.\n  🎯Formative assessmentThe logbook (12 guided entries) can serve as a portfolio assessment. Export via the Journal page and paste into a Word document."
+  },
+  {
+    "objectID": "enseignant.html#levels-and-adaptations",
+    "href": "enseignant.html#levels-and-adaptations",
+    "title": "Teacher Guide",
+    "section": "Levels and adaptations",
+    "text": "Levels and adaptations\n\n\n\n\n\n\n\n\nAudience\nRecommended pathway\nDuration\n\n\n\n\nIntroductory (Year 1–2)\nActs I–III + global quiz + 1 debate\n5–6h\n\n\nIntermediate (Year 3)\n6 acts + detective + data workshop\n8–9h\n\n\nAdvanced (Masters)\nFull pathway + full logbook + all debates\n12h+"
+  },
+  {
+    "objectID": "enseignant.html#suggested-in-person-sessions",
+    "href": "enseignant.html#suggested-in-person-sessions",
+    "title": "Teacher Guide",
+    "section": "Suggested in-person sessions",
+    "text": "Suggested in-person sessions\n\n  Session 1 — Launching the course1h30\n  Run the diagnostic quiz collectively (5 min, results aggregated anonymously on the board). Introduce Thomas and the XP system. Read Act I journal together (10 min). Oral debate: \"Is inequality natural or constructed?\" — without prior teaching, to surface initial representations.\n    Materials Projector + diagnostic quiz open on each workstation.\n\n\n\n  Session 2 — Data and method1h30\n  Data workshop in pairs: each pair analyses one chart (Global Gini, Kuznets, r &gt; g) and presents their observations in 3 minutes. Plenary: what are the limits of the Gini as an indicator? Extension: look up France's Gini on WID.world and compare with the Act V chart.\n    Materials Data Workshop page + access to wid.world.\n\n\n\n  Session 3 — Structured debate1h30\n  Use Debate II (efficiency vs equity) or Debate III (capital taxation). Groups of 4: 2 defend position A, 2 defend position B — even if it is not their conviction. 15 min preparation, 15 min debate, 10 min debrief. Students can then revise their position in the logbook.\n    Materials Structured Debates page + board for key arguments.\n\n\n\n  Session 4 — Logbook restitution1h\n  Each student shares one logbook entry of their choice (2 min). Identify convergences and divergences in ideological profiles (My Progress page). Close with the final question of Act VI: \"What is to be done?\"\n    Materials Logbook export (copy-paste) + My Progress page for profile."
+  },
+  {
+    "objectID": "enseignant.html#assessment",
+    "href": "enseignant.html#assessment",
+    "title": "Teacher Guide",
+    "section": "Assessment",
+    "text": "Assessment\nThe logbook (12 entries) forms a natural formative assessment portfolio. Suggested criteria:\n\nMobilisation of authors — do answers cite at least one course thinker with their specific argument?\nUse of data — are claims supported by orders of magnitude or course charts?\nArgued position — does the student defend a position or merely summarise?\nEvolution across acts — do later answers show more nuanced thinking than earlier ones?\n\n\n\n\n\n\n\nTip\n\n\n\nLogbook export\nThe Logbook page allows each student to export all their entries as a copyable text block. They can paste it into a Word or PDF document to submit it."
+  },
+  {
+    "objectID": "enseignant.html#adaptation-and-error-reporting",
+    "href": "enseignant.html#adaptation-and-error-reporting",
+    "title": "Teacher Guide",
+    "section": "Adaptation and error reporting",
+    "text": "Adaptation and error reporting\nThe full source code is available in the deployment ZIP. Each .qmd file can be modified to adapt content, add acts, change logbook questions or quiz questions.\nTo report a factual error or suggest an improvement, use the About page."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "From Aristotle to Piketty —why inequalities persist",
+    "section": "",
+    "text": "Economic History · 25 Centuries · Interactive Course\n      From Aristotle to Piketty —why inequalities persist\n      Travel through 25 centuries with Thomas, a time traveller who needs your help. Each act is a stop on his journey, with data, thinkers, a dilemma, a quiz and a logbook.\n      \n        🎯 Start with the diagnostic\n        Meet Thomas →\n      \n    \n    \n      ThomasHi, I am Thomas. My chronometer is stuck on one question: why do inequalities persist? Will you travel with me through six stops?\n    \n  \n\n\n\n  6Acts\n  18Quizzes\n  12Logbook entries\n  5Levels\n\n\n\n\n\n  The journey\n  The 6 Acts\n\n\n  🏛️Act I350 BCE → 500 CEInequality as Natural OrderAristotle · Plato\n  ⛪Act II500 → 1400Sacred InequalityThomas Aquinas · Ibn Khaldun\n  🔭Act III1400 → 1800Inequality as ProgressSmith · Rousseau · Locke\n  🏭Act IV1800 → 1910Conflictual InequalityMarx · Ricardo · Malthus\n  📊Act V1910 → 1980Regulated InequalityKeynes · Piketty\n  🌐Act VI1980 → todayMeasured & Overflowing InequalityMilanovic · Goldin\n\n\n\n  Go further\n  Activities\n\n\n  🎯Global Quiz15 questions across all 6 acts · +195 XP\n  🔍Inequality DetectiveIdentify an epoch from clues · +25 XP\n  ⚖️Structured Debates3 debates with argued positions · +12 XP each\n  📊Data WorkshopGini, Kuznets, r &gt; g — read and critique · +15 XP"
+  },
+  {
+    "objectID": "interactif/debats.html",
+    "href": "interactif/debats.html",
+    "title": "⚖️ Structured Debates",
+    "section": "",
+    "text": "Three classic economic debates drawn from the course. For each: read both positions, write your own argued position in the logbook, then compare with the course authors. These debates can be used in class in groups of 4–6."
+  },
+  {
+    "objectID": "interactif/debats.html#debate-i-is-inequality-natural-or-constructed",
+    "href": "interactif/debats.html#debate-i-is-inequality-natural-or-constructed",
+    "title": "⚖️ Structured Debates",
+    "section": "Debate I — Is inequality natural or constructed?",
+    "text": "Debate I — Is inequality natural or constructed?\n\n  \n    Debate I · Foundations of inequality\n    Acts I–II\n  \n  \n    \n      Position A — Natural\n      \n        Aristotle: some are born to command, others to obey\n        Animal hierarchies are universal and functional\n        Diversity of talents mechanically produces income differences\n        Hayek: income inequalities are the price signals of an efficient market\n      \n    \n    \n      Position B — Constructed\n      \n        Rousseau: moral/political inequality is a social construction, not natural\n        Marx: inequalities reflect historically specific relations of production\n        Feminist economists: 'nature' conceals relations of domination\n        Inequalities vary enormously across societies and epochs\n      \n    \n  \n  \n    Pedagogical issue\n    If inequalities are natural, redistribution policies are counter-natural and inefficient.\n    If they are constructed, they can be deconstructed. This is not only a philosophical debate —\n    it has direct political consequences.\n  \n\n\nYour argued position\n\n  \n    To structure your argument\n    \n      What is your position? Natural, constructed, or both depending on the type of inequality?\n      Which course author best supports your position? Cite a specific argument.\n      What is the best objection to your position, and how would you respond to it?\n    \n  \n  \n  \n    0 words\n    \n      ✓ Saved (+12 XP)\n      Save"
+  },
+  {
+    "objectID": "interactif/debats.html#debate-ii-are-inequalities-necessary-for-economic-efficiency",
+    "href": "interactif/debats.html#debate-ii-are-inequalities-necessary-for-economic-efficiency",
+    "title": "⚖️ Structured Debates",
+    "section": "Debate II — Are inequalities necessary for economic efficiency?",
+    "text": "Debate II — Are inequalities necessary for economic efficiency?\n\n  \n    Debate II · Efficiency vs equity\n    Acts III–V\n  \n  \n    \n      Position A — Yes, necessary\n      \n        Hayek: income inequalities reflect the relative scarcity of talents\n        Financial incentives motivate innovation and effort\n        Okun: there is an inevitable trade-off between equality and efficiency\n        Top pay attracts the best leaders to companies\n      \n    \n    \n      Position B — No, harmful\n      \n        The Glorious Thirty: strong growth AND compression of inequalities simultaneously\n        Nordic countries: low Gini and high productivity\n        Wilkinson & Pickett (The Spirit Level): inequalities destroy social capital\n        Stiglitz: excessive inequalities dampen demand and thus growth\n      \n    \n  \n  \n    Key data\n    The Glorious Thirty (1945–1975) combined a Gini of ~0.32 with growth of ~5%/year in France.\n    Since 1980, Gini ~0.29→0.33 with growth ~1.5–2%. The inequality/efficiency link is\n    empirically contested depending on levels and context.\n  \n\n\nYour argued position\n\n  \n    To structure your argument\n    \n      Do the Glorious Thirty data refute the efficiency/equity trade-off? Why?\n      Are financial incentives the only driver of effort and innovation?\n      If an inequality is \"efficient\" but unjust, what do you decide? On what basis?\n    \n  \n  \n  \n    0 words\n    \n      ✓ Saved (+12 XP)\n      Save"
+  },
+  {
+    "objectID": "interactif/debats.html#debate-iii-is-taxing-capital-legitimate",
+    "href": "interactif/debats.html#debate-iii-is-taxing-capital-legitimate",
+    "title": "⚖️ Structured Debates",
+    "section": "Debate III — Is taxing capital legitimate?",
+    "text": "Debate III — Is taxing capital legitimate?\n\n  \n    Debate III · Wealth taxation\n    Acts V–VI · Hayek vs Rawls vs Piketty\n  \n  \n    \n      Position A — Yes, legitimate\n      \n        Rawls: behind a veil of ignorance, we would all choose to protect the least well-off\n        Piketty: r &gt; g leads to wealth concentration that breaks equality of opportunity\n        Inherited capital is not the fruit of merit — it violates the liberal meritocratic ideal\n        Progressive taxation (1920–1975) historically worked without blocking growth\n      \n    \n    \n      Position B — No, illegitimate\n      \n        Hayek: coercive redistribution violates individual liberties\n        Nozick: if acquisition is just and transfer voluntary, the state has no right to levy\n        High capital taxes incentivise wealth relocation abroad\n        Invested capital creates jobs — taxing it reduces productive investment\n      \n    \n  \n  \n    Central normative question\n    This debate cannot be settled by data alone — it rests on values.\n    Negative liberty (Hayek/Nozick) vs positive liberty (Rawls/Sen). Both positions are\n    defensible — what matters is knowing the premises of each.\n  \n\n\nYour argued position\n\n  \n    To structure your argument\n    \n      Which conception of liberty do you prefer: negative (absence of constraint) or positive (real capacity)?\n      Is inheritance morally different from labour income? Why?\n      What concrete fiscal policy would you propose, and on what value is it based?\n    \n  \n  \n  \n    0 words\n    \n      ✓ Saved (+12 XP)\n      Save"
+  },
+  {
+    "objectID": "interactif/debats.html#classroom-use",
+    "href": "interactif/debats.html#classroom-use",
+    "title": "⚖️ Structured Debates",
+    "section": "Classroom use",
+    "text": "Classroom use\n\n\n\n\n\n\nTip\n\n\n\nSuggested organisation (45 min)\n\n5 min — individual reading of both positions\n10 min — write your personal position in the logbook\n15 min — debate in groups of 4: 2 defend A, 2 defend B (even if that is not their position)\n10 min — plenary: which arguments shifted positions?\n5 min — re-read and revise initial position if desired"
+  },
+  {
+    "objectID": "interactif/ma_progression.html",
+    "href": "interactif/ma_progression.html",
+    "title": "My Progress",
+    "section": "",
+    "text": "🎒\n      \n        Level 1\n        Thomas — Apprentice Traveller\n        The journey begins. Thomas unfolds his map and looks to the horizon.\n        \n          \n            \n          \n          0 XP\n        \n      \n    \n    \n      \n        Total XP\n        0\n      \n      \n        Acts with quiz\n        0 / 7\n      \n      \n        Logbook entries\n        0 / 12\n      \n      \n        Decisions made\n        0 / 6\n      \n    \n  \n\n  Thomas's 5 levels\n  \n\n  Journey through the acts\n  \n\n  Your thinking profile\n  \n    \n      Make decisions in the acts to reveal your economic thinking profile.\n    \n  \n\n  \n    \n      Reset progress"
+  },
+  {
+    "objectID": "interactif/quiz_cours.html",
+    "href": "interactif/quiz_cours.html",
+    "title": "Course Quiz",
+    "section": "",
+    "text": "Questions drawn from the twelve course chapters (see the Course Map). Each answer is explained and tied to a chapter. Choose an act to focus on, or take the whole series.\n\n\n  All actsAct IAct IIAct IIIAct IVAct VAct VI\n\n\n  📚 Course Quiz+8 XP per correct answer\n  \n  Loading…"
+  },
+  {
+    "objectID": "journal/index.html",
+    "href": "journal/index.html",
+    "title": "Logbook",
+    "section": "",
+    "text": "The traveller does not understand everything he sees. That is why he writes.\n    This logbook brings together two voices: Thomas's, and yours.\n    The prompts guide your writing after each act.\n    Your answers are saved locally in your browser and can be copied into a document for your portfolio."
+  },
+  {
+    "objectID": "journal/index.html#logbook-status",
+    "href": "journal/index.html#logbook-status",
+    "title": "Logbook",
+    "section": "Logbook status",
+    "text": "Logbook status\n\n  \n  \n    \n  \n  0 / 12 entries written"
+  },
+  {
+    "objectID": "journal/index.html#entries-by-act",
+    "href": "journal/index.html#entries-by-act",
+    "title": "Logbook",
+    "section": "Entries by act",
+    "text": "Entries by act\n\nEntry I — Antiquity (350 BCE)\nThomas is in Athens. He meets Aristotle in the agora and observes the slaves.\nGuided questions: Act I — Question 1: perception of inequality → Act I — Question 2: the data and Gini →\n\n\n\nEntry II — Middle Ages (Paris, 1349)\nThomas arrives in a Paris ravaged by the Black Death. He observes the reversal of the balance of power.\nGuided questions: Act II — Question 1: the Plague as laboratory → Act II — Question 2: sacred vs natural inequality →\n\n\n\nEntry III — Renaissance (Lyon, 1555)\nThomas attends the Lyon fair. He meets a merchant who speaks of the invisible hand before Adam Smith.\nGuided questions: Act III — Question 1: trade and inequalities → Act III — Question 2: progress and inequality →\n\n\n\nEntry IV — 19th Century (Manchester, 1848)\nThomas visits a spinning mill. He reads the Communist Manifesto, just published.\nGuided questions: Act IV — Question 1: labour and capital → Act IV — Question 2: 19th century thinkers →\n\n\n\nEntry V — 20th Century (New York, October 1929)\nThomas is on Wall Street on the day of the Crash. He understands the Glorious Thirty are not far off.\nGuided questions: Act V — Question 1: crisis and redistribution → Act V — Question 2: Piketty and r &gt; g →\n\n\n\nEntry VI — 21st Century (San Francisco, 2026)\nThomas returns to the present. He looks at the homeless outside Big Tech headquarters.\nGuided questions: Act VI — Question 1: contemporary inequalities → Act VI — Question 2: what is to be done? →"
+  },
+  {
+    "objectID": "journal/index.html#export-your-logbook",
+    "href": "journal/index.html#export-your-logbook",
+    "title": "Logbook",
+    "section": "Export your logbook",
+    "text": "Export your logbook\n\n  \n    Click to generate a compiled text of all your entries, which you can copy into a Word or Google Docs document.\n  \n  \n    📋 Compile and copy my logbook"
+  },
+  {
+    "objectID": "seances/donnees.html",
+    "href": "seances/donnees.html",
+    "title": "Sources and Data",
+    "section": "",
+    "text": "All charts in this course are reproducible. This page centralises the sources, direct access links and minimal R code to retrieve the data."
+  },
+  {
+    "objectID": "seances/donnees.html#main-databases",
+    "href": "seances/donnees.html#main-databases",
+    "title": "Sources and Data",
+    "section": "Main databases",
+    "text": "Main databases\n\nGlobal inequalities\n\n\n\n\n\nDatabase\nCovers\nAccess\nStatus\n\n\n\n\nWID.world — World Inequality Database\nIncomes and wealth, 100+ countries, since 1800\nwid.world\nFree\n\n\nOECD — Income Distribution\nGini, deciles, OECD countries, since 1980\nstats.oecd.org\nFree\n\n\nOur World in Data — Inequality\nPedagogical synthesis, ready-to-use charts\nourworldindata.org/income-inequality\nFree\n\n\nMilanovic, Lindert & Williamson (2011)\nHistorical Gini pre-industrial (–100 → 1870)\nVia NBER article\nEstimated\n\n\nSlave Voyages Database\nAtlantic trade, 1500–1875\nslavevoyages.org\nFree\n\n\n\n\n\nData by act\n\n\n\n\n\n\n\n\n\n\n\nAct\nKey data\nSource\nNote\n\n\n\n\nI — Antiquity\nGini for Athens, Rome, Egypt\nMilanovic & al. (2011)\nEstimates with wide confidence intervals\n\n\nII — Middle Ages\nEuropean Gini before/after Black Death\nMilanovic & al. (2011)\nDemographic shock well documented\n\n\nIII — Renaissance\nEuropean Gini 1500–1800, Atlantic trade\nWID.world + Slave Voyages\nColonial data often absent from standard series\n\n\nIV — 19th century\nGini UK, France, USA 1800–1910\nWID.world\nLong series available\n\n\nV — 20th century\nGini + top marginal tax rate 1910–2010\nWID.world + OECD tax data\nMarginal rates: IRS source (USA)\n\n\nVI — 21st century\nElephant curve 1988–2008\nMilanovic (2016), reproduced in WID\nGlobal income percentiles"
+  },
+  {
+    "objectID": "seances/donnees.html#reproducing-the-charts-in-r",
+    "href": "seances/donnees.html#reproducing-the-charts-in-r",
+    "title": "Sources and Data",
+    "section": "Reproducing the charts in R",
+    "text": "Reproducing the charts in R\nRequired packages:\n\n  tidyverse\n  plotly\n  scales\n  tibble\n  ggplot2\n\nInstall in one line:\ninstall.packages(c(\"tidyverse\", \"plotly\", \"scales\"))\nRetrieve WID data directly in R (using the wid package):\n# install.packages(\"wid\")\nlibrary(wid)\n\n# Share of national income held by top 1%, France, 1900-2022\nfrance_top1 &lt;- download_wid(\n  indicators = \"sptinc\",   # share of pre-tax income\n  areas      = \"FR\",\n  perc       = \"p99p100\",  # top 1%\n  years      = 1900:2022\n)\n\n# Compare several countries\ncompare &lt;- download_wid(\n  indicators = \"sptinc\",\n  areas      = c(\"FR\", \"US\", \"DE\", \"SE\"),\n  perc       = \"p99p100\",\n  years      = 1980:2022\n)"
+  },
+  {
+    "objectID": "seances/donnees.html#historical-data-pre-industrial-gini",
+    "href": "seances/donnees.html#historical-data-pre-industrial-gini",
+    "title": "Sources and Data",
+    "section": "Historical data (pre-industrial Gini)",
+    "text": "Historical data (pre-industrial Gini)\nData from Acts I to III rely on estimates with wide uncertainty intervals. It is pedagogically important to make this clear to students.\n# Data used in Acts I and II charts\n# Source: Milanovic, Lindert & Williamson (2011), Journal of Economic History\ngini_ancient &lt;- tibble::tribble(\n  ~society,              ~gini, ~year, ~uncertainty,\n  \"Classical Athens\",    0.42,  -400,  0.06,\n  \"Republican Rome\",     0.43,  -100,  0.05,\n  \"Imperial Rome\",       0.49,   100,  0.07,\n  \"Europe before Plague\",0.44,  1300,  0.04,\n  \"Europe after Plague\", 0.38,  1370,  0.04,\n  \"Europe, 1500\",        0.41,  1500,  0.04\n)\n\n\n\n\n\n\nImportant\n\n\n\nOn historical estimates\nAncient and medieval Gini figures are estimates constructed from fiscal sources, wills, land registers and wage archives — often fragmentary and biased toward elites. Milanovic himself indicates confidence intervals of ±0.04 to ±0.08. These figures are orders of magnitude, not precise measurements."
+  },
+  {
+    "objectID": "seances/donnees.html#primary-source-bibliography",
+    "href": "seances/donnees.html#primary-source-bibliography",
+    "title": "Sources and Data",
+    "section": "Primary source bibliography",
+    "text": "Primary source bibliography\nMilanovic B., Lindert P.H., Williamson J.G. (2011). Pre-Industrial Inequality. The Economic Journal, 121(551), 255–272.\nPiketty T. (2014). Capital in the Twenty-First Century. Harvard University Press. — Data available at piketty.pse.ens.fr\nGoldin C. (2023). Gender and the Labor Market. Nobel Prize Lecture. — nobelprize.org\nMilanovic B. (2016). Global Inequality: A New Approach for the Age of Globalization. Harvard University Press. — Elephant curve data at branko2f7.wordpress.com"
+  },
+  {
+    "objectID": "seances/glossaire.html",
+    "href": "seances/glossaire.html",
+    "title": "Glossary",
+    "section": "",
+    "text": "AcceleratorInvestment depends on past income growth (Hansen–Samuelson oscillator).Ch. 10Animal spiritsKeynes: confidence and instinct behind investment decisions.Ch. 9Balassa–Samuelson effectCatching-up countries see systematically rising prices.Ch. 10BullionismMercantilist monetary doctrine: wealth is the stock of precious metals.Ch. 2Child penaltyEarnings loss women experience after childbirth; main cause of today’s gender gap.Ch. 12ChrematisticsArt of accumulating money; Aristotle condemns its mercantile form as unnatural.Ch. 1CommonsOstrom: resources managed by communities through self-organised rules.Ch. 12Consumer surplusDupuit, Marshall: gap between what a buyer would pay and what they pay.Ch. 7Creative destructionSchumpeter: innovation drives growth and crises.Ch. 9Division of labourSmith: specialisation that raises productivity (the pin factory).Ch. 4DSGEDynamic stochastic general equilibrium models used by central banks.Ch. 9Edgeworth boxDiagram of exchange between two agents and two goods.Ch. 8Effective demandKeynes: demand determines output and employment.Ch. 9Embodied vs commanded labourSmith’s two conceptions of value; Ricardo keeps the embodied one.Ch. 4Endogenous growthRomer: ideas and knowledge have increasing returns.Ch. 12General equilibriumWalras: all markets are solved simultaneously.Ch. 7Gold standardConvertibility of currencies into gold at fixed parities (1870–1914, interwar).Ch. 9Greedy jobsGoldin: highly paid jobs that demand total availability, driving residual gender pay gaps.Ch. 12HANKHeterogeneous-agent New Keynesian models; the multiplier depends on distribution.Ch. 11Historical materialismMarx: material conditions of production shape society and ideas.Ch. 6HOS theoremCountries export goods using their abundant factor.Ch. 10Human capitalBecker: knowledge, skills and health accumulated by individuals.Ch. 12IS-LMHicks (1937): goods-market and money-market equilibrium.Ch. 9Just priceAristotle: buyer free in choice, seller not in a position of strength; Aquinas: both feel better off.Ch. 1Laissez fairePrinciple that the state should not obstruct the natural order of the economy.Ch. 3Liquidity preferenceKeynes: demand for money, which sets the interest rate.Ch. 9Liquidity trapRates near zero make monetary policy ineffective.Ch. 9Lucas critiqueEstimated parameters change when policy changes.Ch. 11Marginal utilitySatisfaction from one more unit; basis of subjective value.Ch. 7Methodenstreit1883–84 dispute between Menger (deduction) and the Historical School (history).Ch. 5MonetarismFriedman: money matters, inflation is a monetary phenomenon.Ch. 11Multiplierk = 1/(1 − c): a spending rise leads to a larger rise in income.Ch. 9Mundell triangleFixed rate, free capital and independent monetary policy cannot coexist.Ch. 9NAIRUUnemployment rate below which inflation accelerates.Ch. 11Natural pricePrice around which market prices gravitate.Ch. 4Neoclassical synthesisSamuelson: Keynes in the short run, neoclassical equilibrium in the long run.Ch. 10Net productPhysiocrats: the surplus of agriculture over what is consumed in producing it.Ch. 3OikonomiaHousehold management (Xenophon, Aristotle); the root of “economics”.Ch. 1Organic composition of capitalq = Cf / Cv; if it rises with e constant, the profit rate falls.Ch. 6Output gapActual minus potential output.Ch. 9Pareto optimumNo one can gain without someone else losing; silent on distribution.Ch. 8Partial equilibriumMarshall: study one market holding others fixed.Ch. 8Permanent incomeFriedman: consumption follows lifetime average income.Ch. 11Phillips curveInverse relation between unemployment and inflation (wages).Ch. 10Pigouvian taxTax equal to the marginal external cost.Ch. 8Poor Laws debateMalthus: relief increases population; Mill and others defend assistance.Ch. 5Price elasticity of demandε = (∂Q/Q)/(∂p/p); |ε| &gt; 1 elastic, &lt; 1 inelastic.Ch. 7Productive vs sterile classesPhysiocrats: farmers are productive, artisans and merchants sterile.Ch. 3Quantity theory of moneyBodin: more money in circulation raises the general price level.Ch. 2r &gt; gPiketty: return on capital exceeds growth, so wealth concentrates.Ch. 11Randomised controlled trialDuflo: random assignment to test a policy against a control group.Ch. 12Rate of exploitatione = Pl / Cv.Ch. 6Rational expectationsAgents use all available information (Muth, Lucas).Ch. 11Ricardian equivalenceBarro: debt-financed spending is offset by private saving.Ch. 11Say’s lawSupply creates its own demand; no lasting general crisis.Ch. 5StagflationSimultaneous inflation and unemployment (1973–79).Ch. 10Stationary stateRicardo: accumulation stops as diminishing returns raise rent and squeeze profit.Ch. 4Stolper–Samuelson effectA tariff raises the return to the protected factor and lowers the other.Ch. 10Surplus valueMarx: Pl, the value produced beyond the wage (Cv).Ch. 6Tableau économiqueQuesnay (1758): circulation of income between classes.Ch. 3Taylor rulei = 2 + π + 0.5(π − 2) + 0.5ỹ.Ch. 9Time inconsistencyKydland–Prescott: an ex-ante optimal policy is not optimal ex post.Ch. 11Trade balanceExports minus imports; the mercantilist target.Ch. 2UsuryLending at interest, condemned by Aristotle and, in principle, by the scholastics.Ch. 1UtilitarianismBentham: maximise total utility; limits are interpersonal comparison and distribution.Ch. 7\nNo matching term."
+  },
+  {
+    "objectID": "seances/index.html",
+    "href": "seances/index.html",
+    "title": "Sessions",
+    "section": "",
+    "text": "This syllabus is an open proposal. Each partner instructor is invited to complete, adapt, or enrich it according to their national context."
+  },
+  {
+    "objectID": "seances/index.html#session-1-why-study-the-economic-history-of-inequalities",
+    "href": "seances/index.html#session-1-why-study-the-economic-history-of-inequalities",
+    "title": "Sessions",
+    "section": "Session 1 — Why study the economic history of inequalities?",
+    "text": "Session 1 — Why study the economic history of inequalities?\n\nMain ideas\n\n\n\nEconomic history distinguishes structural trends from cyclical fluctuations: contemporary inequalities are not inevitable — they have a temporal depth.\nThe long view as a tool for analytical decentring: comparing across time and space forces us to relativise our analytical categories.\nInequalities are multidimensional — income, wealth, opportunity, gender, territory — and every measure implies a normative choice: the Gini is not neutral.\n\n\n\nWomen’s Thread — Session 1\n\nClaudia Goldin (Nobel 2023) shows that women’s labour market participation over two centuries follows a U-shaped curve — a fact invisible to standard aggregate measures. The child penalty is today the main factor in the gender pay gap.\n\nPedagogical proposals\n\nOpening discussion: why economic history rather than theory alone? “History is the only serious way to do economics” — Piketty\nRound table: each student estimates the Gini of their country, then compare with real data (wid.world) — surprise as entry point\nComparative presentation of indicators: Gini, Palma, D9/D1 — discussion of limits\nNormative positioning exercise: Rawls vs Nozick in small groups"
+  },
+  {
+    "objectID": "seances/index.html#session-2-from-antiquity-to-the-renaissance-the-first-justifications",
+    "href": "seances/index.html#session-2-from-antiquity-to-the-renaissance-the-first-justifications",
+    "title": "Sessions",
+    "section": "Session 2 — From Antiquity to the Renaissance: the first justifications",
+    "text": "Session 2 — From Antiquity to the Renaissance: the first justifications\n\n\nActs I, II, III as reading material\nComparison: natural inequality (Aristotle) / sacred inequality (Aquinas) / economic inequality (Smith)\nThe question of blind spots: slavery, Atlantic trade, women\nSeminar: reread Rousseau on natural vs political inequality\n\nPedagogical proposals\n\nCritical reading: an excerpt from Aristotle Politics Book I (chapters 4–7) — natural slavery\nDebate: “Was Smith a liberal or a social critic?” — using the Book V self-critique\nAssign: find one present-day application of the ‘natural hierarchy’ argument"
+  },
+  {
+    "objectID": "seances/index.html#session-3-19th-and-20th-centuries-conflict-and-compression",
+    "href": "seances/index.html#session-3-19th-and-20th-centuries-conflict-and-compression",
+    "title": "Sessions",
+    "section": "Session 3 — 19th and 20th centuries: conflict and compression",
+    "text": "Session 3 — 19th and 20th centuries: conflict and compression\n\n\nActs IV and V as reading material\nFrom Ricardo to Marx: from the iron law of wages to surplus value\nThe Glorious Thirty as historical exception: conditions and limits\nIntroduction to the r &gt; g formula\n\n\n\nWomen’s Thread — Session 3\n\nJoan Robinson (1903–1983) and Rosa Luxemburg (1871–1919): two theoretical contributions that shaped 20th century economics, both systematically marginalised.\n\nPedagogical proposals\n\nData workshop: r &gt; g chart (Act V) — identify the Glorious Thirty parenthesis\nPair comparison: Hayek vs Keynes on the 1968 context (Thomas’s Decision, Act V)\nReading: Piketty introduction to Capital in the Twenty-First Century, ch. 1"
+  },
+  {
+    "objectID": "seances/index.html#session-4-the-21st-century-measuring-without-being-able-to-reduce",
+    "href": "seances/index.html#session-4-the-21st-century-measuring-without-being-able-to-reduce",
+    "title": "Sessions",
+    "section": "Session 4 — The 21st century: measuring without being able to reduce?",
+    "text": "Session 4 — The 21st century: measuring without being able to reduce?\n\n\nAct VI as reading material\nMilanovic’s elephant curve: global winners and losers\nThe child penalty and gender inequalities (Goldin)\nPlatform economy and new forms of precarity\n\nPedagogical proposals\n\nData workshop: elephant curve (Act VI) — identify your country’s position\nStructured debate: Debate III on capital taxation (page Structured Debates)\nAssignment: research the Gini of your country of origin on WID.world — compare with course data"
+  },
+  {
+    "objectID": "seances/index.html#session-5-synthesis-what-is-to-be-done",
+    "href": "seances/index.html#session-5-synthesis-what-is-to-be-done",
+    "title": "Sessions",
+    "section": "Session 5 — Synthesis: what is to be done?",
+    "text": "Session 5 — Synthesis: what is to be done?\n\n\nFull pathway completed\nLogbook presentation and export\nStudent ideological profiles (My Progress page)\nFinal open question: “What is to be done?”\n\nPedagogical proposals\n\nEach student shares one logbook entry (2 min) — collective listening\nMapping ideological profiles: which thinker was most cited? Which position was most often taken?\nFinal debate: “Is economic justice achievable?” — using all acts\nPortfolio submission: exported logbook + self-assessment sheet"
+  },
+  {
+    "objectID": "seances/index.html#assessment",
+    "href": "seances/index.html#assessment",
+    "title": "Sessions",
+    "section": "Assessment",
+    "text": "Assessment\n\n\n\n\n\n\n\n\n\n\n\nComponent\nWeight\nFormat\nCriteria\n\n\n\n\nLogbook (12 entries)\n60%\nWritten text · Submit end of session 5\nAnalytical summary + contextualisation + critical discussion anchored in the national context\n\n\nIndividual presentation\n40%\n10 min + 5 min questions · Session 5 (first hour)\nPresentation of a primary source · Inequality analysis · Link to a course thinker · Personal positioning\n\n\n\n\n\n\n\n\n\n\n\nTip\n\n\n\nFor partner instructors\nThe site is fully modifiable (open .qmd source files). Each act quiz can be adapted to national examples. The diagnostic quiz can serve as a pre-course assessment tool. Contact via the About page."
+  }
+]
