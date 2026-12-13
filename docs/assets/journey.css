@@ -57,3 +57,6 @@ a.depart-card:hover{background:#1B3A6E;}
 .meet-card b{display:block;margin-top:.3rem;}
 .meet-card span{font-size:.82rem;color:#33476A;}
 .stage{scroll-margin-top:140px}
+.stage-level{display:inline-block;font:700 .72rem/1 'Inter',sans-serif;letter-spacing:.07em;text-transform:uppercase;border-radius:999px;padding:.35rem .7rem;margin-bottom:.4rem;}
+.stage-level.story{background:#FFF1C7;color:#6B4A00;border:1px solid #E9C46A;}
+.stage-level.course{background:#DCE8F8;color:#14284B;border:1px solid #1B4F8F;}

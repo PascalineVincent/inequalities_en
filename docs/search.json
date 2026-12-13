@@ -42,11 +42,11 @@
     "text": "How the pieces fit together\n\n\n\nActivity\nPurpose\n\n\n\n\nRead the act with Thomas\nContext and key authors\n\n\nDeepen with the course (inside each act)\nKey ideas, models and authors per chapter\n\n\nCourse quiz\nTest the chapters, earn XP\n\n\nLogbook\nReflective answers\n\n\nDebates\nArgue both sides with the authors\n\n\nData Workshop\nRead Gini and tax series against the ideas of the time\n\n\nGlossary and Models & Formulas\nRevision tools"
   },
   {
-    "objectID": "seances/handouts.html#assessment-in-the-original-course",
-    "href": "seances/handouts.html#assessment-in-the-original-course",
+    "objectID": "seances/handouts.html#assessment",
+    "href": "seances/handouts.html#assessment",
     "title": "Course Map and Handouts",
-    "section": "Assessment in the original course",
-    "text": "Assessment in the original course\nTwo course questions (5 points each) and a 10-point multiple-choice test. The platform activities (XP, quizzes, logbook, debates) are formative; the syllabus proposes optional bonus points for completing them."
+    "section": "Assessment",
+    "text": "Assessment\nThe BIP assessment (individual exam 60%, participation 10%, individual activities 15%, group work 15%) is described on the Course Overview page. Platform activities (quizzes, logbook, debates, progress points, data exercises) are compulsory and count within the 15% of individual activities."
   },
   {
     "objectID": "seances/formules.html",
@@ -56,18 +56,123 @@
     "text": "Every formula below is explained step by step in the matching handout. Use this page as a revision sheet.\n\nAct III–IV · Ricardo / Marx / von Thünen Ch. 6Marx profit rateπ = Pl / (Cf + Cv) = e / (1 + q)e = Pl/Cv, q = Cf/Cv. If e is constant and q rises, π falls.Von ThünenInterest rate = (P − A)/A; natural wage = √((P − a)·a)P production, A wages, a minimum subsistence.Act IV · Marginalism Ch. 7Price elasticityε = (∂Q/Q) / (∂p/p) = (∂Q/∂p)·(p/Q)|ε| &gt; 1 elastic; &lt; 1 inelastic; = 1 unit.Act V · Keynes and IS-LM Ch. 9Multiplierk = 1 / (1 − c)c = 0.8 ⇒ k = 5.Quantity equationMV = pTMoney, velocity, price level, transactions.Mundell triangleFixed rate + free capital + own monetary policy: choose twoGold standard, Bretton Woods, floating, euro.Act V · Samuelson Ch. 10OscillatorY(t) − (c + a)Y(t−1) + aY(t−2) = 0Damped oscillations for realistic c ≈ 0.7–0.85 and a ≈ 0.5–2.Phillips (augmented)π = πe − β(u − u*)Vertical at u* in the long run.DomarΔ(d/Y) = (r − g)·d/Y + sDebt ratio stabilises if g exceeds r.Balassa–Samuelsonp̂ ≈ q̂T − q̂NProductivity growth gap between exposed and sheltered sectors.Solowk̇ = s·f(k) − (δ + n + g)kSteady state: s·f(k*) = (δ + n + g)k*.Act V–VI · Monetarism and DSGE Ch. 11Taylor rulei = 2 + π + 0.5(π − 2) + 0.5ỹTarget inflation 2%.Dynamic ISỹt = Etỹt+1 − (1/σ)(it − Etπt+1 − rn)Euler equation.NK Phillips curveπt = βEtπt+1 + κỹtForward-looking inflation.Augmented Phillipsπt = πte + α(u* − ut)Adaptive expectations.Act VI · Growth and inequality Ch. 12RomerY = f(K, H)H = education level; technical progress internal to the model.Pikettyr &gt; gReturn on capital above growth: wealth concentrates."
   },
   {
-    "objectID": "seances/carte_auteurs.html",
-    "href": "seances/carte_auteurs.html",
-    "title": "Map of Authors",
+    "objectID": "seances/donnees.html",
+    "href": "seances/donnees.html",
+    "title": "Sources and Data",
     "section": "",
-    "text": "Each dot is an author or school, placed by date (left to right) and school of thought (rows). Lines show influence (blue), criticism (red, dashed) and contrast (grey, dotted). Click an author to see ideas, connections and where to read more; click an idea tag to light up everyone who shares it."
+    "text": "All charts in this course are reproducible. This page centralises the sources, direct access links and minimal R code to retrieve the data."
   },
   {
-    "objectID": "seances/carte_auteurs.html#how-to-read-the-map",
-    "href": "seances/carte_auteurs.html#how-to-read-the-map",
-    "title": "Map of Authors",
-    "section": "How to read the map",
-    "text": "How to read the map\n\nRows are schools of thought; a figure sits in the row of the school where the course places them. Some people (Samuelson, Robinson) belong to several conversations: the lines show where.\nInfluence lines are drawn only where the course states or implies a link (teacher and pupil, reception, formalisation, a title that honours another author). Criticism lines mark explicit debates (Say vs Malthus, Pigou vs Keynes, Friedman vs the Phillips curve, Hayek vs Keynes). Contrast lines connect rival approaches that are best read side by side.\nGold dots are the women economists and the women’s-thread figures of the platform. They are present in every period, though often connected through collaboration or editing rather than through the schools.\nUse the idea tags to follow a theme across time, for example Distribution and inequality from Ricardo to Piketty, or Demand and crises from Sismondi to Keynes and HANK.\n\nSee also: Course Map & Handouts · Glossary · Models & Formulas."
+    "objectID": "seances/donnees.html#main-databases",
+    "href": "seances/donnees.html#main-databases",
+    "title": "Sources and Data",
+    "section": "Main databases",
+    "text": "Main databases\n\nGlobal inequalities\n\n\n\n\n\nDatabase\nCovers\nAccess\nStatus\n\n\n\n\nWID.world — World Inequality Database\nIncomes and wealth, 100+ countries, since 1800\nwid.world\nFree\n\n\nOECD — Income Distribution\nGini, deciles, OECD countries, since 1980\nstats.oecd.org\nFree\n\n\nOur World in Data — Inequality\nPedagogical synthesis, ready-to-use charts\nourworldindata.org/income-inequality\nFree\n\n\nMilanovic, Lindert & Williamson (2011)\nHistorical Gini pre-industrial (–100 → 1870)\nVia NBER article\nEstimated\n\n\nSlave Voyages Database\nAtlantic trade, 1500–1875\nslavevoyages.org\nFree\n\n\n\n\n\nData by act\n\n\n\n\n\n\n\n\n\n\n\nAct\nKey data\nSource\nNote\n\n\n\n\nI — Antiquity\nGini for Athens, Rome, Egypt\nMilanovic & al. (2011)\nEstimates with wide confidence intervals\n\n\nII — Middle Ages\nEuropean Gini before/after Black Death\nMilanovic & al. (2011)\nDemographic shock well documented\n\n\nIII — Renaissance\nEuropean Gini 1500–1800, Atlantic trade\nWID.world + Slave Voyages\nColonial data often absent from standard series\n\n\nIV — 19th century\nGini UK, France, USA 1800–1910\nWID.world\nLong series available\n\n\nV — 20th century\nGini + top marginal tax rate 1910–2010\nWID.world + OECD tax data\nMarginal rates: IRS source (USA)\n\n\nVI — 21st century\nElephant curve 1988–2008\nMilanovic (2016), reproduced in WID\nGlobal income percentiles"
+  },
+  {
+    "objectID": "seances/donnees.html#reproducing-the-charts-in-r",
+    "href": "seances/donnees.html#reproducing-the-charts-in-r",
+    "title": "Sources and Data",
+    "section": "Reproducing the charts in R",
+    "text": "Reproducing the charts in R\nRequired packages:\n\n  tidyverse\n  plotly\n  scales\n  tibble\n  ggplot2\n\nInstall in one line:\ninstall.packages(c(\"tidyverse\", \"plotly\", \"scales\"))\nRetrieve WID data directly in R (using the wid package):\n# install.packages(\"wid\")\nlibrary(wid)\n\n# Share of national income held by top 1%, France, 1900-2022\nfrance_top1 &lt;- download_wid(\n  indicators = \"sptinc\",   # share of pre-tax income\n  areas      = \"FR\",\n  perc       = \"p99p100\",  # top 1%\n  years      = 1900:2022\n)\n\n# Compare several countries\ncompare &lt;- download_wid(\n  indicators = \"sptinc\",\n  areas      = c(\"FR\", \"US\", \"DE\", \"SE\"),\n  perc       = \"p99p100\",\n  years      = 1980:2022\n)"
+  },
+  {
+    "objectID": "seances/donnees.html#historical-data-pre-industrial-gini",
+    "href": "seances/donnees.html#historical-data-pre-industrial-gini",
+    "title": "Sources and Data",
+    "section": "Historical data (pre-industrial Gini)",
+    "text": "Historical data (pre-industrial Gini)\nData from Acts I to III rely on estimates with wide uncertainty intervals. It is pedagogically important to make this clear to students.\n# Data used in Acts I and II charts\n# Source: Milanovic, Lindert & Williamson (2011), Journal of Economic History\ngini_ancient &lt;- tibble::tribble(\n  ~society,              ~gini, ~year, ~uncertainty,\n  \"Classical Athens\",    0.42,  -400,  0.06,\n  \"Republican Rome\",     0.43,  -100,  0.05,\n  \"Imperial Rome\",       0.49,   100,  0.07,\n  \"Europe before Plague\",0.44,  1300,  0.04,\n  \"Europe after Plague\", 0.38,  1370,  0.04,\n  \"Europe, 1500\",        0.41,  1500,  0.04\n)\n\n\n\n\n\n\nImportant\n\n\n\nOn historical estimates\nAncient and medieval Gini figures are estimates constructed from fiscal sources, wills, land registers and wage archives — often fragmentary and biased toward elites. Milanovic himself indicates confidence intervals of ±0.04 to ±0.08. These figures are orders of magnitude, not precise measurements."
+  },
+  {
+    "objectID": "seances/donnees.html#primary-source-bibliography",
+    "href": "seances/donnees.html#primary-source-bibliography",
+    "title": "Sources and Data",
+    "section": "Primary source bibliography",
+    "text": "Primary source bibliography\nMilanovic B., Lindert P.H., Williamson J.G. (2011). Pre-Industrial Inequality. The Economic Journal, 121(551), 255–272.\nPiketty T. (2014). Capital in the Twenty-First Century. Harvard University Press. — Data available at piketty.pse.ens.fr\nGoldin C. (2023). Gender and the Labor Market. Nobel Prize Lecture. — nobelprize.org\nMilanovic B. (2016). Global Inequality: A New Approach for the Age of Globalization. Harvard University Press. — Elephant curve data at branko2f7.wordpress.com"
+  },
+  {
+    "objectID": "seances/apercu.html",
+    "href": "seances/apercu.html",
+    "title": "Course Overview",
+    "section": "",
+    "text": "The six acts tell the story of how inequality has been justified, contested, measured and transformed. They sit inside a wider course: the history of economic thought, from ancient and medieval ideas to today’s debates. This page shows how the two fit together."
+  },
+  {
+    "objectID": "seances/apercu.html#about-the-programme",
+    "href": "seances/apercu.html#about-the-programme",
+    "title": "Course Overview",
+    "section": "About the programme",
+    "text": "About the programme\nThis Blended Intensive Programme (BIP) explores the history of economic thought, from Antiquity to the present day: the evolution of economic ideas, theories and schools, and their relationship with the historical, institutional, political, social and cultural contexts in which they emerged.\nIt combines several months of autonomous and guided online learning on this platform with an intensive on-campus week (8 to 12 March 2027). Morning lectures and seminars are paired with afternoon visits to museums, historical sites and cultural institutions, which are an integral part of the course: they show how economic systems are connected to culture, ideas, social structures and material heritage. One day is devoted to women in economics and the history of economic thought. Throughout, inequality is the cross-cutting theme.\nEconomics studies how societies organise production, work, money, exchange, technology, transfers, taxation and consumption. Economic thought did not begin with Adam Smith: it grows out of empires, trade routes, religions and colonial economies far beyond Europe."
+  },
+  {
+    "objectID": "seances/apercu.html#course-objectives",
+    "href": "seances/apercu.html#course-objectives",
+    "title": "Course Overview",
+    "section": "Course objectives",
+    "text": "Course objectives\nBy the end of the programme you will be able to:\n\nunderstand the historical evolution of economic thought and identify the main schools, theories and thinkers from Antiquity to today;\nanalyse economic ideas in their historical, institutional, political, social and cultural contexts;\ncompare approaches to economic organisation, production, exchange, distribution, inequality and the role of institutions;\nrecognise the links between economic transformations, cultural heritage, intellectual movements and social change;\nexplore and assess the contributions of women economists, and the factors that shaped their visibility and recognition;\napply historical economic concepts and theories to contemporary economic and social challenges;\ndevelop critical thinking, independent learning, intercultural communication and collaborative skills;\nrelate economic ideas to historical transformations, institutions, public policies and changes in production, trade and labour;\nanalyse selected texts, arguments, data and case studies, and identify their implications and limits;\nevaluate how economic theories explain inequality, growth, distribution, markets and the state;\nidentify perspectives that are under-represented in conventional accounts of the discipline;\ncommunicate an evidence-based argument in English, contribute to discussion and collaborate in an international group."
+  },
+  {
+    "objectID": "seances/apercu.html#two-levels-in-every-act",
+    "href": "seances/apercu.html#two-levels-in-every-act",
+    "title": "Course Overview",
+    "section": "Two levels in every act",
+    "text": "Two levels in every act\n\n\n\n\n\n\n\n\nLevel\nWhat you find\nWhere\n\n\n\n\nThe inequality storyline\nThomas, the ideas of the time, data, the dilemma, the logbook\nArrival, Ideas, Data, Dilemma, Logbook\n\n\nThe economic thought course\nSchools, concepts, models, methods, texts and readings\nGo deeper, Quiz, Course Map"
+  },
+  {
+    "objectID": "seances/apercu.html#twelve-chapters-six-acts",
+    "href": "seances/apercu.html#twelve-chapters-six-acts",
+    "title": "Course Overview",
+    "section": "Twelve chapters, six acts",
+    "text": "Twelve chapters, six acts\nThe six chronological acts are the narrative of the platform; the twelve chapters give the detailed disciplinary structure. Handouts are on the Course Map and Handouts page.\n\n\n\n\n\n\n\n\nAct\nChapters\nContent\n\n\n\n\nI. Antiquity\n1 (ancient section)\nEconomic life, household management, slavery, exchange, money, early reflections on justice and hierarchy\n\n\nII. Middle Ages\n1 (medieval section)\nScholastic thought, just price, usury, money, trade, institutions and social order\n\n\nIII. Renaissance and political economy\n2, 3, 4\nBullionism and mercantilism (Spain, Portugal, Britain, the Netherlands, Italy); the Enlightenment: Physiocrats, Italian and Scottish Enlightenment; the classical economists (Smith, Ricardo, the labour theory of value)\n\n\nIV. 19th century\n5, 6, 7, 8\nMalthus, Mill, Say, the German Historical School; Marx and socialism; marginalism; the rise of the neoclassicals\n\n\nV. 20th century\n9, 10\nKeynesian economics; Samuelson and the neoclassical synthesis, macroeconomic thought, welfare institutions and regulation\n\n\nVI. 21st century\n11, 12\nMonetarism and new classical macroeconomics; the state of economics today and women economists: methods, globalisation, inequality, diversity of the discipline"
+  },
+  {
+    "objectID": "seances/apercu.html#three-threads-across-the-acts",
+    "href": "seances/apercu.html#three-threads-across-the-acts",
+    "title": "Course Overview",
+    "section": "Three threads across the acts",
+    "text": "Three threads across the acts\n\nMoney, value and marketsStates, trade and economic policyWomen, work and the environment\n\n\nMoney as convention; use value and exchange value; the just price; usury and credit; the quantity theory of money; inflation; monetary systems and policy. Acts I, II, III, V, VI. Ask at each stop: what is money here, and who controls it?\n\n\nMercantilism and the trade balance; industrial policy; free trade against protection; Say’s law; the gains from trade and who receives them (Heckscher–Ohlin, Stolper–Samuelson). Acts III, V, VI. Ask: who gains from trade, and who loses?\n\n\nWomen’s networks and collectives, from the Langham Place Group to the Fabian Women’s Group; research, translation, popularisation and social reform; then the limits of growth and the commons, with Rachel Carson, Carolyn Merchant, Elinor Ostrom, Bina Agarwal and Kate Raworth. Acts III–VI. See the Women’s Thread."
+  },
+  {
+    "objectID": "seances/apercu.html#how-economists-changed-their-methods",
+    "href": "seances/apercu.html#how-economists-changed-their-methods",
+    "title": "Course Overview",
+    "section": "How economists changed their methods",
+    "text": "How economists changed their methods\nEach school answers with its own tools. Keep an eye out for these turning points in Acts IV to VI:\n\nfrom classes to the individual;\nfrom labour value to marginal utility;\nfrom historical reasoning to mathematical models, then to econometrics and causal methods;\nfrom adaptive to rational expectations, and the criticisms of each.\n\nA question to carry through the acts: why did economists change the way they build explanations?"
+  },
+  {
+    "objectID": "seances/apercu.html#activity-from-theory-to-evidence",
+    "href": "seances/apercu.html#activity-from-theory-to-evidence",
+    "title": "Course Overview",
+    "section": "Activity: From theory to evidence",
+    "text": "Activity: From theory to evidence\n\n\n\n\n\n\nNoteGroup presentation, 8–10 minutes, groups of 3–4\n\n\n\nChoose one idea from a chapter. Show how an economic change transformed society, or how society transformed the economy, using two concrete pieces of evidence: a film, book, painting, comic, piece of music, building, factory or personal observation.\n\n\nCriteria to prepare for:\n\n\n\n\n\n\n\nCriterion\nQuestion to answer\n\n\n\n\nThe idea\nIs the chosen idea from the course clear and correctly explained?\n\n\nThe context\nDo you place it in its period and place?\n\n\nThe evidence\nAre the two sources relevant, and analysed rather than just shown?\n\n\nThe link\nDoes the argument connect economy and society in both directions?\n\n\nDelivery\nClear, within time, shared between members?"
+  },
+  {
+    "objectID": "seances/apercu.html#assessment",
+    "href": "seances/apercu.html#assessment",
+    "title": "Course Overview",
+    "section": "Assessment",
+    "text": "Assessment\n\n\n\n\n\n\n\n\nComponent\nWeight\nFormat and criteria\n\n\n\n\nIndividual assessment\n60%\nOnline multiple-choice questionnaires on key concepts, the development of schools of thought and international perspectives\n\n\nWebinars and online forums\n10%\nActive, constructive participation online and on campus; quality of questions and contributions, engagement with peers\n\n\nIndividual activities\n15%\nShort text analyses, case studies, worksheets or reflective summaries: accurate understanding, contextualisation, use of evidence\n\n\nGroup work\n15%\nCollaborative presentation: quality of argument, concepts and evidence, international comparison, teamwork, clarity\n\n\n\nConditions. Attendance at the required online and on-campus sessions is compulsory. The pass mark is 10/20. Deadlines are communicated on the platform and during the on-campus week. The platform’s formative activities (quizzes, logbook entries, debates, progress points and data exercises) are compulsory and count within the 15% of individual activities."
+  },
+  {
+    "objectID": "seances/apercu.html#how-the-course-runs",
+    "href": "seances/apercu.html#how-the-course-runs",
+    "title": "Course Overview",
+    "section": "How the course runs",
+    "text": "How the course runs\nOnline phase. Explore the six acts and twelve chapters on this platform; use handouts, readings, the map of authors, glossary, models and formulas, the Women’s Thread, and data and sources; complete quizzes, self-assessment and discussion prompts; do the preparatory tasks that feed the on-campus discussions.\nOn-campus week (8 to 12 March 2027). Morning lectures and seminars; afternoon visits to museums, historical sites and cultural institutions; a thematic day on women in economics; workshops, debates, source analysis, data activities and group work.\nThe platform supports, but does not replace, lecturer-led teaching and assessed work."
+  },
+  {
+    "objectID": "seances/apercu.html#where-to-find-the-course-texts",
+    "href": "seances/apercu.html#where-to-find-the-course-texts",
+    "title": "Course Overview",
+    "section": "Where to find the course texts",
+    "text": "Where to find the course texts\nEach chapter’s handout (with its reading list) can be downloaded from Course Map and Handouts. The full bibliography of the common course is in the syllabus."
+  },
+  {
+    "objectID": "seances/apercu.html#main-references",
+    "href": "seances/apercu.html#main-references",
+    "title": "Course Overview",
+    "section": "Main references",
+    "text": "Main references\n\nAllen, R.C. (2011). Global Economic History: A Very Short Introduction.\nBackhaus, J.G. (Ed.) (2012). Handbook of the History of Economic Thought. Springer.\nBrasseul, J. (2016). Petite histoire des faits économiques. Des origines à nos jours. Armand Colin.\nDaniel, J.M. (2023). Histoire de l’économie mondiale. Des chasseurs-cueilleurs aux cybertravailleurs. Texto.\nDelaplace, G.; Lavialle, C. (2008). Histoire vivante de la pensée économique : des crises des hommes. Pearson.\nGoodwin, M. (2019). Economix (comic).\nKuiper, E. (2022). A Herstory of Economics. Polity.\nHeilbroner, R.L. (2001). The Worldly Philosophers (French edition: Les grands économistes, Points).\nMedema, S.G.; Samuels, W.J. (1998). A History of Economic Thought: The LSE Lectures. Princeton University Press.\nPersson, K.G.; Sharp, P. (2015). An Economic History of Europe. Cambridge University Press.\nRoncaglia, A. (2017). A Brief History of Economic Thought. Cambridge University Press.\nSandmo, A. (2011). Economics Evolving: A History of Economic Thought. Princeton University Press.\nZamagni, V. (2017). An Economic History of Europe since 1700.\n\nMultimedia. Classiques des sciences sociales · Capitalisme (ARTE) · Cité de l’économie: interactive fresco"
   },
   {
     "objectID": "interactif/quiz_diagnostic.html",
@@ -144,7 +249,21 @@
     "href": "fil_femmes.html#figures-by-act",
     "title": "Women’s Thread",
     "section": "Figures by act",
-    "text": "Figures by act\n\n\n\n\n\n\n\n\n\nAct\nFigure\nContribution\nWhat was suppressed\n\n\n\n\nI\nAspasia of Miletus (~470–400 BCE)\nRhetoric, political influence in Athens\nExcluded from citizenship despite her central role\n\n\nII\nHildegard of Bingen (1098–1179)\nNaturalist, theologian, composer\nAutonomy conditioned by male ecclesiastical authority\n\n\nIII\nLouise Labé (1524–1566)\nPoet, figure of merchant freedom\nLiberty purchased through paternal wealth\n\n\nIII\nMary Wollstonecraft (1759–1797)\nVindication of the Rights of Woman (1792)\nIgnored for a century\n\n\nIV\nRosa Luxemburg (1871–1919)\nThe Accumulation of Capital (1913)\nAssassinated, marginalised in Marxist orthodoxy\n\n\nIV\nBeatrice Potter Webb (1858–1943)\nCo-founder of the LSE, fieldwork on workers\nRarely cited in histories of thought\n\n\nV\nJoan Robinson (1903–1983)\nImperfect competition, Cambridge Circus\nExpected Nobel, never received\n\n\nVI\nElinor Ostrom (Nobel 2009)\nThe commons — neither market nor state\nFirst Nobel to a woman, 40 years after the prize was created\n\n\nVI\nEsther Duflo (Nobel 2019)\nExperimental method and poverty\nOften cited alongside her co-author Banerjee, rarely alone\n\n\nVI\nClaudia Goldin (Nobel 2023)\nFemale participation and child penalty\nWork on care economy still little integrated"
+    "text": "Figures by act\n\n\n\n\n\n\n\n\n\nAct\nFigure\nContribution\nWhat was suppressed\n\n\n\n\nI\nAspasia of Miletus (~470–400 BCE)\nRhetoric, political influence in Athens\nExcluded from citizenship despite her central role\n\n\nII\nHildegard of Bingen (1098–1179)\nNaturalist, theologian, composer\nAutonomy conditioned by male ecclesiastical authority\n\n\nIII\nLouise Labé (1524–1566)\nPoet, figure of merchant freedom\nLiberty purchased through paternal wealth\n\n\nIII\nMary Wollstonecraft (1759–1797)\nVindication of the Rights of Woman (1792)\nIgnored for a century\n\n\nIV\nRosa Luxemburg (1871–1919)\nThe Accumulation of Capital (1913)\nAssassinated, marginalised in Marxist orthodoxy\n\n\nIV\nBeatrice Potter Webb (1858–1943)\nCo-founder of the LSE, fieldwork on workers\nRarely cited in histories of thought\n\n\nIV\nHarriet Martineau (1802–1876) and Jane Marcet (1769–1858)\nPopularised political economy for wide audiences (Illustrations of Political Economy; Conversations on Political Economy)\nPopularisation was long treated as a lesser form of contribution\n\n\nV\nRachel Carson (1907–1964)\nSilent Spring (1962): the limits of nature as a free resource\nSeen as a biologist and not as a contributor to economic thought\n\n\nV\nJoan Robinson (1903–1983)\nImperfect competition, Cambridge Circus\nExpected Nobel, never received\n\n\nVI\nElinor Ostrom (Nobel 2009)\nThe commons — neither market nor state\nFirst Nobel to a woman, 40 years after the prize was created\n\n\nVI\nEsther Duflo (Nobel 2019)\nExperimental method and poverty\nOften cited alongside her co-author Banerjee, rarely alone\n\n\nVI\nBina Agarwal, Carolyn Merchant, Kate Raworth\nGender and common resources; nature and the history of science; the “doughnut” of social and planetary limits\nEnvironmental and care questions sat outside the core of the discipline\n\n\nVI\nClaudia Goldin (Nobel 2023)\nFemale participation and child penalty\nWork on care economy still little integrated"
+  },
+  {
+    "objectID": "fil_femmes.html#networks-and-collectives",
+    "href": "fil_femmes.html#networks-and-collectives",
+    "title": "Women’s Thread",
+    "section": "Networks and collectives",
+    "text": "Networks and collectives\nContributions were often collective. The Langham Place Group (London, from the late 1850s) campaigned on women’s education, paid work and property rights and published the English Woman’s Journal. The Fabian Women’s Group (1908) studied motherhood, women’s work and wages."
+  },
+  {
+    "objectID": "fil_femmes.html#forms-of-contribution-that-are-easy-to-miss",
+    "href": "fil_femmes.html#forms-of-contribution-that-are-easy-to-miss",
+    "title": "Women’s Thread",
+    "section": "Forms of contribution that are easy to miss",
+    "text": "Forms of contribution that are easy to miss\n\n\n\n\n\n\n\nForm\nExample in this thread\n\n\n\n\nPopularisation\nMarcet, Martineau\n\n\nTranslation and editing\nMany women whose work made others’ texts accessible\n\n\nEmpirical research and surveys\nBeatrice Webb’s fieldwork on workers\n\n\nSocial reform and campaigning\nLangham Place Group, Fabian Women’s Group\n\n\nStatistics and institutional work\nResearch and teaching posts, often unpaid or junior\n\n\nCommons, environment and care\nCarson, Ostrom, Agarwal, Merchant, Raworth"
   },
   {
     "objectID": "fil_femmes.html#closing-question",
@@ -599,7 +718,7 @@
     "href": "index.html",
     "title": "From Aristotle to Piketty —why inequalities persist",
     "section": "",
-    "text": "Economic History · 25 Centuries · Interactive Course\n      From Aristotle to Piketty —why inequalities persist\n      Travel through 25 centuries with Thomas, a time traveller who needs your help. Each act is a stop on his journey, with data, thinkers, a dilemma, a quiz and a logbook.\n      \n        🎯 Start with the diagnostic\n        Meet Thomas →\n      \n    \n    \n      ThomasHi, I am Thomas. My chronometer is stuck on one question: why do inequalities persist? Will you travel with me through six stops?\n    \n  \n\n\n\n  6Acts\n  18Quizzes\n  12Logbook entries\n  5Levels\n\n\n\n\n\n  The journey\n  The 6 Acts\n\n\n  🏛️Act I350 BCE → 500 CEInequality as Natural OrderAristotle · Plato\n  ⛪Act II500 → 1400Sacred InequalityThomas Aquinas · Ibn Khaldun\n  🔭Act III1400 → 1800Inequality as ProgressSmith · Rousseau · Locke\n  🏭Act IV1800 → 1910Conflictual InequalityMarx · Ricardo · Malthus\n  📊Act V1910 → 1980Regulated InequalityKeynes · Piketty\n  🌐Act VI1980 → todayMeasured & Overflowing InequalityMilanovic · Goldin\n\n\n\n  Go further\n  Activities\n\n\n  🎯Global Quiz15 questions across all 6 acts · +195 XP\n  🔍Inequality DetectiveIdentify an epoch from clues · +25 XP\n  ⚖️Structured Debates3 debates with argued positions · +12 XP each\n  📊Data WorkshopGini, Kuznets, r &gt; g — read and critique · +15 XP"
+    "text": "Economic History · 25 Centuries · Interactive Course\n      From Aristotle to Piketty —why inequalities persist\n      Travel through 25 centuries with Thomas, a time traveller who needs your help. Each act is a stop on his journey, with data, thinkers, a dilemma, a quiz and a logbook.\n      \n        🎯 Start with the diagnostic\n        Meet Thomas →\n        Course overview →\n      \n    \n    \n      ThomasHi, I am Thomas. My chronometer is stuck on one question: why do inequalities persist? Will you travel with me through six stops?\n    \n  \n\n\n\n  6Acts\n  18Quizzes\n  12Logbook entries\n  5Levels\n\n\n\n  What you will learn\n  The history of economic thought from Antiquity to today, with inequality as the thread. By the end you will be able to:\n  \n    Follow how economic thought evolved and name its main schools and thinkers\n    Analyse authors in their historical, institutional and social context\n    Link theories to economic transformations: production, trade, work\n    Think critically about models, methods and the claims of each school\n    See the contributions of women economists that histories overlook\n  \n  Full objectives, structure and assessment →\n\n\n\n\n\n  The journey\n  The 6 Acts\n\n\n  🏛️Act I350 BCE → 500 CEInequality as Natural OrderAristotle · Plato\n  ⛪Act II500 → 1400Sacred InequalityThomas Aquinas · Ibn Khaldun\n  🔭Act III1400 → 1800Inequality as ProgressSmith · Rousseau · Locke\n  🏭Act IV1800 → 1910Conflictual InequalityMarx · Ricardo · Malthus\n  📊Act V1910 → 1980Regulated InequalityKeynes · Piketty\n  🌐Act VI1980 → todayMeasured & Overflowing InequalityMilanovic · Goldin\n\n\n\n  Go further\n  Activities\n\n\n  🎯Global Quiz15 questions across all 6 acts · +195 XP\n  🔍Inequality DetectiveIdentify an epoch from clues · +25 XP\n  ⚖️Structured Debates3 debates with argued positions · +12 XP each\n  📊Data WorkshopGini, Kuznets, r &gt; g — read and critique · +15 XP"
   },
   {
     "objectID": "interactif/debats.html",
@@ -669,7 +788,7 @@
     "href": "journal/index.html#entries-by-act",
     "title": "Logbook",
     "section": "Entries by act",
-    "text": "Entries by act\n\nEntry I — Antiquity (350 BCE)\nThomas is in Athens. He meets Aristotle in the agora and observes the slaves.\nGuided questions: Act I — Question 1: perception of inequality → Act I — Question 2: the data and Gini →\n\n\n\nEntry II — Middle Ages (Paris, 1349)\nThomas arrives in a Paris ravaged by the Black Death. He observes the reversal of the balance of power.\nGuided questions: Act II — Question 1: the Plague as laboratory → Act II — Question 2: sacred vs natural inequality →\n\n\n\nEntry III — Renaissance (Lyon, 1555)\nThomas attends the Lyon fair. He meets a merchant who speaks of the invisible hand before Adam Smith.\nGuided questions: Act III — Question 1: trade and inequalities → Act III — Question 2: progress and inequality →\n\n\n\nEntry IV — 19th Century (Manchester, 1848)\nThomas visits a spinning mill. He reads the Communist Manifesto, just published.\nGuided questions: Act IV — Question 1: labour and capital → Act IV — Question 2: 19th century thinkers →\n\n\n\nEntry V — 20th Century (New York, October 1929)\nThomas is on Wall Street on the day of the Crash. He understands the Glorious Thirty are not far off.\nGuided questions: Act V — Question 1: crisis and redistribution → Act V — Question 2: Piketty and r &gt; g →\n\n\n\nEntry VI — 21st Century (San Francisco, 2026)\nThomas returns to the present. He looks at the homeless outside Big Tech headquarters.\nGuided questions: Act VI — Question 1: contemporary inequalities → Act VI — Question 2: what is to be done? →"
+    "text": "Entries by act\n\nEntry I — Antiquity (350 BCE)\nCourse link: Chapter 1 (ancient section), see Course Map.\nThomas is in Athens. He meets Aristotle in the agora and observes the slaves.\nGuided questions: Act I — Question 1: perception of inequality → Act I — Question 2: the data and Gini →\n\n\n\nEntry II — Middle Ages (Paris, 1349)\nCourse link: Chapter 1 (medieval section), see Course Map.\nThomas arrives in a Paris ravaged by the Black Death. He observes the reversal of the balance of power.\nGuided questions: Act II — Question 1: the Plague as laboratory → Act II — Question 2: sacred vs natural inequality →\n\n\n\nEntry III — Renaissance (Lyon, 1555)\nCourse link: Chapters 2, 3 and 4, see Course Map.\nThomas attends the Lyon fair. He meets a merchant who speaks of the invisible hand before Adam Smith.\nGuided questions: Act III — Question 1: trade and inequalities → Act III — Question 2: progress and inequality →\n\n\n\nEntry IV — 19th Century (Manchester, 1848)\nCourse link: Chapters 5, 6, 7 and 8, see Course Map.\nThomas visits a spinning mill. He reads the Communist Manifesto, just published.\nGuided questions: Act IV — Question 1: labour and capital → Act IV — Question 2: 19th century thinkers →\n\n\n\nEntry V — 20th Century (New York, October 1929)\nCourse link: Chapters 9 and 10, see Course Map.\nThomas is on Wall Street on the day of the Crash. He understands the Glorious Thirty are not far off.\nGuided questions: Act V — Question 1: crisis and redistribution → Act V — Question 2: Piketty and r &gt; g →\n\n\n\nEntry VI — 21st Century (San Francisco, 2026)\nCourse link: Chapters 11 and 12, see Course Map.\nThomas returns to the present. He looks at the homeless outside Big Tech headquarters.\nGuided questions: Act VI — Question 1: contemporary inequalities → Act VI — Question 2: what is to be done? →"
   },
   {
     "objectID": "journal/index.html#export-your-logbook",
@@ -679,39 +798,25 @@
     "text": "Export your logbook\n\n  \n    Click to generate a compiled text of all your entries, which you can copy into a Word or Google Docs document.\n  \n  \n    📋 Compile and copy my logbook"
   },
   {
-    "objectID": "seances/donnees.html",
-    "href": "seances/donnees.html",
-    "title": "Sources and Data",
+    "objectID": "seances/carte_auteurs.html",
+    "href": "seances/carte_auteurs.html",
+    "title": "Map of Authors",
     "section": "",
-    "text": "All charts in this course are reproducible. This page centralises the sources, direct access links and minimal R code to retrieve the data."
+    "text": "Each dot is an author or school, placed by date (left to right) and school of thought (rows). Lines show influence (blue), criticism (red, dashed) and contrast (grey, dotted). Click an author to see ideas, connections and where to read more; click an idea tag to light up everyone who shares it."
   },
   {
-    "objectID": "seances/donnees.html#main-databases",
-    "href": "seances/donnees.html#main-databases",
-    "title": "Sources and Data",
-    "section": "Main databases",
-    "text": "Main databases\n\nGlobal inequalities\n\n\n\n\n\nDatabase\nCovers\nAccess\nStatus\n\n\n\n\nWID.world — World Inequality Database\nIncomes and wealth, 100+ countries, since 1800\nwid.world\nFree\n\n\nOECD — Income Distribution\nGini, deciles, OECD countries, since 1980\nstats.oecd.org\nFree\n\n\nOur World in Data — Inequality\nPedagogical synthesis, ready-to-use charts\nourworldindata.org/income-inequality\nFree\n\n\nMilanovic, Lindert & Williamson (2011)\nHistorical Gini pre-industrial (–100 → 1870)\nVia NBER article\nEstimated\n\n\nSlave Voyages Database\nAtlantic trade, 1500–1875\nslavevoyages.org\nFree\n\n\n\n\n\nData by act\n\n\n\n\n\n\n\n\n\n\n\nAct\nKey data\nSource\nNote\n\n\n\n\nI — Antiquity\nGini for Athens, Rome, Egypt\nMilanovic & al. (2011)\nEstimates with wide confidence intervals\n\n\nII — Middle Ages\nEuropean Gini before/after Black Death\nMilanovic & al. (2011)\nDemographic shock well documented\n\n\nIII — Renaissance\nEuropean Gini 1500–1800, Atlantic trade\nWID.world + Slave Voyages\nColonial data often absent from standard series\n\n\nIV — 19th century\nGini UK, France, USA 1800–1910\nWID.world\nLong series available\n\n\nV — 20th century\nGini + top marginal tax rate 1910–2010\nWID.world + OECD tax data\nMarginal rates: IRS source (USA)\n\n\nVI — 21st century\nElephant curve 1988–2008\nMilanovic (2016), reproduced in WID\nGlobal income percentiles"
+    "objectID": "seances/carte_auteurs.html#how-to-read-the-map",
+    "href": "seances/carte_auteurs.html#how-to-read-the-map",
+    "title": "Map of Authors",
+    "section": "How to read the map",
+    "text": "How to read the map\n\nRows are schools of thought; a figure sits in the row of the school where the course places them. Some people (Samuelson, Robinson) belong to several conversations: the lines show where.\nInfluence lines are drawn only where the course states or implies a link (teacher and pupil, reception, formalisation, a title that honours another author). Criticism lines mark explicit debates (Say vs Malthus, Pigou vs Keynes, Friedman vs the Phillips curve, Hayek vs Keynes). Contrast lines connect rival approaches that are best read side by side.\nGold dots are the women economists and the women’s-thread figures of the platform. They are present in every period, though often connected through collaboration or editing rather than through the schools.\nUse the idea tags to follow a theme across time, for example Distribution and inequality from Ricardo to Piketty, or Demand and crises from Sismondi to Keynes and HANK.\n\nSee also: Course Map & Handouts · Glossary · Models & Formulas."
   },
   {
-    "objectID": "seances/donnees.html#reproducing-the-charts-in-r",
-    "href": "seances/donnees.html#reproducing-the-charts-in-r",
-    "title": "Sources and Data",
-    "section": "Reproducing the charts in R",
-    "text": "Reproducing the charts in R\nRequired packages:\n\n  tidyverse\n  plotly\n  scales\n  tibble\n  ggplot2\n\nInstall in one line:\ninstall.packages(c(\"tidyverse\", \"plotly\", \"scales\"))\nRetrieve WID data directly in R (using the wid package):\n# install.packages(\"wid\")\nlibrary(wid)\n\n# Share of national income held by top 1%, France, 1900-2022\nfrance_top1 &lt;- download_wid(\n  indicators = \"sptinc\",   # share of pre-tax income\n  areas      = \"FR\",\n  perc       = \"p99p100\",  # top 1%\n  years      = 1900:2022\n)\n\n# Compare several countries\ncompare &lt;- download_wid(\n  indicators = \"sptinc\",\n  areas      = c(\"FR\", \"US\", \"DE\", \"SE\"),\n  perc       = \"p99p100\",\n  years      = 1980:2022\n)"
-  },
-  {
-    "objectID": "seances/donnees.html#historical-data-pre-industrial-gini",
-    "href": "seances/donnees.html#historical-data-pre-industrial-gini",
-    "title": "Sources and Data",
-    "section": "Historical data (pre-industrial Gini)",
-    "text": "Historical data (pre-industrial Gini)\nData from Acts I to III rely on estimates with wide uncertainty intervals. It is pedagogically important to make this clear to students.\n# Data used in Acts I and II charts\n# Source: Milanovic, Lindert & Williamson (2011), Journal of Economic History\ngini_ancient &lt;- tibble::tribble(\n  ~society,              ~gini, ~year, ~uncertainty,\n  \"Classical Athens\",    0.42,  -400,  0.06,\n  \"Republican Rome\",     0.43,  -100,  0.05,\n  \"Imperial Rome\",       0.49,   100,  0.07,\n  \"Europe before Plague\",0.44,  1300,  0.04,\n  \"Europe after Plague\", 0.38,  1370,  0.04,\n  \"Europe, 1500\",        0.41,  1500,  0.04\n)\n\n\n\n\n\n\nImportant\n\n\n\nOn historical estimates\nAncient and medieval Gini figures are estimates constructed from fiscal sources, wills, land registers and wage archives — often fragmentary and biased toward elites. Milanovic himself indicates confidence intervals of ±0.04 to ±0.08. These figures are orders of magnitude, not precise measurements."
-  },
-  {
-    "objectID": "seances/donnees.html#primary-source-bibliography",
-    "href": "seances/donnees.html#primary-source-bibliography",
-    "title": "Sources and Data",
-    "section": "Primary source bibliography",
-    "text": "Primary source bibliography\nMilanovic B., Lindert P.H., Williamson J.G. (2011). Pre-Industrial Inequality. The Economic Journal, 121(551), 255–272.\nPiketty T. (2014). Capital in the Twenty-First Century. Harvard University Press. — Data available at piketty.pse.ens.fr\nGoldin C. (2023). Gender and the Labor Market. Nobel Prize Lecture. — nobelprize.org\nMilanovic B. (2016). Global Inequality: A New Approach for the Age of Globalization. Harvard University Press. — Elephant curve data at branko2f7.wordpress.com"
+    "objectID": "seances/fils.html",
+    "href": "seances/fils.html",
+    "title": "Threads Across the Acts",
+    "section": "",
+    "text": "Read vertically, each act is a stop on Thomas’s journey. Read horizontally, each thread shows how one question changes from act to act. The matching boxes are in Go deeper of every act.\n\n\n\n\n\n\n\n\n\n\n\n\n\nThread\nI. Antiquity\nII. Middle Ages\nIII. Renaissance\nIV. 19th century\nV. 20th century\nVI. Today\n\n\n\n\nMoney, value and markets\nMoney as convention; use and exchange value\nJust price, usury, Oresme\nBodin, price revolution, net product\nLabour value, then marginal utility; Say’s law\nLiquidity preference; Bretton Woods; Friedman\nRational expectations; rules and targets; 2008\n\n\nStates, trade and policy\nHousehold and polis\nGuilds, fairs, Mediterranean trade\nMercantilism, trade balance\nComparative advantage, List, Corn Laws\nProtection and Bretton Woods; HOS and Stolper–Samuelson\nGlobalisation; the elephant curve\n\n\nMethod\nMoral and philosophical reasoning\nScholastic argument\nPolitical arithmetic, Tableau économique\nClasses to the individual; models\nIS-LM, national accounts, econometrics\nCausal methods, trials, behaviour\n\n\nA wider world\nRiver-valley empires\nMediterranean, Ibn Khaldun\nAtlantic, silver, plantations\nEmpires, cotton, railways\nDecolonisation, development\nChina, India, centre and periphery\n\n\nWomen, work and the environment\nAspasia; household work\nHildegard; Christine de Pizan\nLabé; Wollstonecraft\nMartineau; Langham Place; Webb; Luxemburg\nRobinson; Fabian Women’s Group; Carson\nOstrom; Agarwal; Merchant; Raworth; Duflo; Goldin\n\n\n\nUse the Course Overview for objectives and assessment, the Map of Authors for the thinkers, and the Women’s Thread for the full list of figures and collectives."
   },
   {
     "objectID": "seances/glossaire.html",
