@@ -1,0 +1,18 @@
+---
+title: "Threads Across the Acts"
+subtitle: "Money · trade and policy · method · a wider world · women and the environment"
+---
+
+::: {.lead}
+Read vertically, each act is a stop on Thomas's journey. Read horizontally, each thread shows how one question changes from act to act. The matching boxes are in *Go deeper* of every act.
+:::
+
+| Thread | I. Antiquity | II. Middle Ages | III. Renaissance | IV. 19th century | V. 20th century | VI. Today |
+|---|---|---|---|---|---|---|
+| **Money, value and markets** | Money as convention; use and exchange value | Just price, usury, Oresme | Bodin, price revolution, net product | Labour value, then marginal utility; Say's law | Liquidity preference; Bretton Woods; Friedman | Rational expectations; rules and targets; 2008 |
+| **States, trade and policy** | Household and polis | Guilds, fairs, Mediterranean trade | Mercantilism, trade balance | Comparative advantage, List, Corn Laws | Protection and Bretton Woods; HOS and Stolper–Samuelson | Globalisation; the elephant curve |
+| **Method** | Moral and philosophical reasoning | Scholastic argument | Political arithmetic, Tableau économique | Classes to the individual; models | IS-LM, national accounts, econometrics | Causal methods, trials, behaviour |
+| **A wider world** | River-valley empires | Mediterranean, Ibn Khaldun | Atlantic, silver, plantations | Empires, cotton, railways | Decolonisation, development | China, India, centre and periphery |
+| **Women, work and the environment** | Aspasia; household work | Hildegard; Christine de Pizan | Labé; Wollstonecraft | Martineau; Langham Place; Webb; Luxemburg | Robinson; Fabian Women's Group; Carson | Ostrom; Agarwal; Merchant; Raworth; Duflo; Goldin |
+
+Use the [Course Overview](apercu.qmd) for objectives and assessment, the [Map of Authors](carte_auteurs.qmd) for the thinkers, and the [Women's Thread](../fil_femmes.qmd) for the full list of figures and collectives.

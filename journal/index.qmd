@@ -65,6 +65,8 @@ document.addEventListener('DOMContentLoaded', function() {
 
 ### Entry I — Antiquity (350 BCE)
 
+*Course link: Chapter 1 (ancient section), see [Course Map](../seances/handouts.html).*
+
 Thomas is in Athens. He meets Aristotle in the agora and observes the slaves.
 
 **Guided questions:**
@@ -74,6 +76,8 @@ Thomas is in Athens. He meets Aristotle in the agora and observes the slaves.
 ---
 
 ### Entry II — Middle Ages (Paris, 1349)
+
+*Course link: Chapter 1 (medieval section), see [Course Map](../seances/handouts.html).*
 
 Thomas arrives in a Paris ravaged by the Black Death. He observes the reversal of the balance of power.
 
@@ -85,6 +89,8 @@ Thomas arrives in a Paris ravaged by the Black Death. He observes the reversal o
 
 ### Entry III — Renaissance (Lyon, 1555)
 
+*Course link: Chapters 2, 3 and 4, see [Course Map](../seances/handouts.html).*
+
 Thomas attends the Lyon fair. He meets a merchant who speaks of the invisible hand before Adam Smith.
 
 **Guided questions:**
@@ -94,6 +100,8 @@ Thomas attends the Lyon fair. He meets a merchant who speaks of the invisible ha
 ---
 
 ### Entry IV — 19th Century (Manchester, 1848)
+
+*Course link: Chapters 5, 6, 7 and 8, see [Course Map](../seances/handouts.html).*
 
 Thomas visits a spinning mill. He reads the Communist Manifesto, just published.
 
@@ -105,6 +113,8 @@ Thomas visits a spinning mill. He reads the Communist Manifesto, just published.
 
 ### Entry V — 20th Century (New York, October 1929)
 
+*Course link: Chapters 9 and 10, see [Course Map](../seances/handouts.html).*
+
 Thomas is on Wall Street on the day of the Crash. He understands the Glorious Thirty are not far off.
 
 **Guided questions:**
@@ -114,6 +124,8 @@ Thomas is on Wall Street on the day of the Crash. He understands the Glorious Th
 ---
 
 ### Entry VI — 21st Century (San Francisco, 2026)
+
+*Course link: Chapters 11 and 12, see [Course Map](../seances/handouts.html).*
 
 Thomas returns to the present. He looks at the homeless outside Big Tech headquarters.
 

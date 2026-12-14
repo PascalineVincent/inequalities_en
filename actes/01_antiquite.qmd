@@ -54,6 +54,10 @@ document.addEventListener('DOMContentLoaded', function() {
 ::::::::: {.stage #stg-arrive data-stage="arrive" data-label="Arrival"}
 
 ```{=html}
+<span class="stage-level story">The inequality storyline</span>
+```
+
+```{=html}
 <div class="tsay"><img class="tsay-img" src="../assets/thomas/thomas-1-happy.svg" alt="Thomas the time traveller"><div class="tsay-bub"><div class="tsay-name">Thomas · Athens, 350 BCE</div><p>It worked! The chronometer has dropped me in Athens, 350 BCE. Stay close, because I will tell you what I see in my journal, and you will tell me what you think.</p></div></div>
 ```
 
@@ -108,6 +112,10 @@ document.addEventListener('DOMContentLoaded', function() {
 ::::::::: {.stage #stg-ideas data-stage="ideas" data-label="Ideas"}
 
 ```{=html}
+<span class="stage-level story">The inequality storyline</span>
+```
+
+```{=html}
 <div class="tsay"><img class="tsay-img" src="../assets/thomas/thomas-1-thinking.svg" alt="Thomas the time traveller"><div class="tsay-bub"><div class="tsay-name">Thomas · Athens, 350 BCE</div><p>Everyone here treats inequality as natural. Watch how Aristotle and Plato justify it, and notice what each of them conveniently leaves out.</p></div></div>
 ```
 
@@ -142,6 +150,10 @@ Aristotle does not include women among beings capable of full political reason.
 :::::::::
 
 ::::::::: {.stage #stg-data data-stage="data" data-label="Data"}
+
+```{=html}
+<span class="stage-level story">The inequality storyline</span>
+```
 
 ```{=html}
 <div class="tsay"><img class="tsay-img" src="../assets/thomas/thomas-1-neutral.svg" alt="Thomas the time traveller"><div class="tsay-bub"><div class="tsay-name">Thomas · Athens, 350 BCE</div><p>Now the numbers. Historians estimate how unequal a society was with the Gini coefficient: 0 means perfect equality, 1 means one person owns everything.</p></div></div>
@@ -190,8 +202,49 @@ plotly::ggplotly(p, tooltip = "text", height = 340) |>
 ::::::::: {.stage #stg-deeper data-stage="deeper" data-label="Go deeper"}
 
 ```{=html}
+<span class="stage-level course">The economic thought course</span>
+```
+
+```{=html}
 <div class="tsay"><img class="tsay-img" src="../assets/thomas/thomas-1-thinking.svg" alt="Thomas the time traveller"><div class="tsay-bub"><div class="tsay-name">Thomas · Athens, 350 BCE</div><p>Back home, my professor turned all this into a course. The cards below hold the models, the authors and the full handouts. They are optional, but worth opening.</p></div></div>
 ```
+
+### The economic thought course: threads in this act
+
+The storyline above follows inequality. These boxes follow the wider course: money, trade, method, world context and the women and environmental thread.
+
+::: {.callout-note appearance="simple" icon=false}
+## Money, value and markets
+
+**Money and value.** Aristotle treats money as a *convention* (nomisma) and separates a good's *use value* from its *exchange value*, and he distrusts gaining money for its own sake. Keep these three ideas: they come back in the Middle Ages (the just price, usury) and again with Marx.
+:::
+
+::: {.callout-note appearance="simple" icon=false}
+## A wider world
+
+**A wider world.** Economic questions are asked well before Greece: in the river-valley empires (Mesopotamia, Egypt, China, India), where land, labour, grain stores and taxes were already organised by states. Athens is one voice among many, not the beginning.
+:::
+
+::: {.callout-note appearance="simple" icon=false}
+## Transformations of work and production
+
+**What changed on the ground.** Farming surpluses allowed cities, armies, scribes and slavery. Ask how that surplus was produced, who worked for it, and who kept it.
+:::
+
+::: {.callout-note appearance="simple" icon=false}
+## Women, work and collectives
+
+**Women and work.** Aspasia shows that women could shape public debate, yet most household production, on which the *oikos* depended, was done by women and slaves and is rarely counted.
+:::
+
+::: {.callout-tip appearance="simple" icon=false}
+## Guided reading, for any chapter handout
+
+Write five lines: the **context**, the author's **thesis**, two **concepts**, one **quotation** you chose, and one **limit or blind spot** of the text. Use them in your logbook.
+:::
+
+---
+
 
 ## Deepen with the course {#course-deepen}
 
@@ -283,6 +336,10 @@ This section follows the course syllabus (Session 1). Open a chapter card for th
 ::::::::: {.stage #stg-dilemma data-stage="dilemma" data-label="Dilemma"}
 
 ```{=html}
+<span class="stage-level story">The inequality storyline</span>
+```
+
+```{=html}
 <div class="tsay"><img class="tsay-img" src="../assets/thomas/thomas-1-surprised.svg" alt="Thomas the time traveller"><div class="tsay-bub"><div class="tsay-name">Thomas · Athens, 350 BCE</div><p>Uh-oh. In the Agora, Aristotle has just asked my opinion about slavery, in public. I need an advisor. What would you tell me?</p></div></div>
 ```
 
@@ -348,6 +405,10 @@ document.addEventListener('DOMContentLoaded', function() {
 :::::::::
 
 ::::::::: {.stage #stg-qcm data-stage="qcm" data-label="Quiz"}
+
+```{=html}
+<span class="stage-level course">The economic thought course</span>
+```
 
 ```{=html}
 <div class="tsay"><img class="tsay-img" src="../assets/thomas/thomas-1-neutral.svg" alt="Thomas the time traveller"><div class="tsay-bub"><div class="tsay-name">Thomas · Athens, 350 BCE</div><p>Before the chronometer lets me leave, it wants to check what stuck. Three questions. Take your time.</p></div></div>
@@ -417,6 +478,10 @@ document.addEventListener('DOMContentLoaded', function() {
 ::::::::: {.stage #stg-logbook data-stage="logbook" data-label="Logbook"}
 
 ```{=html}
+<span class="stage-level story">The inequality storyline</span>
+```
+
+```{=html}
 <div class="tsay"><img class="tsay-img" src="../assets/thomas/thomas-1-thinking.svg" alt="Thomas the time traveller"><div class="tsay-bub"><div class="tsay-name">Thomas · Athens, 350 BCE</div><p>Let me write this down while it is fresh. There are no perfect answers here, so use your own words.</p></div></div>
 ```
 
@@ -473,6 +538,10 @@ document.addEventListener('DOMContentLoaded', function() {
 :::::::::
 
 ::::::::: {.stage #stg-bridge data-stage="bridge" data-label="Bridge"}
+
+```{=html}
+<span class="stage-level story">The inequality storyline</span>
+```
 
 ```{=html}
 <div class="tsay"><img class="tsay-img" src="../assets/thomas/thomas-1-neutral.svg" alt="Thomas the time traveller"><div class="tsay-bub"><div class="tsay-name">Thomas · Athens, 350 BCE</div><p>The chronometer is humming. Before it jumps, it needs me to carry across the questions Athens left unanswered. Can you help me match them with their next answers?</p></div></div>

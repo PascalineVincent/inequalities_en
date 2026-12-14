@@ -1,77 +1,83 @@
 {
   "actes/01_antiquite.qmd": {
-    "01_antiquite.html": "6cea093a"
+    "01_antiquite.html": "448a5c71"
   },
   "actes/02_feodal.qmd": {
-    "02_feodal.html": "89f34a90"
+    "02_feodal.html": "4347dfea"
   },
   "actes/03_renaissance.qmd": {
-    "03_renaissance.html": "75546841"
+    "03_renaissance.html": "733249e6"
   },
   "actes/04_industrie.qmd": {
-    "04_industrie.html": "131a5c23"
+    "04_industrie.html": "001493c7"
   },
   "actes/05_regulation.qmd": {
-    "05_regulation.html": "b3483523"
+    "05_regulation.html": "f9496bf2"
   },
   "actes/06_contemporain.qmd": {
-    "06_contemporain.html": "6dd69633"
+    "06_contemporain.html": "3eb48f93"
   },
   "apropos.qmd": {
-    "apropos.html": "9a2dedf2"
+    "apropos.html": "6ccc36b6"
   },
   "enseignant.qmd": {
-    "enseignant.html": "947d891e"
+    "enseignant.html": "9904c1fd"
   },
   "fil_femmes.qmd": {
-    "fil_femmes.html": "87b96cf7"
+    "fil_femmes.html": "ace63f4d"
   },
   "index.qmd": {
-    "index.html": "77fadc22"
+    "index.html": "c997319b"
   },
   "interactif/atelier_donnees.qmd": {
-    "atelier_donnees.html": "33477345"
+    "atelier_donnees.html": "7c47f9ef"
   },
   "interactif/debats.qmd": {
-    "debats.html": "241a7d2d"
+    "debats.html": "4dfc519a"
   },
   "interactif/detective.qmd": {
-    "detective.html": "7959c03a"
+    "detective.html": "bcd65249"
   },
   "interactif/ma_progression.qmd": {
-    "ma_progression.html": "1231325f"
+    "ma_progression.html": "c4dab2eb"
   },
   "interactif/quiz.qmd": {
-    "quiz.html": "f0a2635c"
+    "quiz.html": "712ac699"
   },
   "interactif/quiz_cours.qmd": {
-    "quiz_cours.html": "201501c4"
+    "quiz_cours.html": "793587c6"
   },
   "interactif/quiz_diagnostic.qmd": {
-    "quiz_diagnostic.html": "2a06d61c"
+    "quiz_diagnostic.html": "9ac5f41b"
   },
   "journal/index.qmd": {
-    "index.html": "cd579000"
+    "index.html": "74381998"
+  },
+  "seances/apercu.qmd": {
+    "apercu.html": "8113dee9"
   },
   "seances/carte_auteurs.qmd": {
-    "carte_auteurs.html": "f63e3f1b"
+    "carte_auteurs.html": "2e3f3975"
   },
   "seances/donnees.qmd": {
-    "donnees.html": "c14cf038"
+    "donnees.html": "3d7d014d"
+  },
+  "seances/fils.qmd": {
+    "fils.html": "59e30c42"
   },
   "seances/formules.qmd": {
-    "formules.html": "b4dc985e"
+    "formules.html": "ea1abe40"
   },
   "seances/glossaire.qmd": {
-    "glossaire.html": "57aaa8dd"
+    "glossaire.html": "d12928d1"
   },
   "seances/handouts.qmd": {
-    "handouts.html": "9f38bbc5"
+    "handouts.html": "6581b4b3"
   },
   "seances/index.qmd": {
-    "index.html": "42558e34"
+    "index.html": "b9aacb26"
   },
   "thomas.qmd": {
-    "thomas.html": "3590c60a"
+    "thomas.html": "7df2a486"
   }
 }

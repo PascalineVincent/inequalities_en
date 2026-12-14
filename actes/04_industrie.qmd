@@ -52,6 +52,10 @@ document.addEventListener('DOMContentLoaded', function() {
 ::::::::: {.stage #stg-arrive data-stage="arrive" data-label="Arrival"}
 
 ```{=html}
+<span class="stage-level story">The inequality storyline</span>
+```
+
+```{=html}
 <div class="tsay"><img class="tsay-img" src="../assets/thomas/thomas-4-surprised.svg" alt="Thomas the time traveller"><div class="tsay-bub"><div class="tsay-name">Thomas · Manchester, 1848</div><p>Manchester, 1848. Smoke, noise, and children at work from the age of six. I did not expect this to hit me so hard.</p></div></div>
 ```
 
@@ -110,6 +114,10 @@ document.addEventListener('DOMContentLoaded', function(){
 ::::::::: {.stage #stg-ideas data-stage="ideas" data-label="Ideas"}
 
 ```{=html}
+<span class="stage-level story">The inequality storyline</span>
+```
+
+```{=html}
 <div class="tsay"><img class="tsay-img" src="../assets/thomas/thomas-4-thinking.svg" alt="Thomas the time traveller"><div class="tsay-bub"><div class="tsay-name">Thomas · Manchester, 1848</div><p>Now inequality is argued over as a system. Some say it is natural law, others call it exploitation. Keep both lists in mind.</p></div></div>
 ```
 
@@ -146,6 +154,10 @@ Women's Thread — Act IV
 ::::::::: {.stage #stg-data data-stage="data" data-label="Data"}
 
 ```{=html}
+<span class="stage-level story">The inequality storyline</span>
+```
+
+```{=html}
 <div class="tsay"><img class="tsay-img" src="../assets/thomas/thomas-4-neutral.svg" alt="Thomas the time traveller"><div class="tsay-bub"><div class="tsay-name">Thomas · Manchester, 1848</div><p>Industrialisation, and then the numbers: wages barely move while the Gini rises. Compare three countries.</p></div></div>
 ```
 
@@ -180,8 +192,55 @@ p
 ::::::::: {.stage #stg-deeper data-stage="deeper" data-label="Go deeper"}
 
 ```{=html}
+<span class="stage-level course">The economic thought course</span>
+```
+
+```{=html}
 <div class="tsay"><img class="tsay-img" src="../assets/thomas/thomas-4-thinking.svg" alt="Thomas the time traveller"><div class="tsay-bub"><div class="tsay-name">Thomas · Manchester, 1848</div><p>Ricardo, Malthus, Marx, marginalism, the neoclassicals: this is the densest part of the course. The cards below keep it organised.</p></div></div>
 ```
+
+### The economic thought course: threads in this act
+
+The storyline above follows inequality. These boxes follow the wider course: money, trade, method, world context and the women and environmental thread.
+
+::: {.callout-note appearance="simple" icon=false}
+## Money, value and markets
+
+**Value and prices.** The classical *labour theory of value* (Smith, Ricardo, Marx) gives way to *marginal utility* (Jevons, Menger, Walras), which explains prices from individual choices. Money and credit enter through Say's law and the crises that challenge it.
+:::
+
+::: {.callout-note appearance="simple" icon=false}
+## States, trade and policy
+
+**Who gains from trade?** Ricardo's comparative advantage argues that all trading countries can gain; List, from the German Historical School, answers that young industries need protection. Corn Laws, tariffs and empire show how contested this was.
+:::
+
+::: {.callout-note appearance="simple" icon=false}
+## How economics changed its methods
+
+**Turning points in method.** From *classes* to the *individual*; from *labour value* to *marginal utility*; from historical reasoning to *mathematical models*. The German Historical School and Marx resist this trend. Ask which question each school thinks matters most.
+:::
+
+::: {.callout-note appearance="simple" icon=false}
+## Transformations of work and production
+
+**What changed on the ground.** Mechanisation, factories, steam, railways and urbanisation change how work is organised, and who owns the machines. Connect each school to the transformation it is trying to explain.
+:::
+
+::: {.callout-note appearance="simple" icon=false}
+## Women, work and collectives
+
+**Women and collectives.** Harriet Martineau popularised political economy; the Langham Place Group campaigned on women's work and rights; Beatrice Webb and Rosa Luxemburg link research and politics. Contributions include popularisation, translation, surveys and reform.
+:::
+
+::: {.callout-tip appearance="simple" icon=false}
+## Guided reading, for any chapter handout
+
+Write five lines: the **context**, the author's **thesis**, two **concepts**, one **quotation** you chose, and one **limit or blind spot** of the text. Use them in your logbook.
+:::
+
+---
+
 
 ## Deepen with the course {#course-deepen}
 
@@ -251,6 +310,10 @@ This section follows the course syllabus (Sessions 4–8). Open a chapter card f
 ::::::::: {.stage #stg-dilemma data-stage="dilemma" data-label="Dilemma"}
 
 ```{=html}
+<span class="stage-level story">The inequality storyline</span>
+```
+
+```{=html}
 <div class="tsay"><img class="tsay-img" src="../assets/thomas/thomas-4-surprised.svg" alt="Thomas the time traveller"><div class="tsay-bub"><div class="tsay-name">Thomas · Manchester, 1848</div><p>A nine-year-old works in the mill across the street, and I am asked what should be done. This one is a real dilemma.</p></div></div>
 ```
 
@@ -316,6 +379,10 @@ document.addEventListener('DOMContentLoaded', function() {
 :::::::::
 
 ::::::::: {.stage #stg-qcm data-stage="qcm" data-label="Quiz"}
+
+```{=html}
+<span class="stage-level course">The economic thought course</span>
+```
 
 ```{=html}
 <div class="tsay"><img class="tsay-img" src="../assets/thomas/thomas-4-neutral.svg" alt="Thomas the time traveller"><div class="tsay-bub"><div class="tsay-name">Thomas · Manchester, 1848</div><p>Let us see what you retained about wages, rent and surplus value.</p></div></div>
@@ -384,6 +451,10 @@ document.addEventListener('DOMContentLoaded', function() {
 ::::::::: {.stage #stg-logbook data-stage="logbook" data-label="Logbook"}
 
 ```{=html}
+<span class="stage-level story">The inequality storyline</span>
+```
+
+```{=html}
 <div class="tsay"><img class="tsay-img" src="../assets/thomas/thomas-4-thinking.svg" alt="Thomas the time traveller"><div class="tsay-bub"><div class="tsay-name">Thomas · Manchester, 1848</div><p>I cannot forget the shilling left at the end of the week. Let me write it down.</p></div></div>
 ```
 
@@ -437,6 +508,10 @@ document.addEventListener('DOMContentLoaded', function() {
 :::::::::
 
 ::::::::: {.stage #stg-bridge data-stage="bridge" data-label="Bridge"}
+
+```{=html}
+<span class="stage-level story">The inequality storyline</span>
+```
 
 ```{=html}
 <div class="tsay"><img class="tsay-img" src="../assets/thomas/thomas-4-neutral.svg" alt="Thomas the time traveller"><div class="tsay-bub"><div class="tsay-name">Thomas · Manchester, 1848</div><p>Markets, classes, crises: the nineteenth century hands the next one a lot of unfinished business. Can you match the questions with the answers to come?</p></div></div>

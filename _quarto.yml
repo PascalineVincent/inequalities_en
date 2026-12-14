@@ -47,6 +47,10 @@ website:
             href: interactif/ma_progression.qmd
       - text: "Course"
         menu:
+          - text: "Course Overview"
+            href: seances/apercu.qmd
+          - text: "Threads Across the Acts"
+            href: seances/fils.qmd
           - text: "Sessions"
             href: seances/index.qmd
           - text: "Course Map & Handouts"

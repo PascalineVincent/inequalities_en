@@ -22,10 +22,28 @@ This thread does not aim to produce an "alternative pantheon". It poses a questi
 | III | Mary Wollstonecraft (1759–1797) | *Vindication of the Rights of Woman* (1792) | Ignored for a century |
 | IV | Rosa Luxemburg (1871–1919) | *The Accumulation of Capital* (1913) | Assassinated, marginalised in Marxist orthodoxy |
 | IV | Beatrice Potter Webb (1858–1943) | Co-founder of the LSE, fieldwork on workers | Rarely cited in histories of thought |
+| IV | Harriet Martineau (1802–1876) and Jane Marcet (1769–1858) | Popularised political economy for wide audiences (*Illustrations of Political Economy*; *Conversations on Political Economy*) | Popularisation was long treated as a lesser form of contribution |
+| V | Rachel Carson (1907–1964) | *Silent Spring* (1962): the limits of nature as a free resource | Seen as a biologist and not as a contributor to economic thought |
 | V | Joan Robinson (1903–1983) | Imperfect competition, Cambridge Circus | Expected Nobel, never received |
 | VI | Elinor Ostrom (Nobel 2009) | The commons — neither market nor state | First Nobel to a woman, 40 years after the prize was created |
 | VI | Esther Duflo (Nobel 2019) | Experimental method and poverty | Often cited alongside her co-author Banerjee, rarely alone |
+| VI | Bina Agarwal, Carolyn Merchant, Kate Raworth | Gender and common resources; nature and the history of science; the “doughnut” of social and planetary limits | Environmental and care questions sat outside the core of the discipline |
 | VI | Claudia Goldin (Nobel 2023) | Female participation and child penalty | Work on care economy still little integrated |
+
+## Networks and collectives
+
+Contributions were often collective. The **Langham Place Group** (London, from the late 1850s) campaigned on women's education, paid work and property rights and published the *English Woman's Journal*. The **Fabian Women's Group** (1908) studied motherhood, women's work and wages.
+
+## Forms of contribution that are easy to miss
+
+| Form | Example in this thread |
+|---|---|
+| Popularisation | Marcet, Martineau |
+| Translation and editing | Many women whose work made others' texts accessible |
+| Empirical research and surveys | Beatrice Webb's fieldwork on workers |
+| Social reform and campaigning | Langham Place Group, Fabian Women's Group |
+| Statistics and institutional work | Research and teaching posts, often unpaid or junior |
+| Commons, environment and care | Carson, Ostrom, Agarwal, Merchant, Raworth |
 
 ## Closing question
 

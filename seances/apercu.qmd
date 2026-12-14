@@ -1,0 +1,141 @@
+---
+title: "Course Overview"
+subtitle: "What is economics, and why study its history?"
+---
+
+::: {.lead}
+The six acts tell the story of how inequality has been justified, contested, measured and transformed. They sit inside a wider course: the history of economic thought, from ancient and medieval ideas to today's debates. This page shows how the two fit together.
+:::
+
+```{=html}
+<div class="tsay"><img class="tsay-img" src="../assets/thomas/thomas-0-thinking.svg" alt="Thomas"><div class="tsay-bub"><div class="tsay-name">Thomas</div><p>Inequality is my thread, but not the whole tapestry. On the way I will also ask what money is, who gains from trade, how economists changed their methods, and who was left out of the story.</p></div></div>
+```
+
+## About the programme
+
+This Blended Intensive Programme (BIP) explores the **history of economic thought, from Antiquity to the present day**: the evolution of economic ideas, theories and schools, and their relationship with the historical, institutional, political, social and cultural contexts in which they emerged.
+
+It combines **several months of autonomous and guided online learning** on this platform with an **intensive on-campus week** (8 to 12 March 2027). Morning lectures and seminars are paired with afternoon visits to museums, historical sites and cultural institutions, which are an integral part of the course: they show how economic systems are connected to culture, ideas, social structures and material heritage. One day is devoted to **women in economics** and the history of economic thought. Throughout, **inequality is the cross-cutting theme**.
+
+Economics studies how societies organise production, work, money, exchange, technology, transfers, taxation and consumption. Economic thought did not begin with Adam Smith: it grows out of empires, trade routes, religions and colonial economies far beyond Europe.
+
+## Course objectives
+
+By the end of the programme you will be able to:
+
+1. understand the historical evolution of economic thought and identify the main schools, theories and thinkers from Antiquity to today;
+2. analyse economic ideas in their historical, institutional, political, social and cultural contexts;
+3. compare approaches to economic organisation, production, exchange, distribution, inequality and the role of institutions;
+4. recognise the links between economic transformations, cultural heritage, intellectual movements and social change;
+5. explore and assess the contributions of women economists, and the factors that shaped their visibility and recognition;
+6. apply historical economic concepts and theories to contemporary economic and social challenges;
+7. develop critical thinking, independent learning, intercultural communication and collaborative skills;
+8. relate economic ideas to historical transformations, institutions, public policies and changes in production, trade and labour;
+9. analyse selected texts, arguments, data and case studies, and identify their implications and limits;
+10. evaluate how economic theories explain inequality, growth, distribution, markets and the state;
+11. identify perspectives that are under-represented in conventional accounts of the discipline;
+12. communicate an evidence-based argument in English, contribute to discussion and collaborate in an international group.
+
+## Two levels in every act
+
+| Level | What you find | Where |
+|---|---|---|
+| **The inequality storyline** | Thomas, the ideas of the time, data, the dilemma, the logbook | Arrival, Ideas, Data, Dilemma, Logbook |
+| **The economic thought course** | Schools, concepts, models, methods, texts and readings | *Go deeper*, Quiz, Course Map |
+
+## Twelve chapters, six acts
+
+The six chronological acts are the narrative of the platform; the twelve chapters give the detailed disciplinary structure. Handouts are on the [Course Map and Handouts](handouts.qmd) page.
+
+| Act | Chapters | Content |
+|---|---|---|
+| **I. Antiquity** | 1 (ancient section) | Economic life, household management, slavery, exchange, money, early reflections on justice and hierarchy |
+| **II. Middle Ages** | 1 (medieval section) | Scholastic thought, just price, usury, money, trade, institutions and social order |
+| **III. Renaissance and political economy** | 2, 3, 4 | Bullionism and mercantilism (Spain, Portugal, Britain, the Netherlands, Italy); the Enlightenment: Physiocrats, Italian and Scottish Enlightenment; the classical economists (Smith, Ricardo, the labour theory of value) |
+| **IV. 19th century** | 5, 6, 7, 8 | Malthus, Mill, Say, the German Historical School; Marx and socialism; marginalism; the rise of the neoclassicals |
+| **V. 20th century** | 9, 10 | Keynesian economics; Samuelson and the neoclassical synthesis, macroeconomic thought, welfare institutions and regulation |
+| **VI. 21st century** | 11, 12 | Monetarism and new classical macroeconomics; the state of economics today and women economists: methods, globalisation, inequality, diversity of the discipline |
+
+## Three threads across the acts
+
+::: {.panel-tabset}
+
+### Money, value and markets
+Money as convention; use value and exchange value; the just price; usury and credit; the quantity theory of money; inflation; monetary systems and policy. **Acts I, II, III, V, VI.** Ask at each stop: *what is money here, and who controls it?*
+
+### States, trade and economic policy
+Mercantilism and the trade balance; industrial policy; free trade against protection; Say's law; the gains from trade and who receives them (Heckscher–Ohlin, Stolper–Samuelson). **Acts III, V, VI.** Ask: *who gains from trade, and who loses?*
+
+### Women, work and the environment
+Women's networks and collectives, from the Langham Place Group to the Fabian Women's Group; research, translation, popularisation and social reform; then the limits of growth and the commons, with Rachel Carson, Carolyn Merchant, Elinor Ostrom, Bina Agarwal and Kate Raworth. **Acts III–VI.** See the [Women's Thread](../fil_femmes.qmd).
+
+:::
+
+## How economists changed their methods
+
+Each school answers with its own tools. Keep an eye out for these turning points in Acts IV to VI:
+
+- from **classes** to the **individual**;
+- from **labour value** to **marginal utility**;
+- from **historical reasoning** to **mathematical models**, then to **econometrics** and **causal methods**;
+- from adaptive to **rational expectations**, and the criticisms of each.
+
+A question to carry through the acts: *why did economists change the way they build explanations?*
+
+## Activity: From theory to evidence
+
+::: {.callout-note}
+## Group presentation, 8–10 minutes, groups of 3–4
+Choose **one idea** from a chapter. Show how an economic change transformed society, or how society transformed the economy, using **two concrete pieces of evidence**: a film, book, painting, comic, piece of music, building, factory or personal observation.
+:::
+
+Criteria to prepare for:
+
+| Criterion | Question to answer |
+|---|---|
+| The idea | Is the chosen idea from the course clear and correctly explained? |
+| The context | Do you place it in its period and place? |
+| The evidence | Are the two sources relevant, and analysed rather than just shown? |
+| The link | Does the argument connect economy and society in both directions? |
+| Delivery | Clear, within time, shared between members? |
+
+## Assessment
+
+| Component | Weight | Format and criteria |
+|---|---|---|
+| Individual assessment | **60%** | Online multiple-choice questionnaires on key concepts, the development of schools of thought and international perspectives |
+| Webinars and online forums | **10%** | Active, constructive participation online and on campus; quality of questions and contributions, engagement with peers |
+| Individual activities | **15%** | Short text analyses, case studies, worksheets or reflective summaries: accurate understanding, contextualisation, use of evidence |
+| Group work | **15%** | Collaborative presentation: quality of argument, concepts and evidence, international comparison, teamwork, clarity |
+
+**Conditions.** Attendance at the required online and on-campus sessions is compulsory. The pass mark is 10/20. Deadlines are communicated on the platform and during the on-campus week. The platform's formative activities (quizzes, logbook entries, debates, progress points and data exercises) are **compulsory** and count within the 15% of individual activities.
+
+## How the course runs
+
+**Online phase.** Explore the six acts and twelve chapters on this platform; use handouts, readings, the map of authors, glossary, models and formulas, the Women's Thread, and data and sources; complete quizzes, self-assessment and discussion prompts; do the preparatory tasks that feed the on-campus discussions.
+
+**On-campus week (8 to 12 March 2027).** Morning lectures and seminars; afternoon visits to museums, historical sites and cultural institutions; a thematic day on women in economics; workshops, debates, source analysis, data activities and group work.
+
+The platform supports, but does not replace, lecturer-led teaching and assessed work.
+
+## Where to find the course texts
+
+Each chapter's handout (with its reading list) can be downloaded from [Course Map and Handouts](handouts.qmd). The full bibliography of the common course is in the [syllabus](../assets/pdf/Syllabus.pdf).
+
+## Main references
+
+- Allen, R.C. (2011). *Global Economic History: A Very Short Introduction.*
+- Backhaus, J.G. (Ed.) (2012). *Handbook of the History of Economic Thought.* Springer.
+- Brasseul, J. (2016). *Petite histoire des faits économiques. Des origines à nos jours.* Armand Colin.
+- Daniel, J.M. (2023). *Histoire de l'économie mondiale. Des chasseurs-cueilleurs aux cybertravailleurs.* Texto.
+- Delaplace, G.; Lavialle, C. (2008). *Histoire vivante de la pensée économique : des crises des hommes.* Pearson.
+- Goodwin, M. (2019). *Economix* (comic).
+- Kuiper, E. (2022). *A Herstory of Economics.* Polity.
+- Heilbroner, R.L. (2001). *The Worldly Philosophers* (French edition: *Les grands économistes*, Points).
+- Medema, S.G.; Samuels, W.J. (1998). *A History of Economic Thought: The LSE Lectures.* Princeton University Press.
+- Persson, K.G.; Sharp, P. (2015). *An Economic History of Europe.* Cambridge University Press.
+- Roncaglia, A. (2017). *A Brief History of Economic Thought.* Cambridge University Press.
+- Sandmo, A. (2011). *Economics Evolving: A History of Economic Thought.* Princeton University Press.
+- Zamagni, V. (2017). *An Economic History of Europe since 1700.*
+
+**Multimedia.** [Classiques des sciences sociales](http://classiques.uqac.ca/classiques/) · [Capitalisme (ARTE)](https://www.arte.tv/fr/videos/044979-001-A/capitalisme-1-6/) · [Cité de l'économie: interactive fresco](https://www.citeco.fr/l%E2%80%99histoire-de-la-pens%C3%A9e-%C3%A9conomique-en-fresque-interactive)

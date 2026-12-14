@@ -52,6 +52,10 @@ document.addEventListener('DOMContentLoaded', function() {
 ::::::::: {.stage #stg-arrive data-stage="arrive" data-label="Arrival"}
 
 ```{=html}
+<span class="stage-level story">The inequality storyline</span>
+```
+
+```{=html}
 <div class="tsay"><img class="tsay-img" src="../assets/thomas/thomas-6-happy.svg" alt="Thomas the time traveller"><div class="tsay-bub"><div class="tsay-name">Thomas · San Francisco, 2026</div><p>San Francisco, April 2026. Almost home. But look closer: it is the same question I met in Athens.</p></div></div>
 ```
 
@@ -110,6 +114,10 @@ document.addEventListener('DOMContentLoaded', function(){
 ::::::::: {.stage #stg-ideas data-stage="ideas" data-label="Ideas"}
 
 ```{=html}
+<span class="stage-level story">The inequality storyline</span>
+```
+
+```{=html}
 <div class="tsay"><img class="tsay-img" src="../assets/thomas/thomas-6-thinking.svg" alt="Thomas the time traveller"><div class="tsay-bub"><div class="tsay-name">Thomas · San Francisco, 2026</div><p>Today inequality is measured with great precision, and still contested. Piketty, Milanovic, Goldin, Chetty: each sees a different part.</p></div></div>
 ```
 
@@ -143,6 +151,10 @@ Fewer than 20% of economics professors are women in most countries. Three women 
 :::::::::
 
 ::::::::: {.stage #stg-data data-stage="data" data-label="Data"}
+
+```{=html}
+<span class="stage-level story">The inequality storyline</span>
+```
 
 ```{=html}
 <div class="tsay"><img class="tsay-img" src="../assets/thomas/thomas-6-neutral.svg" alt="Thomas the time traveller"><div class="tsay-bub"><div class="tsay-name">Thomas · San Francisco, 2026</div><p>The elephant curve: who gained and who lost from globalisation? Read it carefully before you decide.</p></div></div>
@@ -186,8 +198,61 @@ plotly::ggplotly(p, tooltip = "text", height = 340) |>
 ::::::::: {.stage #stg-deeper data-stage="deeper" data-label="Go deeper"}
 
 ```{=html}
+<span class="stage-level course">The economic thought course</span>
+```
+
+```{=html}
 <div class="tsay"><img class="tsay-img" src="../assets/thomas/thomas-6-thinking.svg" alt="Thomas the time traveller"><div class="tsay-bub"><div class="tsay-name">Thomas · San Francisco, 2026</div><p>The state of economics today, the women economists, new methods. The cards below close the course.</p></div></div>
 ```
+
+### The economic thought course: threads in this act
+
+The storyline above follows inequality. These boxes follow the wider course: money, trade, method, world context and the women and environmental thread.
+
+::: {.callout-note appearance="simple" icon=false}
+## Money, value and markets
+
+**Money and policy.** Rational expectations and the Lucas critique reshape monetary policy; central banks follow rules and targets; the crisis of 2008 reopens the debate on what monetary and financial systems can do.
+:::
+
+::: {.callout-note appearance="simple" icon=false}
+## States, trade and policy
+
+**Who gains from trade?** Globalisation lifts many incomes in emerging economies and squeezes some in rich countries: the elephant curve. Use Stolper–Samuelson to read it, and ask what the model leaves out.
+:::
+
+::: {.callout-note appearance="simple" icon=false}
+## How economics changed its methods
+
+**Turning points in method.** Causal methods, randomised trials and natural experiments change what counts as evidence; behavioural economics questions rational choice. Economics is not a natural science, and its models are tools with limits.
+:::
+
+::: {.callout-note appearance="simple" icon=false}
+## A wider world
+
+**A wider world.** China and India change the global distribution; many economies stay in the periphery of finance and technology. Look at the centre-periphery relationship, not only at national averages.
+:::
+
+::: {.callout-note appearance="simple" icon=false}
+## Environment and the commons
+
+**Economy, environment and the commons.** Rachel Carson, Carolyn Merchant, Elinor Ostrom, Bina Agarwal and Kate Raworth build a line of thought about limits, shared resources and well-being beyond GDP.
+:::
+
+::: {.callout-note appearance="simple" icon=false}
+## Women, work and collectives
+
+**Women economists.** Esther Duflo and Claudia Goldin sit in a long line of research on work, wages, family, education and statistics, much of it done by women in networks and institutions.
+:::
+
+::: {.callout-tip appearance="simple" icon=false}
+## Guided reading, for any chapter handout
+
+Write five lines: the **context**, the author's **thesis**, two **concepts**, one **quotation** you chose, and one **limit or blind spot** of the text. Use them in your logbook.
+:::
+
+---
+
 
 ## Deepen with the course {#course-deepen}
 
@@ -248,6 +313,10 @@ This section follows the course syllabus (Sessions 11–12). Open a chapter card
 :::::::::
 
 ::::::::: {.stage #stg-dilemma data-stage="dilemma" data-label="Dilemma"}
+
+```{=html}
+<span class="stage-level story">The inequality storyline</span>
+```
 
 ```{=html}
 <div class="tsay"><img class="tsay-img" src="../assets/thomas/thomas-6-surprised.svg" alt="Thomas the time traveller"><div class="tsay-bub"><div class="tsay-name">Thomas · San Francisco, 2026</div><p>Twenty-five centuries of travel, and now it is your turn to advise me. What should we do about inequality today?</p></div></div>
@@ -317,6 +386,10 @@ document.addEventListener('DOMContentLoaded', function() {
 ::::::::: {.stage #stg-qcm data-stage="qcm" data-label="Quiz"}
 
 ```{=html}
+<span class="stage-level course">The economic thought course</span>
+```
+
+```{=html}
 <div class="tsay"><img class="tsay-img" src="../assets/thomas/thomas-6-neutral.svg" alt="Thomas the time traveller"><div class="tsay-bub"><div class="tsay-name">Thomas · San Francisco, 2026</div><p>The final quiz. It is a review of the whole journey.</p></div></div>
 ```
 
@@ -383,6 +456,10 @@ document.addEventListener('DOMContentLoaded', function() {
 ::::::::: {.stage #stg-logbook data-stage="logbook" data-label="Logbook"}
 
 ```{=html}
+<span class="stage-level story">The inequality storyline</span>
+```
+
+```{=html}
 <div class="tsay"><img class="tsay-img" src="../assets/thomas/thomas-6-thinking.svg" alt="Thomas the time traveller"><div class="tsay-bub"><div class="tsay-name">Thomas · San Francisco, 2026</div><p>This one is the most important entry of my logbook, so take your time.</p></div></div>
 ```
 
@@ -436,6 +513,10 @@ document.addEventListener('DOMContentLoaded', function() {
 :::::::::
 
 ::::::::: {.stage #stg-bridge data-stage="bridge" data-label="Bridge"}
+
+```{=html}
+<span class="stage-level story">The inequality storyline</span>
+```
 
 ```{=html}
 <div class="tsay"><img class="tsay-img" src="../assets/thomas/thomas-6-happy.svg" alt="Thomas the time traveller"><div class="tsay-bub"><div class="tsay-name">Thomas · San Francisco, 2026</div><p>One last activity: help me put the six acts in order of ideas, so my final report is complete.</p></div></div>

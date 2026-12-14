@@ -52,6 +52,10 @@ document.addEventListener('DOMContentLoaded', function() {
 ::::::::: {.stage #stg-arrive data-stage="arrive" data-label="Arrival"}
 
 ```{=html}
+<span class="stage-level story">The inequality storyline</span>
+```
+
+```{=html}
 <div class="tsay"><img class="tsay-img" src="../assets/thomas/thomas-5-surprised.svg" alt="Thomas the time traveller"><div class="tsay-bub"><div class="tsay-name">Thomas · New York, 1929 · Paris, 1968</div><p>New York, Thursday 24 October 1929. Black Thursday. Fortunes vanish in a few hours. Look at Harlem as well, though, because the story looks different from there.</p></div></div>
 ```
 
@@ -110,6 +114,10 @@ document.addEventListener('DOMContentLoaded', function(){
 ::::::::: {.stage #stg-ideas data-stage="ideas" data-label="Ideas"}
 
 ```{=html}
+<span class="stage-level story">The inequality storyline</span>
+```
+
+```{=html}
 <div class="tsay"><img class="tsay-img" src="../assets/thomas/thomas-5-thinking.svg" alt="Thomas the time traveller"><div class="tsay-bub"><div class="tsay-name">Thomas · New York, 1929 · Paris, 1968</div><p>In this act, thinkers disagree on how far the state should go. Keynes, Beveridge, Hayek, Friedman: keep track of who argues what.</p></div></div>
 ```
 
@@ -144,6 +152,10 @@ Women's Thread — Act V
 :::::::::
 
 ::::::::: {.stage #stg-data data-stage="data" data-label="Data"}
+
+```{=html}
+<span class="stage-level story">The inequality storyline</span>
+```
 
 ```{=html}
 <div class="tsay"><img class="tsay-img" src="../assets/thomas/thomas-5-neutral.svg" alt="Thomas the time traveller"><div class="tsay-bub"><div class="tsay-name">Thomas · New York, 1929 · Paris, 1968</div><p>Here is the compression: inequality falls for about 50 years while top tax rates are high. Does that prove the tax rate caused it? Look carefully.</p></div></div>
@@ -188,8 +200,55 @@ p
 ::::::::: {.stage #stg-deeper data-stage="deeper" data-label="Go deeper"}
 
 ```{=html}
+<span class="stage-level course">The economic thought course</span>
+```
+
+```{=html}
 <div class="tsay"><img class="tsay-img" src="../assets/thomas/thomas-5-thinking.svg" alt="Thomas the time traveller"><div class="tsay-bub"><div class="tsay-name">Thomas · New York, 1929 · Paris, 1968</div><p>Keynes, Samuelson, the synthesis, the monetarist counter-attack: the cards below give the full models.</p></div></div>
 ```
+
+### The economic thought course: threads in this act
+
+The storyline above follows inequality. These boxes follow the wider course: money, trade, method, world context and the women and environmental thread.
+
+::: {.callout-note appearance="simple" icon=false}
+## Money, value and markets
+
+**Money and policy.** Keynes puts *liquidity preference* and *effective demand* at the centre; Bretton Woods (1944) fixes a new monetary order; later Friedman answers with the money supply. Follow what each thinker believes money can and cannot do.
+:::
+
+::: {.callout-note appearance="simple" icon=false}
+## States, trade and policy
+
+**Who gains from trade?** In the Heckscher–Ohlin model a country exports the good that uses its abundant factor; Stolper–Samuelson then says that factor's owners gain and the scarce factor's owners lose. Trade can be good for a country and unequal inside it.
+:::
+
+::: {.callout-note appearance="simple" icon=false}
+## How economics changed its methods
+
+**Turning points in method.** IS-LM, national accounts and econometrics make macroeconomics measurable. The Phillips curve seems stable, until stagflation. Ask what a model lets you see, and what it hides.
+:::
+
+::: {.callout-note appearance="simple" icon=false}
+## A wider world
+
+**A wider world.** Depression and war are global; decolonisation and development economics ask why some regions stayed poor. Bretton Woods institutions shape that world.
+:::
+
+::: {.callout-note appearance="simple" icon=false}
+## Women, work and collectives
+
+**Women and the environment.** Joan Robinson and the Fabian Women's Group, then Rachel Carson (*Silent Spring*, 1962), who opens the question of limits to growth.
+:::
+
+::: {.callout-tip appearance="simple" icon=false}
+## Guided reading, for any chapter handout
+
+Write five lines: the **context**, the author's **thesis**, two **concepts**, one **quotation** you chose, and one **limit or blind spot** of the text. Use them in your logbook.
+:::
+
+---
+
 
 ## Deepen with the course {#course-deepen}
 
@@ -239,6 +298,10 @@ This section follows the course syllabus (Sessions 8–11). Open a chapter card 
 :::::::::
 
 ::::::::: {.stage #stg-dilemma data-stage="dilemma" data-label="Dilemma"}
+
+```{=html}
+<span class="stage-level story">The inequality storyline</span>
+```
 
 ```{=html}
 <div class="tsay"><img class="tsay-img" src="../assets/thomas/thomas-5-surprised.svg" alt="Thomas the time traveller"><div class="tsay-bub"><div class="tsay-name">Thomas · New York, 1929 · Paris, 1968</div><p>Paris, 1968. Factories are occupied and unions are negotiating. Everyone wants my opinion. What should I say?</p></div></div>
@@ -309,6 +372,10 @@ document.addEventListener('DOMContentLoaded', function() {
 ::::::::: {.stage #stg-qcm data-stage="qcm" data-label="Quiz"}
 
 ```{=html}
+<span class="stage-level course">The economic thought course</span>
+```
+
+```{=html}
 <div class="tsay"><img class="tsay-img" src="../assets/thomas/thomas-5-neutral.svg" alt="Thomas the time traveller"><div class="tsay-bub"><div class="tsay-name">Thomas · New York, 1929 · Paris, 1968</div><p>Time to test your Keynes, your multipliers and your Gini series.</p></div></div>
 ```
 
@@ -375,6 +442,10 @@ document.addEventListener('DOMContentLoaded', function() {
 ::::::::: {.stage #stg-logbook data-stage="logbook" data-label="Logbook"}
 
 ```{=html}
+<span class="stage-level story">The inequality storyline</span>
+```
+
+```{=html}
 <div class="tsay"><img class="tsay-img" src="../assets/thomas/thomas-5-thinking.svg" alt="Thomas the time traveller"><div class="tsay-bub"><div class="tsay-name">Thomas · New York, 1929 · Paris, 1968</div><p>Let me write down who gained and who was left out of this great redistribution.</p></div></div>
 ```
 
@@ -428,6 +499,10 @@ document.addEventListener('DOMContentLoaded', function() {
 :::::::::
 
 ::::::::: {.stage #stg-bridge data-stage="bridge" data-label="Bridge"}
+
+```{=html}
+<span class="stage-level story">The inequality storyline</span>
+```
 
 ```{=html}
 <div class="tsay"><img class="tsay-img" src="../assets/thomas/thomas-5-neutral.svg" alt="Thomas the time traveller"><div class="tsay-bub"><div class="tsay-name">Thomas · New York, 1929 · Paris, 1968</div><p>The synthesis works until it does not: inflation and unemployment arrive together. Match these puzzles with what comes next.</p></div></div>

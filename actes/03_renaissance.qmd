@@ -52,6 +52,10 @@ document.addEventListener('DOMContentLoaded', function() {
 ::::::::: {.stage #stg-arrive data-stage="arrive" data-label="Arrival"}
 
 ```{=html}
+<span class="stage-level story">The inequality storyline</span>
+```
+
+```{=html}
 <div class="tsay"><img class="tsay-img" src="../assets/thomas/thomas-3-happy.svg" alt="Thomas the time traveller"><div class="tsay-bub"><div class="tsay-name">Thomas · Lyon, 1555 · London, 1776</div><p>Lyon, 1555, and what a fair! Merchants trade promises instead of metals. The world is opening up, and so are the gaps. Come on, there is a lot to see.</p></div></div>
 ```
 
@@ -110,6 +114,10 @@ document.addEventListener('DOMContentLoaded', function(){
 ::::::::: {.stage #stg-ideas data-stage="ideas" data-label="Ideas"}
 
 ```{=html}
+<span class="stage-level story">The inequality storyline</span>
+```
+
+```{=html}
 <div class="tsay"><img class="tsay-img" src="../assets/thomas/thomas-3-thinking.svg" alt="Thomas the time traveller"><div class="tsay-bub"><div class="tsay-name">Thomas · Lyon, 1555 · London, 1776</div><p>The old sacred order is cracking. New thinkers say wealth comes from trade, from land, or from labour. Ask yourself who benefits from each story.</p></div></div>
 ```
 
@@ -142,6 +150,10 @@ Women's Thread — Act III
 :::::::::
 
 ::::::::: {.stage #stg-data data-stage="data" data-label="Data"}
+
+```{=html}
+<span class="stage-level story">The inequality storyline</span>
+```
 
 ```{=html}
 <div class="tsay"><img class="tsay-img" src="../assets/thomas/thomas-3-neutral.svg" alt="Thomas the time traveller"><div class="tsay-bub"><div class="tsay-name">Thomas · Lyon, 1555 · London, 1776</div><p>Look at the data on Europe, and then at the colonial economies. The same period looks very different depending on where you stand.</p></div></div>
@@ -190,8 +202,55 @@ plotly::ggplotly(p, tooltip = "text", height = 340) |>
 ::::::::: {.stage #stg-deeper data-stage="deeper" data-label="Go deeper"}
 
 ```{=html}
+<span class="stage-level course">The economic thought course</span>
+```
+
+```{=html}
 <div class="tsay"><img class="tsay-img" src="../assets/thomas/thomas-3-thinking.svg" alt="Thomas the time traveller"><div class="tsay-bub"><div class="tsay-name">Thomas · Lyon, 1555 · London, 1776</div><p>Mercantilists, physiocrats, Smith: the course unpacks each one. Open a card if you want to see how they differ.</p></div></div>
 ```
+
+### The economic thought course: threads in this act
+
+The storyline above follows inequality. These boxes follow the wider course: money, trade, method, world context and the women and environmental thread.
+
+::: {.callout-note appearance="simple" icon=false}
+## Money, value and markets
+
+**Money and prices.** Bodin links rising prices to the inflow of precious metals (an early quantity theory of money). Mercantilists measure wealth by the *trade balance*; physiocrats look for the *net product* of the land.
+:::
+
+::: {.callout-note appearance="simple" icon=false}
+## States, trade and policy
+
+**Who gains from trade?** Mercantilists tend to see trade as a contest where one state's surplus is another's deficit. Smith and, later, Ricardo argue that exchange can benefit both sides. Compare the two views before you read the next act.
+:::
+
+::: {.callout-note appearance="simple" icon=false}
+## A wider world
+
+**A wider world.** Silver from the Americas moves through Europe to Asia; Atlantic trade, plantations and slavery build wealth in the centre and shape the periphery. Read each author with the question: *whose wealth, and made where?*
+:::
+
+::: {.callout-note appearance="simple" icon=false}
+## How economics changed its methods
+
+**How economists reason.** Petty's *political arithmetic* and Quesnay's *Tableau économique* are early attempts to describe the economy as a system. Notice the shift from moral to natural-law arguments.
+:::
+
+::: {.callout-note appearance="simple" icon=false}
+## Women, work and collectives
+
+**Women.** Louise Labé in Lyon and Mary Wollstonecraft (1792) are the act's voices. Look also for collective and less visible roles: salons, translation, printing houses and household enterprises.
+:::
+
+::: {.callout-tip appearance="simple" icon=false}
+## Guided reading, for any chapter handout
+
+Write five lines: the **context**, the author's **thesis**, two **concepts**, one **quotation** you chose, and one **limit or blind spot** of the text. Use them in your logbook.
+:::
+
+---
+
 
 ## Deepen with the course {#course-deepen}
 
@@ -263,6 +322,10 @@ This section follows the course syllabus (Sessions 2–4). Open a chapter card f
 ::::::::: {.stage #stg-dilemma data-stage="dilemma" data-label="Dilemma"}
 
 ```{=html}
+<span class="stage-level story">The inequality storyline</span>
+```
+
+```{=html}
 <div class="tsay"><img class="tsay-img" src="../assets/thomas/thomas-3-surprised.svg" alt="Thomas the time traveller"><div class="tsay-bub"><div class="tsay-name">Thomas · Lyon, 1555 · London, 1776</div><p>London, 1776. Adam Smith has just published his book, and someone has asked me what I think of it. Careful: this one is not obvious.</p></div></div>
 ```
 
@@ -330,6 +393,10 @@ document.addEventListener('DOMContentLoaded', function() {
 ::::::::: {.stage #stg-qcm data-stage="qcm" data-label="Quiz"}
 
 ```{=html}
+<span class="stage-level course">The economic thought course</span>
+```
+
+```{=html}
 <div class="tsay"><img class="tsay-img" src="../assets/thomas/thomas-3-neutral.svg" alt="Thomas the time traveller"><div class="tsay-bub"><div class="tsay-name">Thomas · Lyon, 1555 · London, 1776</div><p>Quiz time. These three questions go from the Lyon fair to the Wealth of Nations.</p></div></div>
 ```
 
@@ -391,6 +458,10 @@ document.addEventListener('DOMContentLoaded', function() {
 ::::::::: {.stage #stg-logbook data-stage="logbook" data-label="Logbook"}
 
 ```{=html}
+<span class="stage-level story">The inequality storyline</span>
+```
+
+```{=html}
 <div class="tsay"><img class="tsay-img" src="../assets/thomas/thomas-3-thinking.svg" alt="Thomas the time traveller"><div class="tsay-bub"><div class="tsay-name">Thomas · Lyon, 1555 · London, 1776</div><p>Progress for whom? I want to write that down before I forget the faces from the fair.</p></div></div>
 ```
 
@@ -444,6 +515,10 @@ document.addEventListener('DOMContentLoaded', function() {
 :::::::::
 
 ::::::::: {.stage #stg-bridge data-stage="bridge" data-label="Bridge"}
+
+```{=html}
+<span class="stage-level story">The inequality storyline</span>
+```
 
 ```{=html}
 <div class="tsay"><img class="tsay-img" src="../assets/thomas/thomas-3-neutral.svg" alt="Thomas the time traveller"><div class="tsay-bub"><div class="tsay-name">Thomas · Lyon, 1555 · London, 1776</div><p>Smith opened a question that will explode in the next century: who gets the surplus? Match the questions with the thinkers who tried to answer them.</p></div></div>

@@ -52,6 +52,10 @@ document.addEventListener('DOMContentLoaded', function() {
 ::::::::: {.stage #stg-arrive data-stage="arrive" data-label="Arrival"}
 
 ```{=html}
+<span class="stage-level story">The inequality storyline</span>
+```
+
+```{=html}
 <div class="tsay"><img class="tsay-img" src="../assets/thomas/thomas-2-surprised.svg" alt="Thomas the time traveller"><div class="tsay-bub"><div class="tsay-name">Thomas · Paris, 1349</div><p>Paris, January 1349. The streets are half empty. The Black Death has just killed about a third of the city. Keep a scarf over your face, and your eyes open.</p></div></div>
 ```
 
@@ -110,6 +114,10 @@ document.addEventListener('DOMContentLoaded', function(){
 ::::::::: {.stage #stg-ideas data-stage="ideas" data-label="Ideas"}
 
 ```{=html}
+<span class="stage-level story">The inequality storyline</span>
+```
+
+```{=html}
 <div class="tsay"><img class="tsay-img" src="../assets/thomas/thomas-2-thinking.svg" alt="Thomas the time traveller"><div class="tsay-bub"><div class="tsay-name">Thomas · Paris, 1349</div><p>Here inequality is not just natural, it is willed by God: those who pray, those who fight, those who work. Listen to the theologians, and to a North African historian.</p></div></div>
 ```
 
@@ -144,6 +152,10 @@ The exception proves the rule: gender inequality is as ontological as status ine
 :::::::::
 
 ::::::::: {.stage #stg-data data-stage="data" data-label="Data"}
+
+```{=html}
+<span class="stage-level story">The inequality storyline</span>
+```
 
 ```{=html}
 <div class="tsay"><img class="tsay-img" src="../assets/thomas/thomas-2-neutral.svg" alt="Thomas the time traveller"><div class="tsay-bub"><div class="tsay-name">Thomas · Paris, 1349</div><p>The plague is also a rare experiment. When workers become scarce, what happens to inequality? The numbers tell us.</p></div></div>
@@ -188,8 +200,49 @@ plotly::ggplotly(p, tooltip = "text", height = 340) |>
 ::::::::: {.stage #stg-deeper data-stage="deeper" data-label="Go deeper"}
 
 ```{=html}
+<span class="stage-level course">The economic thought course</span>
+```
+
+```{=html}
 <div class="tsay"><img class="tsay-img" src="../assets/thomas/thomas-2-thinking.svg" alt="Thomas the time traveller"><div class="tsay-bub"><div class="tsay-name">Thomas · Paris, 1349</div><p>The course goes further on the just price, usury and Ibn Khaldun. Open a card if you want the full detail.</p></div></div>
 ```
+
+### The economic thought course: threads in this act
+
+The storyline above follows inequality. These boxes follow the wider course: money, trade, method, world context and the women and environmental thread.
+
+::: {.callout-note appearance="simple" icon=false}
+## Money, value and markets
+
+**Money, price and credit.** The Church frames the *just price* (Aquinas) and condemns *usury*; Oresme discusses what rulers do when they debase the coinage. Credit exists anyway, through bills of exchange and merchant banks.
+:::
+
+::: {.callout-note appearance="simple" icon=false}
+## A wider world
+
+**A wider world.** The Mediterranean links Christian, Muslim and Jewish merchants; Ibn Khaldun (1332–1406) offers one of the first theories of economic cycles and the role of the state. Medieval economics is not only European.
+:::
+
+::: {.callout-note appearance="simple" icon=false}
+## Transformations of work and production
+
+**What changed on the ground.** Manorial farming, new ploughing and crop rotation, growing towns, guilds and fairs. After 1347 the Black Death changes the balance between lords and workers.
+:::
+
+::: {.callout-note appearance="simple" icon=false}
+## Women, work and collectives
+
+**Women and work.** Hildegard of Bingen and Christine de Pizan write about society and its order; women also work in textiles, brewing and trade, often outside guild rules.
+:::
+
+::: {.callout-tip appearance="simple" icon=false}
+## Guided reading, for any chapter handout
+
+Write five lines: the **context**, the author's **thesis**, two **concepts**, one **quotation** you chose, and one **limit or blind spot** of the text. Use them in your logbook.
+:::
+
+---
+
 
 ## Deepen with the course {#course-deepen}
 
@@ -241,6 +294,10 @@ This section follows the course syllabus (Session 1). Open a chapter card for th
 :::::::::
 
 ::::::::: {.stage #stg-dilemma data-stage="dilemma" data-label="Dilemma"}
+
+```{=html}
+<span class="stage-level story">The inequality storyline</span>
+```
 
 ```{=html}
 <div class="tsay"><img class="tsay-img" src="../assets/thomas/thomas-2-surprised.svg" alt="Thomas the time traveller"><div class="tsay-bub"><div class="tsay-name">Thomas · Paris, 1349</div><p>Surviving serfs are asking me what to do. The lords call their demands ingratitude. Which side do I take? Be honest.</p></div></div>
@@ -309,6 +366,10 @@ document.addEventListener('DOMContentLoaded', function() {
 ::::::::: {.stage #stg-qcm data-stage="qcm" data-label="Quiz"}
 
 ```{=html}
+<span class="stage-level course">The economic thought course</span>
+```
+
+```{=html}
 <div class="tsay"><img class="tsay-img" src="../assets/thomas/thomas-2-neutral.svg" alt="Thomas the time traveller"><div class="tsay-bub"><div class="tsay-name">Thomas · Paris, 1349</div><p>The chronometer is checking my medieval history. Three questions again.</p></div></div>
 ```
 
@@ -375,6 +436,10 @@ document.addEventListener('DOMContentLoaded', function() {
 ::::::::: {.stage #stg-logbook data-stage="logbook" data-label="Logbook"}
 
 ```{=html}
+<span class="stage-level story">The inequality storyline</span>
+```
+
+```{=html}
 <div class="tsay"><img class="tsay-img" src="../assets/thomas/thomas-2-thinking.svg" alt="Thomas the time traveller"><div class="tsay-bub"><div class="tsay-name">Thomas · Paris, 1349</div><p>So much changed in six months. I want to write down why a catastrophe could reduce inequality.</p></div></div>
 ```
 
@@ -431,6 +496,10 @@ document.addEventListener('DOMContentLoaded', function() {
 :::::::::
 
 ::::::::: {.stage #stg-bridge data-stage="bridge" data-label="Bridge"}
+
+```{=html}
+<span class="stage-level story">The inequality storyline</span>
+```
 
 ```{=html}
 <div class="tsay"><img class="tsay-img" src="../assets/thomas/thomas-2-neutral.svg" alt="Thomas the time traveller"><div class="tsay-bub"><div class="tsay-name">Thomas · Paris, 1349</div><p>Order, grace, cycles: the Middle Ages leave Europe with new puzzles about wealth and power. Help me match them with the answers of the next era.</p></div></div>
